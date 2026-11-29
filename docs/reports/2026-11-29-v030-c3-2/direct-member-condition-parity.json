@@ -1,0 +1,64 @@
+[
+  {
+    "candidate": "integration",
+    "stages": [
+      {
+        "tool": "flowmini/flowmini",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowanalyst/flowanalyst",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowtools/flowparallel/flowparallel",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowoptimize/flowoptimize",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowlower/flowlower",
+        "exit": 1,
+        "stderr": "flowlower error: unsupported structured branch condition\n"
+      }
+    ],
+    "refusal": "{\"format\":\"flowlower.lowering_report\",\"version\":1,\"status\":\"unsupported\",\"backend\":\"llvm\",\"diagnostic\":{\"code\":\"FLOWLOWER_REFUSAL\",\"reason\":\"unsupported structured branch condition\"}}\n"
+  },
+  {
+    "candidate": "experiment",
+    "stages": [
+      {
+        "tool": "flowmini/flowmini",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowanalyst/flowanalyst",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowtools/flowparallel/flowparallel",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowoptimize/flowoptimize",
+        "exit": 0,
+        "stderr": ""
+      },
+      {
+        "tool": "flowlower/flowlower",
+        "exit": 1,
+        "stderr": "flowlower error: unsupported structured branch condition\n"
+      }
+    ],
+    "refusal": "{\"format\":\"flowlower.lowering_report\",\"version\":1,\"status\":\"unsupported\",\"backend\":\"llvm\",\"diagnostic\":{\"code\":\"FLOWLOWER_REFUSAL\",\"reason\":\"unsupported structured branch condition\"}}\n"
+  }
+]

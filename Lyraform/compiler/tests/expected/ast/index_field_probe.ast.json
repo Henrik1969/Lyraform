@@ -21,13 +21,13 @@
                 "fields": [
                     {
                         "name": "x",
-                        "type": "int",
+                        "type": "int32",
                         "type_ref": {
                             "kind": "named",
-                            "text": "int",
+                            "text": "int32",
                             "payload": {
                                 "name_segments": [
-                                    "int"
+                                    "int32"
                                 ]
                             },
                             "location": {
@@ -42,13 +42,13 @@
                     },
                     {
                         "name": "y",
-                        "type": "int",
+                        "type": "int32",
                         "type_ref": {
                             "kind": "named",
-                            "text": "int",
+                            "text": "int32",
                             "payload": {
                                 "name_segments": [
-                                    "int"
+                                    "int32"
                                 ]
                             },
                             "location": {
@@ -90,13 +90,13 @@
             "fields": [
                 {
                     "name": "x",
-                    "type": "int",
+                    "type": "int32",
                     "type_ref": {
                         "kind": "named",
-                        "text": "int",
+                        "text": "int32",
                         "payload": {
                             "name_segments": [
-                                "int"
+                                "int32"
                             ]
                         },
                         "location": {
@@ -111,13 +111,13 @@
                 },
                 {
                     "name": "y",
-                    "type": "int",
+                    "type": "int32",
                     "type_ref": {
                         "kind": "named",
-                        "text": "int",
+                        "text": "int32",
                         "payload": {
                             "name_segments": [
-                                "int"
+                                "int32"
                             ]
                         },
                         "location": {
@@ -522,7 +522,7 @@
                 "name": "arr",
                 "type_ref": {
                     "kind": "generic",
-                    "text": "list<int>",
+                    "text": "list<int32>",
                     "payload": {
                         "constructor_segments": [
                             "list"
@@ -530,10 +530,10 @@
                         "arguments": [
                             {
                                 "kind": "named",
-                                "text": "int",
+                                "text": "int32",
                                 "payload": {
                                     "name_segments": [
-                                        "int"
+                                        "int32"
                                     ]
                                 },
                                 "location": {
@@ -551,10 +551,10 @@
                 "initializer_expression": 0
             },
             "name": "arr",
-            "type": "list<int>",
+            "type": "list<int32>",
             "type_ref": {
                 "kind": "generic",
-                "text": "list<int>",
+                "text": "list<int32>",
                 "payload": {
                     "constructor_segments": [
                         "list"
@@ -562,10 +562,10 @@
                     "arguments": [
                         {
                             "kind": "named",
-                            "text": "int",
+                            "text": "int32",
                             "payload": {
                                 "name_segments": [
-                                    "int"
+                                    "int32"
                                 ]
                             },
                             "location": {
@@ -596,10 +596,10 @@
                 "name": "i",
                 "type_ref": {
                     "kind": "named",
-                    "text": "int",
+                    "text": "c_int",
                     "payload": {
                         "name_segments": [
-                            "int"
+                            "c_int"
                         ]
                     },
                     "location": {
@@ -610,13 +610,13 @@
                 "initializer_expression": 4
             },
             "name": "i",
-            "type": "int",
+            "type": "c_int",
             "type_ref": {
                 "kind": "named",
-                "text": "int",
+                "text": "c_int",
                 "payload": {
                     "name_segments": [
-                        "int"
+                        "c_int"
                     ]
                 },
                 "location": {
@@ -640,10 +640,10 @@
                 "name": "value",
                 "type_ref": {
                     "kind": "named",
-                    "text": "int",
+                    "text": "int32",
                     "payload": {
                         "name_segments": [
-                            "int"
+                            "int32"
                         ]
                     },
                     "location": {
@@ -654,13 +654,13 @@
                 "initializer_expression": 5
             },
             "name": "value",
-            "type": "int",
+            "type": "int32",
             "type_ref": {
                 "kind": "named",
-                "text": "int",
+                "text": "int32",
                 "payload": {
                     "name_segments": [
-                        "int"
+                        "int32"
                     ]
                 },
                 "location": {
@@ -728,10 +728,10 @@
                 "name": "xvalue",
                 "type_ref": {
                     "kind": "named",
-                    "text": "int",
+                    "text": "int32",
                     "payload": {
                         "name_segments": [
-                            "int"
+                            "int32"
                         ]
                     },
                     "location": {
@@ -742,13 +742,13 @@
                 "initializer_expression": 11
             },
             "name": "xvalue",
-            "type": "int",
+            "type": "int32",
             "type_ref": {
                 "kind": "named",
-                "text": "int",
+                "text": "int32",
                 "payload": {
                     "name_segments": [
-                        "int"
+                        "int32"
                     ]
                 },
                 "location": {

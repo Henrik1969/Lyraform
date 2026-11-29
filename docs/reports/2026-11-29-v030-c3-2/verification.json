@@ -1,0 +1,191 @@
+{
+  "status": "VERIFIED_CANDIDATE_WAITING_FOR_HUMAN_REVIEW",
+  "date": "2026-11-29",
+  "base_commit": "b50534c380879a5a70a77ed5c1dd442bfc4142bd",
+  "branch": "integration/v030-c3-numeric-record-refinement",
+  "candidate_state": "committed bounded candidate; no main merge or publication",
+  "toolchains": {
+    "gcc": "13.3.0",
+    "clang": "18.1.3",
+    "cmake": "3.28.3",
+    "ninja": "1.11.1",
+    "valgrind": "3.22.0"
+  },
+  "results": {
+    "igor_doctor": "PASS",
+    "igor_check": "PASS; 203 registered tests",
+    "igor_build": "PASS",
+    "gcc_ctest": {
+      "passed": 203,
+      "total": 203,
+      "seconds": 74.54
+    },
+    "clang_ctest": {
+      "passed": 203,
+      "total": 203,
+      "seconds": 67.84
+    },
+    "focused": {
+      "passed": 16,
+      "total": 16,
+      "seconds": 10.9
+    },
+    "asan_ubsan_with_leaks": {
+      "passed": 203,
+      "total": 203,
+      "seconds": 205.89
+    },
+    "unchanged_main_sanitizer_control": {
+      "passed": 0,
+      "failed": 5,
+      "seconds": 1.49,
+      "scope": "the same five failing tests only; fresh independent sanitizer build of b50534c",
+      "historical": true
+    },
+    "valgrind": {
+      "clean": 24,
+      "total": 24,
+      "scope": "two bounded record/refinement paths, twelve stages/applications each"
+    },
+    "ast_goldens": 28,
+    "symbol_goldens": 14,
+    "frontend_goldens": 8,
+    "determinism": {
+      "identical_runs": 16,
+      "workers": 4
+    },
+    "protected_experiment_files": {
+      "checked": 32,
+      "mismatches": 0
+    },
+    "fresh_candidate_checkout": {
+      "commit": "0f6c15d5df1d0043c9ca73e0b15404cbfed6ec2c",
+      "doctor": "PASS",
+      "check": "PASS",
+      "build": "PASS",
+      "tests": {
+        "passed": 203,
+        "total": 203,
+        "seconds": 74.65
+      },
+      "clean_after_test": true,
+      "kind": "new detached worktree and empty independent GCC build directory"
+    },
+    "git_diff_check": "PASS",
+    "debt_focused_sanitizer": {
+      "passed": 5,
+      "total": 5,
+      "seconds": 3.6
+    },
+    "text_valgrind": {
+      "clean": 2,
+      "total": 2,
+      "errors": 0,
+      "bytes_live_at_exit": 0,
+      "scope": "generated native Text runtime and recovery applications"
+    },
+    "final_documentation_checks": {
+      "passed": 6,
+      "total": 6,
+      "seconds": 0.39,
+      "scope": "existing current-documentation, workspace, canonical-authority/source inventory and legacy checks; not a C5 reconstruction"
+    }
+  },
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=1:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+    "compile_flags": "-fsanitize=address,undefined -fno-omit-frame-pointer -g",
+    "execution": "outside tracing sandbox; sandbox attempt excluded from acceptance evidence"
+  },
+  "logs": [
+    {
+      "file": "debt-followup/debt-doctor.txt",
+      "original_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d",
+      "normalized_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d"
+    },
+    {
+      "file": "debt-followup/debt-check.txt",
+      "original_sha256": "48f65920f63d941fb69ed409f433970a1162b05192a360f95f34684e0191140f",
+      "normalized_sha256": "b972ddba2a5b396b4d61cc96a6056192d687511b0f8911ff694447f7c1cecef4"
+    },
+    {
+      "file": "debt-followup/debt-gcc-build.txt",
+      "original_sha256": "d144841963e620c14b4a088b37fa3b62bcef9aba7d73e8506b70e19a811bae05",
+      "normalized_sha256": "4b23eaaeb45c0957ab8e91a50ad6e083a32d9e0eaad10770b894dd8a5129f49b"
+    },
+    {
+      "file": "debt-followup/debt-clang-build.txt",
+      "original_sha256": "c0b360fb0a87192427ced4ec830555ffa3bb140099da3b0105ed998f80cf4885",
+      "normalized_sha256": "55bf261a4491de36ad09b3e9a075884e07357674bf999973f08def34257a786a"
+    },
+    {
+      "file": "debt-followup/debt-sanitize-build.txt",
+      "original_sha256": "187fc3963dc435d5946bc18603e55a8f55e503747a6be1441ac4af10e28845d2",
+      "normalized_sha256": "95403d3456cdeb3b25c1e757a2cb058d099f79b1f1a861a0c2f5bdd1f82bfcd6"
+    },
+    {
+      "file": "debt-followup/debt-gcc-full.txt",
+      "original_sha256": "b072ac60f9cc8c092a81499df62e1ccd8aad3968f65f609c7a1612e3eee13399",
+      "normalized_sha256": "0dbb9a0dac23de0ca918101ac024760291583d19d939de1ebc7c8e1b8aeb7273"
+    },
+    {
+      "file": "debt-followup/debt-clang-full.txt",
+      "original_sha256": "9feab6dcc3183e45a8ae853115592b60bdfb759792fa0e89909e19ae0eb059e8",
+      "normalized_sha256": "289638d31a9a50cd0f4b93401009e90df803388fadb06587195da1c2dfa93e97"
+    },
+    {
+      "file": "debt-followup/debt-sanitize-focused.txt",
+      "original_sha256": "e2a13903c3077b5941728d94f487bd99c6d736d426d986e7260fad23affe55fc",
+      "normalized_sha256": "6313a9bac0123da06ef25c14d4a0e419556fe535392b4fa57e06134eb3084821"
+    },
+    {
+      "file": "debt-followup/debt-sanitize-full.txt",
+      "original_sha256": "eddab07c13228ad180312de97d707519dc2c08ff2d0c00646eef346328e9bb64",
+      "normalized_sha256": "c2616ea4cb1429f9fa9a1d86ee82490f0afdbbe9236f73068b4a5f46e8bc825c"
+    },
+    {
+      "file": "debt-followup/fresh-doctor.txt",
+      "original_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d",
+      "normalized_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d"
+    },
+    {
+      "file": "debt-followup/fresh-check.txt",
+      "original_sha256": "1ba0ce4efc7f438cadf46e05e3a0c27f9524c2d355f23ca98a6194e7d349930e",
+      "normalized_sha256": "c8071c6f5a99e3c57f0cf0d27d429d12ae3dcb2927f0ddc1bc5041c2852f5ae7"
+    },
+    {
+      "file": "debt-followup/fresh-build.txt",
+      "original_sha256": "d2c6501b5ad1c7e5e96c638f5c56594a97fd70d36e30bdfd81d97966a141f66c",
+      "normalized_sha256": "7384f195eced7081c58d537ffac7c2481743def84af1aae4ad036457e6a37d20"
+    },
+    {
+      "file": "debt-followup/fresh-full.txt",
+      "original_sha256": "bc64964a5d4390ec7dbb36c79a198aa5d5bdebf43d23e5652c6b307371d0c156",
+      "normalized_sha256": "c008669985ba372830b4083c95a9f242b565ff6d1fcec13dfe7f1c40a23e039e"
+    },
+    {
+      "file": "debt-followup/text_runtime_boundary-valgrind.txt",
+      "original_sha256": "6a11e4a924d738bd9003fbfc7d8ba7c0bd510d313a46e20de242fdc991fe1b13",
+      "normalized_sha256": "c2acb7fe694852189668a463b1985dc1e13ba8d61cafffc4209303fbeb0ccbfb"
+    },
+    {
+      "file": "debt-followup/text_recovery_boundary-valgrind.txt",
+      "original_sha256": "9829a5b95e1f0ff600b6034717b388ab4c593307611c7b1d4e19109d0451d7c8",
+      "normalized_sha256": "12c83c91665058aa30566437cf87e383e34197547ddb278c62d266a7c72f4bb6"
+    },
+    {
+      "file": "debt-followup/cuda-load-control.txt",
+      "original_sha256": "efae4f7c6c34d1e27981c17ca04ecb8bd83a863d7bb0ae0a51229361328f59a1",
+      "normalized_sha256": "7387b0a291dba3671456106c1d65e757b0bdd24ed0a6b0094247b35c3410b02a"
+    },
+    {
+      "file": "debt-followup/final-documentation-checks.txt",
+      "original_sha256": "f56779bb38f300c357a90dfafc6f948b492ecd38713273cd914fb9a7872e8dcd",
+      "normalized_sha256": "ac1ed86081b4585a0a1ebab9cacde34ff0c53caa381c0d89ec46a6b70f43c199"
+    }
+  ],
+  "implementation_commit": "0f6c15d5df1d0043c9ca73e0b15404cbfed6ec2c",
+  "historical_failed_candidate": "initial-verification.json",
+  "host_cuda_library_limit": "standalone dlopen/dlclose control still leaks in external CUDA libraries; project fault tests now isolate their handle-unwind boundary and do not claim driver leak freedom",
+  "log_normalization": "local checkout/build/temp prefixes replaced; trailing whitespace removed; original raw SHA-256 retained"
+}

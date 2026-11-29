@@ -1,0 +1,146 @@
+[
+  {
+    "case": "record",
+    "stage": "frontend",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "analyst",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "validate",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "bind",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "parallel",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "optimize",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "prepare",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "llvm-lower",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "tiny-lower",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "tiny-validate",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "tiny-run",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "record",
+    "stage": "native-run",
+    "exit": 7,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "frontend",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "analyst",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "validate",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "bind",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "parallel",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "optimize",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "prepare",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "llvm-lower",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "tiny-lower",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "tiny-validate",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "tiny-run",
+    "exit": 0,
+    "valgrind_errors": 0
+  },
+  {
+    "case": "refinement",
+    "stage": "native-run",
+    "exit": 9,
+    "valgrind_errors": 0
+  }
+]

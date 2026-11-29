@@ -15,6 +15,33 @@ inline void validate_guard_facts(const json::Value& value, std::string_view base
     const auto* raw_facts = optional(plan, "guard_facts");
     if (!raw_facts) return; // Artifacts captured before guard authority make no guard claim.
     const auto& facts = array(*raw_facts, std::string(base) + ".guard_facts");
+    std::map<Integer, const Object*> source_statements;
+    if (const auto* coverage = optional(plan, "source_operation_coverage"))
+        for (const auto& raw : array(required(object(*coverage, base), "statements", base), base)) {
+            const auto& statement = object(raw, base);
+            source_statements.emplace(integer(required(statement, "statement_id", base), base), &statement);
+        }
+    std::map<Integer, const Object*> predicates;
+    if (const auto* declarations = optional(plan, "guard_predicates")) {
+        for (const auto& raw : array(*declarations, base)) {
+            const auto& declaration = object(raw, base);
+            const auto symbol = integer(required(declaration, "guard_symbol_id", base), base);
+            const auto& predicate = object(required(declaration, "predicate", base), base);
+            const auto kind = string(required(predicate, "kind", base), base);
+            if (symbol < 0 || !predicates.emplace(symbol, &declaration).second ||
+                integer(required(predicate, "id", base), base) < 0 ||
+                string(required(declaration, "symbol_kind", base), base) != "Contract" ||
+                string(required(declaration, "contract_role", base), base) != "guard" ||
+                (kind != "binary" && kind != "unary" && kind != "identifier" && kind != "bool_literal"))
+                throw Error(std::string(base), "invalid guard predicate declaration");
+            const auto source = source_statements.find(integer(required(declaration, "statement_id", base), base));
+            if (source == source_statements.end() ||
+                string(required(*source->second, "kind", base), base) != "guard_activate" ||
+                required(*source->second, "scope_id", base) != required(declaration, "scope_id", base) ||
+                required(*source->second, "function_symbol_id", base) != required(declaration, "function_symbol_id", base))
+                throw Error(std::string(base), "guard predicate source ownership mismatch");
+        }
+    }
     const auto& operations = array(required(plan, "operations", base), std::string(base) + ".operations");
     std::map<Integer, const Object*> operations_by_id;
     for (const auto& raw_operation : operations) {
@@ -45,6 +72,20 @@ inline void validate_guard_facts(const json::Value& value, std::string_view base
         if (guard < 0 || statement < 0 || scope < 0 || predicate < 0 ||
             string(required(fact, "guard_name", path), path + ".guard_name").empty())
             throw Error(path, "guard identity is invalid");
+        const auto declaration = predicates.find(guard);
+        if (declaration == predicates.end()) throw Error(path, "guard predicate declaration is absent");
+        const auto& owner = *declaration->second;
+        const auto& expression = object(required(owner, "predicate", path), path);
+        const auto source = source_statements.find(statement);
+        if (source == source_statements.end() ||
+            required(*source->second, "scope_id", path) != required(owner, "scope_id", path) ||
+            required(*source->second, "function_symbol_id", path) != required(owner, "function_symbol_id", path))
+            throw Error(path, "guard event source ownership mismatch");
+        if (integer(required(expression, "id", path), path) != predicate ||
+            integer(required(owner, "scope_id", path), path) != scope ||
+            required(owner, "guard_name", path) != required(fact, "guard_name", path) ||
+            (event == "activate" && integer(required(owner, "statement_id", path), path) != statement))
+            throw Error(path, "guard predicate reference or declaration ownership mismatch");
         const auto& dependencies = array(required(fact, "dependencies", path), path + ".dependencies");
         Integer previous = -1;
         if (dependencies.empty()) throw Error(path + ".dependencies", "guard dependency set is empty");
@@ -83,6 +124,9 @@ inline void validate_guard_facts(const json::Value& value, std::string_view base
                 const auto found = operations_by_id.find(operation_id);
                 if (found == operations_by_id.end()) throw Error(path, "guard transition operation is absent");
                 const auto& operation = *found->second;
+                if (integer(required(plan, "version", base), base) == 2 &&
+                    required(operation, "function_symbol_id", path) != required(owner, "function_symbol_id", path))
+                    throw Error(path, "guard transition belongs to another function");
                 const auto operation_kind = string(required(operation, "kind"), path + ".operation.kind");
                 if ((operation_kind != "assignment" && operation_kind != "call") ||
                     integer(required(operation, "statement_id"), path + ".operation.statement_id") != statement)

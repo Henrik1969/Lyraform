@@ -1,0 +1,120 @@
+{"status":"failed","code":"FLOWPARALLEL_CUDA_EXECUTE_RESOURCE_EXHAUSTED","stage":"runtime","message":"allocation failed","disposition":"no_artifact"}
+
+=================================================================
+==2759170==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 78832 byte(s) in 758 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x72258f7306b5  (<unknown module>)
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x72258125d885  (<unknown module>)
+    #2 0x7225811e3182  (<unknown module>)
+    #3 0x7225b5b5f823 in call_init elf/dl-init.c:120:14
+    #4 0x7225b5b5f823 in _dl_init elf/dl-init.c:121:5
+    #5 0x7225b5b5b5b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #6 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:829:5
+    #7 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:792:1
+    #8 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #9 0x7225b5b67153 in _dl_open elf/dl-open.c:905:17
+    #10 0x7225b5498263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #11 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #12 0x7225b5b5b668 in _dl_catch_error elf/dl-catch.c:256:19
+    #13 0x7225b5497d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #14 0x7225b549831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #15 0x7225b549831e in dlopen dlfcn/dlopen.c:81:12
+    #16 0x55636f3eacf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x92cf3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #17 0x72258ceb191c  (<unknown module>)
+    #18 0x7225b5b5f823 in call_init elf/dl-init.c:120:14
+    #19 0x7225b5b5f823 in _dl_init elf/dl-init.c:121:5
+    #20 0x7225b5b5b5b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #21 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:829:5
+    #22 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:792:1
+    #23 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #24 0x7225b5b67153 in _dl_open elf/dl-open.c:905:17
+    #25 0x7225b5498263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #26 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #27 0x7225b5b5b668 in _dl_catch_error elf/dl-catch.c:256:19
+    #28 0x7225b5497d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #29 0x7225b549831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #30 0x7225b549831e in dlopen dlfcn/dlopen.c:81:12
+    #31 0x55636f3eacf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x92cf3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #32 0x55636f470a81 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #33 0x55636f470a28 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #34 0x55636f470982 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #35 0x55636f4705c7 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x7225ab26153f  (<unknown module>)
+    #2 0x7225b5b5f823 in call_init elf/dl-init.c:120:14
+    #3 0x7225b5b5f823 in _dl_init elf/dl-init.c:121:5
+    #4 0x7225b5b5b5b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #5 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:829:5
+    #6 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:792:1
+    #7 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #8 0x7225b5b67153 in _dl_open elf/dl-open.c:905:17
+    #9 0x7225b5498263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #10 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #11 0x7225b5b5b668 in _dl_catch_error elf/dl-catch.c:256:19
+    #12 0x7225b5497d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #13 0x7225b549831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #14 0x7225b549831e in dlopen dlfcn/dlopen.c:81:12
+    #15 0x55636f3eacf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x92cf3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #16 0x55636f470a81 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #17 0x55636f470a28 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #18 0x55636f470982 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #19 0x55636f4705c7 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+    #20 0x55636f46fb9f in std::enable_if<is_constructible_v<flowparallel::DynamicLibrary, char const (&) [16]>, flowparallel::DynamicLibrary&>::type std::optional<flowparallel::DynamicLibrary>::emplace<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:916:10
+    #21 0x55636f468205 in (anonymous namespace)::run((anonymous namespace)::Options const&) <candidate>/Flowparallel/src/cuda_execute.cpp:187:14
+    #22 0x55636f466250 in main <candidate>/Flowparallel/src/cuda_execute.cpp:212:16
+    #23 0x7225b542a1c9 in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #24 0x7225b542a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #25 0x55636f38a484 in _start (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x32484) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x72258a93fcaf  (<unknown module>)
+    #2 0x7225b5b5f823 in call_init elf/dl-init.c:120:14
+    #3 0x7225b5b5f823 in _dl_init elf/dl-init.c:121:5
+    #4 0x7225b5b5b5b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #5 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:829:5
+    #6 0x7225b5b66d6b in dl_open_worker elf/dl-open.c:792:1
+    #7 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #8 0x7225b5b67153 in _dl_open elf/dl-open.c:905:17
+    #9 0x7225b5498263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #10 0x7225b5b5b51b in _dl_catch_exception elf/dl-catch.c:237:8
+    #11 0x7225b5b5b668 in _dl_catch_error elf/dl-catch.c:256:19
+    #12 0x7225b5497d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #13 0x7225b549831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #14 0x7225b549831e in dlopen dlfcn/dlopen.c:81:12
+    #15 0x55636f3eacf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x92cf3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #16 0x55636f470a81 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #17 0x55636f470a28 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #18 0x55636f470982 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #19 0x55636f4705c7 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+    #20 0x55636f46fb9f in std::enable_if<is_constructible_v<flowparallel::DynamicLibrary, char const (&) [16]>, flowparallel::DynamicLibrary&>::type std::optional<flowparallel::DynamicLibrary>::emplace<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:916:10
+    #21 0x55636f468205 in (anonymous namespace)::run((anonymous namespace)::Options const&) <candidate>/Flowparallel/src/cuda_execute.cpp:187:14
+    #22 0x55636f466250 in main <candidate>/Flowparallel/src/cuda_execute.cpp:212:16
+    #23 0x7225b542a1c9 in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #24 0x7225b542a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #25 0x55636f38a484 in _start (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0x32484) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+
+Direct leak of 20176 byte(s) in 194 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x7225abe25c45  (<unknown module>)
+
+Indirect leak of 1643664 byte(s) in 18678 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x72258f731289  (<unknown module>)
+
+Indirect leak of 396440 byte(s) in 4505 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x7225abe26819  (<unknown module>)
+
+Indirect leak of 112680 byte(s) in 1565 object(s) allocated from:
+    #0 0x55636f4252d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault+0xcd2d3) (BuildId: 8efdead0a50da41429cfc34a3140696f752c8c40)
+    #1 0x72258f73103a  (<unknown module>)
+
+SUMMARY: AddressSanitizer: 2469904 byte(s) leaked in 25703 allocation(s).

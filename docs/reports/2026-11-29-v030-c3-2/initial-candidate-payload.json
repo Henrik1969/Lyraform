@@ -1,0 +1,1172 @@
+{
+  "base": "b50534c380879a5a70a77ed5c1dd442bfc4142bd",
+  "state": "uncommitted; no acceptance claim",
+  "excludes": "docs and ignored build/scratch outputs",
+  "files": [
+    {
+      "path": "Flowanalyst/CMakeLists.txt",
+      "sha256": "87bf5529af11424b3155b0a5c5a42b7652eda44a79ae4f881f9c6e93935c5305",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/src/main.cpp",
+      "sha256": "08f2fc1fa789cdaf605b86b685e071676ce82f3185cc0f46c74db250b956e237",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/src/record_analysis.hpp",
+      "sha256": "54e6acfe932f7dcdd643b6371d06ccbc9ed132e010970810b520825ad0104f4d",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/src/record_operands.hpp",
+      "sha256": "e8a56621aa44730f61e9efd3865e8fa6980c80c03eb3cbb17a2b3bd982abf616",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/src/record_types.hpp",
+      "sha256": "a3abf705608049e7783af1cb4d86cbe625c0a8d4a24054fa197145c84fcfcbc7",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/src/target_analysis.hpp",
+      "sha256": "497f722ee655a647251722cdcaa4fb265bf532c5f6b55ee64c8ed53ae1e61530",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/guard-composition.flow",
+      "sha256": "070c1e34a30f1edeedc85efaca30f45aea2f7f08da46eb192294a3f220e78c2c",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/guard-static.flow",
+      "sha256": "649b5beb39fd7b0c7e0457eb81d282e6a58d43b95eb81efe20bafa58c7ed02ac",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-field-resolution-tests.sh",
+      "sha256": "c311ae4edc7820743f5e2e6c9b7a920a540dfdd3bf965bcc19aee5045f6eddd8",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-guard-static-tests.sh",
+      "sha256": "3ed1454903c8c7d1e28d4eaf0a3c405901b3a4fbe7ca528182b39d9ffb09ab80",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-parse-collision-tests.sh",
+      "sha256": "dec7a1867f11f9fa64ce0ac4e33578bd8a597f38639e7eac54f51c4db10a736a",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-parse-validity-tests.sh",
+      "sha256": "96c0efe5bb7f5d0ed5980224a10c379bb66bc2aa3c510e1d4b0fce739b1ccf98",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-admission-tests.sh",
+      "sha256": "88770e65c48f06107af8494c83f193fa7b2816de8265b518da0008b356e4faf8",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-catalog-tests.py",
+      "sha256": "3d6e5da5a6c72851776ebeba090b043fff10cce147ed295e2ff51041793f18a2",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-flow-tests.py",
+      "sha256": "f4d340cf4594e3344ac0ee0311304890d2ba3a17db0d8134b52f030954712a48",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-operands-tests.py",
+      "sha256": "896bf4c5c10a5d1e4dd5b50c7051fa7ae058251c5539863f940a9df52508b91b",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-projection-tests.py",
+      "sha256": "eb462b82e6759ee0e09047ed4734a3a523a8d25038098fa0f514d02dbd556ddb",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-record-shape-tests.py",
+      "sha256": "d50cc991519ba70df3bf054d9df4e3f70c92faa7bc1945637eb6ebac16109530",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-scalar-authority-tests.sh",
+      "sha256": "cebbea4af9cdd7afb87910aee49302726998055dab8f4b3d086769082b63e484",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-target-parse-tests.sh",
+      "sha256": "df377f3b3e6b07c3751fac85f52fab38e7694acd6afe174f259b24f1abdb70fa",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/run-target-preservation-tests.sh",
+      "sha256": "bcd4ba6c7e9532727c755e4c59e019d2010809ca26bf71814f7aec9d92ff5db9",
+      "executable": false
+    },
+    {
+      "path": "Flowanalyst/tests/target-preservation.flow",
+      "sha256": "57eae8e24bae7d95a1885866c491ef1b8d3e5a83bedcfdfa0de7ab9db21b4bc0",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/artifacts.hpp",
+      "sha256": "c17630ef8c3933d25a4f74dd4e5e0295a452e4ac88593f4a1a5170433a766363",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/callable_compatibility.hpp",
+      "sha256": "661039106c9f195824ec0a7bde0ae89ceddf465b4f7e1b5d577b9c334f1c9bee",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/explicit_integer_width.hpp",
+      "sha256": "dd93fc4acb51f4627e48def36d35f49e4118c1a6e8a3c31ee091fe9e5d1c6260",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/floating_semantics.hpp",
+      "sha256": "315a3d83940d9a82aac677472c4e02954d955b365a75b4b634dfee335b8d6f14",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/guard_facts.hpp",
+      "sha256": "fc04a287725f476feb164dacacacaf9342e8e6ac8ff72bbe66935da06f0213b7",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/integer_admission.hpp",
+      "sha256": "df73ebcfffa8a6f992acb45280ad77cccab2717071668c00e076b045b8e9ae1c",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/ordinary_record_operands.hpp",
+      "sha256": "fdb9fbec041fc785d97824515e15f5f5687f3d977f2db3237999fa036946684f",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/ordinary_record_types.hpp",
+      "sha256": "f80b6981743fa0ac724a5b9fca0d89ecca1228899f4ac22b62c23f2066cba8fb",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/parse_validity.hpp",
+      "sha256": "f7772c9c9a4adf082da34a5edabdc451a35db43d064857396f5765b57eb73f96",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/scalar_analysis.hpp",
+      "sha256": "563da2319e0298014c0442dfb307e4771a3c829f1899684fc9c3f659cfcb6f9d",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/scalar_facts.hpp",
+      "sha256": "304299e554f20ab862f704c59d7815cffd774645eb22b3169e95b1b8b7fbec02",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/scalar_semantics.hpp",
+      "sha256": "4abffe2f40cc00ba8178b5a4f0b0302a2e12c0b91ea1dc47ab484115d973ef75",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/source_graph.hpp",
+      "sha256": "3fcacbeae0ee88e0e746d2aad2858a65f2fdd3b977bae2060cde58d21ae5f937",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/target_facts.hpp",
+      "sha256": "80619aff384f31d5156d3a88fd8c77c5a92f0e483c6f045b68a509c879da954f",
+      "executable": false
+    },
+    {
+      "path": "Flowcontracts/include/flowcontracts/validate.hpp",
+      "sha256": "dd1452f588d62b75c4dd62efc7bc28341c0cb532b6f8ef4cd30926558947237b",
+      "executable": false
+    },
+    {
+      "path": "Flowlower/src/structured_plan.hpp",
+      "sha256": "ea0376994b8989260fbb2162a693ab358107fbf034a005d70c48c9662fd012e6",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/apps/flow_less/flow_less.flow",
+      "sha256": "3801adb37f0fc48beaaf54b4037f13c3feeae6c82c2c83648e182cf2ba601007",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/apps/flowcat/flowcat.flow",
+      "sha256": "6be42dee556e8dc1347b6ac4cbfd80ce9521e0ebb9e79b55c6fad6d54185d38a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/ast_spacing_edgecases.flow",
+      "sha256": "5b958b71ddf751f13ab8806a89bc49b9adebe654cc133899cf28ce6333fd0ad5",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/call_expression_probe.flow",
+      "sha256": "3641dc07f744d5930303406616cb76e42dd6d697003a9084fef9e75d78ff3e47",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/canonical_type_spelling_probe.flow",
+      "sha256": "86c6c2e81b5654ec14b0883568e16b8ba7690f1a43827464b1518df42182cf9e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/control_flow_unary_probe.flow",
+      "sha256": "06881f68dc35fcfcfcf937abba4c7ca2b90c12d589d4b9f0df32d28241dfbae4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/else_if_chain_probe.flow",
+      "sha256": "8a599714f7fccc12005c2b220f2b6044bb59728792683a400ceb63ac12bd7b54",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/else_if_final_else_probe.flow",
+      "sha256": "60356560c276d8c7ec46031a7b0ffcb1814a51cb5af6618e465a7546c2250192",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/expression_kind_probe.flow",
+      "sha256": "47e62ff9fe3c99eadaa65d3cd17e70057770fbe984eabb4f72fa295013f270dc",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/expression_pool_probe.flow",
+      "sha256": "98b37d8fc422927a5dc0d264b6295f349222e5adf5922670baef6d2c528bdb33",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/expression_presence_probe.flow",
+      "sha256": "28740e6489775c48aae38de73164ebec02fa730471f891780ff1b0ab39e7bd58",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/fn_sign_galery.flow",
+      "sha256": "89625283e8a98e509e03b3f5d0315384c2bf026d711a4e2b5035a90efd031dd6",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/function_signature_gallery.flow",
+      "sha256": "568bed53dbefe49ea4c7314f02edcaa5eba06f85033978ef6b808f9ef2d23e61",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/index_field_probe.flow",
+      "sha256": "bc41d6d2e4ebfc87e2723b78701f79026239056eabd9ca130851ac92b5ab4372",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/literal_expression_probe.flow",
+      "sha256": "402435eed792e5b767d4159987b26eb7e88dba3731e19aea13f3d818773b620d",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/nested_body_probe.flow",
+      "sha256": "3e962752b702f9c753afa993621d7b06e9f4d739d25945db5653d192a26f626c",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/nested_conditionals_probe.flow",
+      "sha256": "4de622c5412913a7f915f0c6bd51b15da81387b15da6fc28f8937e6b38b0a19b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/operator_expression_probe.flow",
+      "sha256": "4d380c7d939b17dae9b6e49f64d127a6a2a26837b188bc04ce62f575a902667b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/ordinary_else_probe.flow",
+      "sha256": "ad972350c4fb30ebbdae1eb834ae6e0a4b4877ae59ec64a31e0adbd1d2c29147",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/parallel_independence_probe.flow",
+      "sha256": "940b1b90168bc65b1f047027b63fbd8fb410d197ee5972dbadef665ed7d635cf",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/placement_statement_probe.flow",
+      "sha256": "61013c73f75028575c8aef7322440f5c62769f50e8672d3f33fc692e88b4d258",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/precedence_expression_probe.flow",
+      "sha256": "1f1712e274db49168c773df3d33f79c59eb95e37d29a1a25cbfa7427e47735e0",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/recursive_expression_probe.flow",
+      "sha256": "e088404228c22c10cad6fa7670eacda94f623f063770d00e94c52f13cd03d20a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/statement_assignment_probe.flow",
+      "sha256": "ad9645cf12e087a26e9b8a52e4ac5fc2dfbdf6c8d698cb9bfb52dae67ac87ab6",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/statement_condition_probe.flow",
+      "sha256": "c7b1049ec2c7a69a612d7d568ef0d2082420c8ac72fc1bc0c7107cf09d014d1e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/statement_else_probe.flow",
+      "sha256": "fbda3833ed60f76bab5a164774408de3090582795460ebc046e4465b2194f5ff",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/statement_initializer_probe.flow",
+      "sha256": "c476c154a604a47732274ebe620c8d100b117f6807603daab9ddb9adbb8c054a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/statement_return_probe.flow",
+      "sha256": "d5eb72fb73a17fa766311e0436cb040bf81af7558ae678725e15ecabb49589a5",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/structured_value_probe.flow",
+      "sha256": "82320881bd1eb46c6fc1214920cd7fe4e3cd7995f84df127f8bf5c2caa6b37cc",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/type_reference_probe.flow",
+      "sha256": "49d9bfb754fd325ae79d107f9e3487d6de4c4edff9a5a4b038301aa56c700432",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/ast/unit_symbol_projection_gallery.flow",
+      "sha256": "dfc99287b299db467bbf6740d805f95ec18e3a7742ed4c928fc81a89fb240c2e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/bootstrap/shared_scalar_classifier.flow",
+      "sha256": "df5f7767316f2b3284a204bb83af1d6d86d801e89fd117a18f3a82722755b4a0",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/abi_file_uninitialized_write.flow",
+      "sha256": "6e9a62d7ca2d8f5e25f2d5766223b077fbeb24ba4b3878f249797ff78d3d1521",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_abi_type_missing_contract.flow",
+      "sha256": "49d348fd792ce15fccf557699b87923b851c1e8e712374a917d70f37548e6856",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_array_initializer.flow",
+      "sha256": "6d7d1f422855fb6375856fdbe5b18d239102c19216a447124db88cad99007759",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_array_rank.flow",
+      "sha256": "08bdebc8b68bd2cf96186b6601447128126e38304878d43b8ba58e74247736cb",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_break_outside_loop.flow",
+      "sha256": "3a3566aa5ff7603dfdc87c3a5ec53f98d7e56e7cd8102c233c85f1e0a52b120b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_compare_to_int.flow",
+      "sha256": "27655a5cfcc398f3b0a724d61f99619dd2b159269949483a20db68e9e72eedcd",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_continue_outside_loop.flow",
+      "sha256": "21c03e93a0169d2db042e2a544e8e24b781e4e39c4aacf57a2ed0785a60d894b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_fn_recursion.flow",
+      "sha256": "a16902ea5967dbdd20cc20bc1069421cef82a4dc7c4fa4375b7a4397edd0725a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_fn_wrong_arg_count.flow",
+      "sha256": "4613488c33f768ad6031b7375d4f7d695f41a21f9bbe0367e68b24ff311cf580",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_if_empty.flow",
+      "sha256": "56406ed40be257dce9df7c9eda332458db6f0c5aa62ce2047a2f1ef75bc24012",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_if_int.flow",
+      "sha256": "7937179e464968ebe2ac73f6e11f96b478583d88da80bb367515962c4614a496",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_if_shadowing.flow",
+      "sha256": "d1f0fdcb2c86d5de562cb37b1e5da3652fc360371f4ab7ad4ac8ce2b2dbb6048",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_if_unbraced.flow",
+      "sha256": "87b9349c66c84e9ecf93f86a79e8048a7b582f6b5283f467ae8e25e8315a7419",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_import_cycle.flow",
+      "sha256": "0a8d513d522510e1b64e7ce09c3ca817062a8c9d9e72c0a36a3b99620f3b2f51",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_import_duplicate_fn.flow",
+      "sha256": "673731c5b7e4c657248a8226d39361fb54945566415f120674036772c60fbf72",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_import_main.flow",
+      "sha256": "c4b46666ad900e283c881fa40789ac2c553ddd951b2c865d9a61868405a224ec",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_list_unknown.flow",
+      "sha256": "2974aef90bbdd7af27b833a56227c50685f376e7cf35813621ca85015a0e3449",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_list_wrong_type.flow",
+      "sha256": "23a3902ff1a5333a5c88d19ec3a49abd4aff3cc13bb2d9faf4851bb32cd2bd63",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_record_field_type.flow",
+      "sha256": "3148b5b9dd6cfc0ff74bdbf376b449c53580e7450de76420cf260784bde1e33d",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_record_missing_field.flow",
+      "sha256": "3b9a51e814d59c189e15e325a2a9012a45c3ea9739fda8ca8b3803f4c5cf3b9f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_record_no_such_field.flow",
+      "sha256": "e0b56f5ea7ed2844df4a6d9929d91db85f90771a296b3d663279b945a1bbc017",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_record_unknown_field.flow",
+      "sha256": "6f622036210b505ee09253f77e31b0eb9688632a65ac4eaaa516131c9ed36cff",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_shadowing.flow",
+      "sha256": "6db1ee1c90365ffafba6b3dadf996b9bae1cac1d17feb78e22d6d3a575c979b9",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_type_unknown_base.flow",
+      "sha256": "3084fe2dc3da781c288037da7e836626096c874a0338e9dae19feaa34d306f5e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_uninitialized.flow",
+      "sha256": "97c1c92223109d993c96b4af88779cd9e6a1e4729eec932627083b22230bd3d3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_uninitialized_structured.flow",
+      "sha256": "b9edc0b6aa9a9d69c21ebb0b3616107d06e7b4b5b0489808412e42e437de15b1",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_unreachable_after_break.flow",
+      "sha256": "80a7a554f405657a00cb54bb903da115e969ca02477aa4c978656427d58c356b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/bad_unterminated_block_comment.flow",
+      "sha256": "3af38440f6176a9b7e6b7a50c99ba5cc4f1fe7c187310dd120f0733eda17fde3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/fail/canonical_operation_gap_print_int.flow",
+      "sha256": "9be11456c8170035248d8633ed0f7f87988c994db7e62c70fd168ad5b1163726",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/integration/matrix_workload.flow",
+      "sha256": "3173d3ce7f2d91d799014b19ef82f57967c6e3f6d938458c57cd832e34235a42",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/integration/multi_target_service.flow",
+      "sha256": "0c9092f4182adda88db867e274234883bb020b0dd1417e86c9a9acb3a5a14e9f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/integration/numeric_workbench.flow",
+      "sha256": "38d19161705423269435798200796fb72b2bbc4656f8ea6326aecb44ce0fda30",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/abi_strlen_main.flow",
+      "sha256": "8b847a057c86e90717392779a34cbcf4ec097dcd51c8b44b7955a2024f0176d8",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/array_demo.flow",
+      "sha256": "c7afa40bde4981e41f9ceb69bb99139ddb0d1dd2513732f6b4cc25a52db11f58",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/bool_demo.flow",
+      "sha256": "22c42578e3ff123c3008a661865fe2e8b42a17bfa621b1d5d23650dc7399ce35",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/bool_loop_demo.flow",
+      "sha256": "395e4e733e1e2f1895c7698d6db04437e8c02d97647edac1fd2d552c13133885",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/bubblesort_compound.flow",
+      "sha256": "8261ab4194a80a39b8cd79821faf756ff79c3342f2cfbb194349a04a0a9e620c",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/bubblesort_indexed_structured.flow",
+      "sha256": "cd9035013db9356aa1366c597c881f07df2d8700829815c56e34692d3e2cabd9",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/capable.flow",
+      "sha256": "b31223d20f785dd2162f7910c08f3b5434691513a81b69d653863de7af3480e6",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/capable_imported.flow",
+      "sha256": "cd05e8f62f413bef110834fde9623b6d3f9563e4f45c46c751f58db5a0e0bfe2",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/collatz_compound.flow",
+      "sha256": "984097fbb9c742c91f9e68809e208d68efdd913227ae0567dcfbdd079757bc83",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/collatz_structured.flow",
+      "sha256": "c42c1c6eea1657f3919351f321eb8ca3b833d15f489fee2222ed6af5bcbd7bab",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/comment_demo.flow",
+      "sha256": "d76e2e0988f8636dbfb53afad897c5f7d91b09c440ea239c3db9948288eba5d4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/compound_expression_demo.flow",
+      "sha256": "5bdc84c6fd6039e028275e544706358c7b46cb21d7ddac79dbf4811ef4d175f3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/countdown_structured.flow",
+      "sha256": "816c41a29e6ed939bb202f149178af1caaae1800208b816be96551626ef0e18f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/cube_demo.flow",
+      "sha256": "7fdbe56bf01594716a741cc7b20fb40c9aed469172b249637710bd988ef6ee20",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/cube_demo2.flow",
+      "sha256": "7e8ad1f12c24be2013057a508f8433125478fe042e08d81f56d9e932254e34bb",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/else_if_chain_structured.flow",
+      "sha256": "b0f1bdc8ea95f0f66c6f9356af3a517b2c83b6b484ba2ec30bab30b9439e0539",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/factorial_structured.flow",
+      "sha256": "d150f743de6e2557ddb7ff266a1c9d1fd04407885133687482c6660e5334c457",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fibonacci_structured.flow",
+      "sha256": "fb4a65b3116423dbf8464786658b9bfedf8460d7dc0b1b560b206c6d5ca83261",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/first_even_break.flow",
+      "sha256": "c9a17bb659583e3f1139415aa01bd5b7adf79793fb9099796bfd1741be60c464",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fn_bool_demo.flow",
+      "sha256": "0541ce6da86dfb657592b52ac7d8560a8390796b5772aaae12b6b7ceb086dd7a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fn_canonical_demo.flow",
+      "sha256": "0ae418e7a4791aed8d72470a3eefb1f2199c1f2201ba38ce3a34b4be9596b6f5",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fn_collatz_next.flow",
+      "sha256": "e90510ca795ed27ccc3e17486f0d3e6637181d5c12d2abdf34585c4610543078",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fn_demo.flow",
+      "sha256": "879b7d9fdad18079f84c479bd7c87c9d45eaa2992101dbf16eb574fbcbd626b1",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/fn_iterative_factorial.flow",
+      "sha256": "4345c4cc434b7100bd8767ed3897ffe2ba1657d06f617a36d3c50ef8b3af081f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/gcd_structured.flow",
+      "sha256": "06cc74c4debcdc11a7812d436bd8860998cea0b81ab304e37940dcf75ae317e4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/if_without_else_structured.flow",
+      "sha256": "c302d52b28c64710b5719065f7880e4804d250a80e8d923b5806545ac24be008",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/import_demo.flow",
+      "sha256": "ee96f05695006cd07baee081400a4a20055a7365b1f76845a22cd295e0e40d79",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/import_repeat.flow",
+      "sha256": "785085457718654598a805fd560be75d6373dbc108558e8aaafc118abdbcbc5f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/internal_nested_record_demo.flow",
+      "sha256": "6d8f4b92ca3e81b64c14af3af5d5781bc1f9683c9f20d8ae7ebbfc657c15866e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/internal_record_demo.flow",
+      "sha256": "43624ff488c3b568f4a5c29d87cd7703844399d7729ebd4e4b029ded447c48b4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/list_index_read_write.flow",
+      "sha256": "319379c1197026fe6e500c733f16952117773dcc5a9e841537f369ea84d6ea3a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/matrix_multiply_2x2.flow",
+      "sha256": "8830ffb2a3b4f3698e12d9cb2f1e83a165b334135007974e00ada43224653514",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/nested_break_continue.flow",
+      "sha256": "8972668c0e5920b26bb4782d30d4b7cfe83e95c1b55baa53bb19869b8e0577cb",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/odd_values_continue.flow",
+      "sha256": "a1cdfde3a7228bb8dc68de5418ddb24c272cc79c3b71cc18b420de02bb8a99bd",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/power2_structured.flow",
+      "sha256": "eb97fb642c477e213feff9ce4c6fd52efc7a49166787267686aaaa2d8ef91083",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/sum_1_to_n_structured.flow",
+      "sha256": "d5c4dfd4e673878033fa07af1cd52e06b1d8d8ab074ee16e0e821839a5f7273b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/sum_list_indexed_structured.flow",
+      "sha256": "4e4f1062fed4969b8084d537a7d3e252ef02e73d8ed132d9a6e6b7652d322882",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/pass/tinyvm_provider_labs.flow",
+      "sha256": "625552542b1bbacb0468c54dc9b18003f827fc52ca51affac1a55c79cbc0ace7",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/support/countdown_sugar.flow",
+      "sha256": "115d2aa46be9187703c0744a071c6cd7688d934d770dc0b3bc15163b1ff435c4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/examples/support/sum_list_sugar.flow",
+      "sha256": "b4623aec7b77899de04e4232be4ca79b69cbef8508a228960eae2783fdce73d0",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/include/flowmini_lexer.h",
+      "sha256": "ca8a06f6dc1e1f2a54b1869f843d1f96d4586beb66c624a0b5f5fe66147dd858",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/include/flowmini_parse_validity.h",
+      "sha256": "6348581f6b62fd8eec452a7b10a4f8ca5e9e0e770fe27b146148e497801422b0",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/include/flowmini_scalar_source.h",
+      "sha256": "c72c9fe3b9cd314cf79fd888455ea8d59d5c06e635f471a3dd0b127ba4e841f5",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/src/flowmini_ast_builder.cpp",
+      "sha256": "6ed105ca257c183a74b73d2daec5fa54850855408a97d114cf80576bc63fc222",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/src/flowmini_lexer.cpp",
+      "sha256": "83596c31ae06a0ddf4f88f9dd9d777ad8924af50fb11d0cabe834d56ba2317fb",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/src/flowmini_parser.cpp",
+      "sha256": "44da51cc88169a30dba13f82be980c965114a7ab283c91b56c53a2430fda8b70",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/collatz.flow",
+      "sha256": "da22c3d3d294deac6031782a73cdafadbb3a3fec74cfd2066c8da2edea3f9f54",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/cycle_a.flow",
+      "sha256": "9cc0d0c6803dc9234898cb387658e723494df7725b936c4e2500514aef587fd0",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/cycle_b.flow",
+      "sha256": "4a11054aa886a79709ba7392f8ad44e5f2a71b521d0e05e83a567013f0dee1b4",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/main_bad.flow",
+      "sha256": "06152c7c335425b265816d1f8feeabf65539d8f26404617577e971886d49595d",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/math.flow",
+      "sha256": "30b32873c22a5c51f2ff02547da8606ca1c092b318aa9887da3a9b5a67f7baa7",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/numbers.flow",
+      "sha256": "a6975c800f2842259dacd7f1eae13d248db5f88d67e23d29aceb005b90f64aa8",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/std/other_math.flow",
+      "sha256": "bd2c45cbb9aa3c1b5b2c84e1c8d1095f00ad4ea20fa682b52be2669850397b86",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/README.md",
+      "sha256": "379ea5a82466ebd24c63045b3f2701a6ee27da6cf15972f68f8a943c883c66cd",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/call_expression_probe.ast.json",
+      "sha256": "b21ccc9708d66e468c8af6a43d9ad95582f9464a65410e67d71c5c3e3ccdc454",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/canonical_type_spelling_probe.ast.json",
+      "sha256": "71776034ea20c9adaa19cd2c07919a51021ccd0d730118f734c7153feb2947c9",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/control_flow_unary_probe.ast.json",
+      "sha256": "9c6d5f97adb065f7eeb5e2dd88e5062e63810dc72ff10e7cce2ac93d311e448c",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/else_if_chain_probe.ast.json",
+      "sha256": "b4bb931e7bee134dc67312b0786ffe82422d5d97706b0176a1e072c774355632",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/else_if_final_else_probe.ast.json",
+      "sha256": "965e754195c2fe8b2a0e078da5ae5be6376301f39ce2b04d25014fc60e6fc818",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/expression_kind_probe.ast.json",
+      "sha256": "eb1660314d6ddbbca4893666d6057be1c57249792265a767b0b0bacb4681e90e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/expression_pool_probe.ast.json",
+      "sha256": "7ecee548eba4fa5a151901e8c54a2b093fce42a37e87d589bb0079868074776b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/expression_presence_probe.ast.json",
+      "sha256": "02090d8b2b2648f6bec88af192f3a5201ef0f3029c4328e6d5d6a1f7cbebbbd3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/index_field_probe.ast.json",
+      "sha256": "ae933f07e3c07154f98f5c803118d6ee9017a498cdf7d532bea6518cc1e8e263",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/literal_expression_probe.ast.json",
+      "sha256": "dbad83d0cfe06c38deeaabb70d19c4dc1373ed10f0ae7c28aa1e5257e2865fc3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/nested_body_probe.ast.json",
+      "sha256": "7d4d568c21ffeeb5799acfa0dce51374fbce5dfe628683c075ed673655dbc61a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/nested_conditionals_probe.ast.json",
+      "sha256": "0345ba4d6d48b993deb6b6966d73effc1f5a60bd051de552cb64f1cbc9aa639b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/operator_expression_probe.ast.json",
+      "sha256": "f81cba59a79ae482dcaa5f2500feb361c8671fed53dbd9042a41f821ec3da467",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/ordinary_else_probe.ast.json",
+      "sha256": "d2bffbd90b398bca48a0e6fdf37dde8bc9965bb8725db7f147bb61db8dfb385a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/placement_statement_probe.ast.json",
+      "sha256": "4380fa03b851a7899c988e4c2abab00ef489a1be514762933e6edb306520948d",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/precedence_expression_probe.ast.json",
+      "sha256": "6ef8e3d48246c272cdb3edc64d87309e7ec051ac56e97fab11ae797ebf7c1242",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/recursive_expression_probe.ast.json",
+      "sha256": "8ca229fb8a48b748a95f18fec37da09a70aee5fae7e9b56702169afa244899c2",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/statement_assignment_probe.ast.json",
+      "sha256": "be89aca3d46b77db20d043bf8a8a8688f9d54d76d832611c77fafde33dd31ba8",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/statement_condition_probe.ast.json",
+      "sha256": "2dced6d4a391bfa799fd264e73bb01602aa6dd68930bfb626acb401cbb71b6fd",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/statement_else_probe.ast.json",
+      "sha256": "420959bfccdd6b2632de64cdead3035e67f765f70e8d21c197dff9791852d010",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/statement_initializer_probe.ast.json",
+      "sha256": "f7fd1fc04787a5d900743a778be129ff5adaa5526ec39ecf47425293dea19a07",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/statement_return_probe.ast.json",
+      "sha256": "e2c8841a2b43a6c235896f43792cf4bf5d441bcab72f362ad0f2b1d719bd1eba",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/structured_value_probe.ast.json",
+      "sha256": "ca309bb66a496c0c6f2a3ff4d223672afe51d0b0f3d5e14d55d994c9e9a74952",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/ast/type_reference_probe.ast.json",
+      "sha256": "6b6e2eb391d9a5dd91d2810d138ddfb8fadf5a121056ac66c152685588f92774",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/control_flow_unary_probe.lowering.json",
+      "sha256": "43e6bb71abe50983881542c6cbff11e6721e79fc625273057236a842522db4fe",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/import_demo.lowering.json",
+      "sha256": "4fa7aeb5fdd8491a036dbff26fbe74966e5756b035265cc0dcb7b06867001954",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/placement_statement_probe.lowering.json",
+      "sha256": "3ae886929c9f06e0edc41c5fa362d81f98c1833550541516d4b4bd715bc54af1",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/statement_assignment_probe.lowering.json",
+      "sha256": "92f550439a86f24a4ee343def9029d61c362f284a671b4d245b39278ac317d80",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/statement_else_probe.lowering.json",
+      "sha256": "26729ccc977a39a51c9c0a183a0ebd29f675e2dffc99cd91490272674cbdbed3",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/frontend/type_reference_probe.lowering.json",
+      "sha256": "792d2ba3b7d70dfb97af64e4974a4b7c9b3aac316299079afa4a905770ab288e",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/canonical_type_spelling_probe.symbols.txt",
+      "sha256": "d7e72fca2fd6f4ae2fb14c7ed9f434a357866e301d0e5a22f7350326fdea982c",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/function_signature_gallery.symbols.txt",
+      "sha256": "3eda65d5adeb3f39859b68c6fe6516afdf5bc668f3138afc7f26f590c81c0281",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/import_demo.symbols.txt",
+      "sha256": "698e55223f2468a37285ccfce77537a43aabf47c98c43078c038e7398563055b",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/placement_statement_probe.symbols.txt",
+      "sha256": "6b96870024696b1fa437dfb45a9c8b8b3ab5cdb06fcd7f2a0b57218b6bca623d",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/recursive_expression_probe.symbols.txt",
+      "sha256": "ba522da6440cf00616523c66b3f411da862c0e253b0d1c203f69e9afbf58af4c",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/statement_else_probe.symbols.txt",
+      "sha256": "6fc07379153f286093605a2d00b461d83962086f6ce7993aed3beb737131a3d2",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/statement_initializer_probe.symbols.txt",
+      "sha256": "3ed67a472e35be554d685730fadc434495f064fdf56023ada0aa75c0364f268a",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/structured_value_probe.symbols.txt",
+      "sha256": "524740c7ff9787f3f03a0b6ff2ef2d014dbd3ac623cc8d5c4c89ea68b54fe34f",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/type_reference_probe.symbols.txt",
+      "sha256": "febc6dcfa6060f1ba2570dcde8836d9a71565c54ae8f20d9c9e94f7f7155f745",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tests/expected/symbols/unit_symbol_projection_gallery.symbols.txt",
+      "sha256": "9e27a1fa1c7df072ec692d69c4c9fc721949aa87534239696a0a2ba35a5613e1",
+      "executable": false
+    },
+    {
+      "path": "Lyraform/compiler/tools/generate-flowmini-ast-report.sh",
+      "sha256": "3d019143ddbde798e8e3f94ab2ff7c174971ba9bb9334432867416c95becaf31",
+      "executable": true
+    },
+    {
+      "path": "Lyraform/compiler/tools/run-scalar-source-path-tests.sh",
+      "sha256": "eeaeb43deee46d0879fb6762e99c005e6c7f43f02a227d1acfae1508c9d874f7",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/include/tinyvm/artifact_v2.h",
+      "sha256": "7956a7006adc890fdc09ff7dea3ec92c2dde634ed09bab3c9b320a5f35e2c53b",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/include/tinyvm/isa_v1.h",
+      "sha256": "d0faf677e88de7be8215a92b7936cc64a8797e1a0544deef773afd791055792d",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/src/artifact_v2.c",
+      "sha256": "79bb6bf91c1c23f780772b2210344fe575bd1befbac5ef7261f8742116a26ff1",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/src/isa_v1.c",
+      "sha256": "7c1d370bc207e36a6deb18729533bb9e8d2ff7a23c3dfe84f8760f45ce430ba5",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/tests/backend-lowering-boundary.sh",
+      "sha256": "ff39a0da915c68da8cf6698f17397464525898949737f4ed743f30f4d5085c57",
+      "executable": true
+    },
+    {
+      "path": "subprojects/TinyVM/tests/isa_v1_conformance.c",
+      "sha256": "0dc8f4c36b8e977a6bb1d0277b8d6190c25bcb47dd8305ef2817bcefaf0bce5d",
+      "executable": false
+    },
+    {
+      "path": "subprojects/TinyVM/tools/lower.cpp",
+      "sha256": "7fdb926ad4a4d749c38ce96426ea7d5f4c39a560783beae63183f91f6fda7350",
+      "executable": false
+    },
+    {
+      "path": "tools/run-flowcore-pass-corpus.sh",
+      "sha256": "5795eec2032c7df602fa66a6a2cd21549e398f18c69272e0f5a874715e03f27e",
+      "executable": true
+    },
+    {
+      "path": "tools/test-arithmetic-division-canon.py",
+      "sha256": "6147cbb316b2f8d201a2ae53e4635cbca0f07f3cef9968f3aa0b67e8a55c56e5",
+      "executable": false
+    },
+    {
+      "path": "tools/test-callable-lowering-boundary.sh",
+      "sha256": "e16d1dfbbdb13fa5b2895772da08590c9aaefa85d57a595f5bae23c65438f313",
+      "executable": true
+    },
+    {
+      "path": "tools/test-consolidation-c1.py",
+      "sha256": "64f58aebd5851cd7b289219e89da4e13e50aa01bc6b9d7535a54697a04709850",
+      "executable": false
+    },
+    {
+      "path": "tools/test-consolidation-c3-2-memory.py",
+      "sha256": "45b735f40830377cc9ff945eb6f3c8cc5e08f5f1602081891c191178b448a492",
+      "executable": false
+    },
+    {
+      "path": "tools/test-consolidation-c3-2-replay.py",
+      "sha256": "af3e888c0c99717bfbd133a89b45bddd84aaee75dcaedea824390a24ee211eba",
+      "executable": false
+    },
+    {
+      "path": "tools/test-explicit-integer-width.py",
+      "sha256": "3d092429dfceab6b21288d1444243bf46a044423f1753adb777a5cb0a0b9cd51",
+      "executable": false
+    },
+    {
+      "path": "tools/test-floating-exceptional-precision.py",
+      "sha256": "eae7e0af4680b3f2ad4c0e81d30564142d7f7e6211b1a4a23b499815fe5cb330",
+      "executable": false
+    },
+    {
+      "path": "tools/test-flow-less-ncurses.sh",
+      "sha256": "23e604585e81ba19e54e6e158c6c060fe1cee6ec1fe0cede007d0efe3e8c0f1f",
+      "executable": true
+    },
+    {
+      "path": "tools/test-flow-less.sh",
+      "sha256": "18ac3ca8cf618a9a04b6dcc4a3c0ec9310322891c9edd67b712508bac089ba32",
+      "executable": true
+    },
+    {
+      "path": "tools/test-flowcore-graph-routing.sh",
+      "sha256": "eb565fc585622f0f0b5c08cac91d2daed682890381867dfe533b0d2c803b136f",
+      "executable": true
+    },
+    {
+      "path": "tools/test-graph-lowering-refusal.sh",
+      "sha256": "9432783493139092a5018c883dc3f407a9b8cf7d4f2027fcc6e8829b324a8ed4",
+      "executable": false
+    },
+    {
+      "path": "tools/test-integer-conversions.py",
+      "sha256": "ecca1cb2be0a6ee24a9ee31b725d6e042ba6fe04e16c93ab829a571448949291",
+      "executable": false
+    },
+    {
+      "path": "tools/test-native-source-graph.sh",
+      "sha256": "8ee437fc675a96122e79859027948241b18d8539b47ae841a84ead81a62b39ec",
+      "executable": true
+    },
+    {
+      "path": "tools/test-numeric-promotion-canon.py",
+      "sha256": "55b051f9381162576a9b8d7005322ab239ccf0293b0e899ed69b39bdfafc7927",
+      "executable": false
+    },
+    {
+      "path": "tools/test-ordinary-call-record-admission.py",
+      "sha256": "89a4516775cb62e9e7d921a3a69314d80d7f181f933fae2827753aead355cc28",
+      "executable": false
+    },
+    {
+      "path": "tools/test-provider-call-identity.sh",
+      "sha256": "aaa171e6915c5e1e9f6118b24285a37cbf642ca6d5be892ae2aaac0267a8a3b1",
+      "executable": false
+    },
+    {
+      "path": "tools/test-record-initialization-admission.py",
+      "sha256": "24db156c1eae73c44499bbf8a8e9b6d20d0094a67dfa125ed33fcf1ff92ff294",
+      "executable": false
+    },
+    {
+      "path": "tools/test-refinement-aggregate-fields.py",
+      "sha256": "6ed67237c92c989462aa87522aa4fbf95c339d5d94bb13ab70ee567eb07adf23",
+      "executable": false
+    },
+    {
+      "path": "tools/test-refinement-assignment.py",
+      "sha256": "d6f4bc57ead9357e5557e2233cd2c27fdff5bbe68935095752a4c163429814eb",
+      "executable": false
+    },
+    {
+      "path": "tools/test-refinement-construction.py",
+      "sha256": "6cb00a203bc4343f98f5fdb677a91e341ae90b7b25080509052bdfd913b0c063",
+      "executable": false
+    },
+    {
+      "path": "tools/test-refinement-function-boundaries.py",
+      "sha256": "bfe6b37dc237154bcfe1e68cf62a3c1389f8508ff11fd13673e7b50bc78a94c3",
+      "executable": false
+    },
+    {
+      "path": "tools/test-refinement-nested-aggregates.py",
+      "sha256": "ba94cccddfd94476105ec4d6e1f7be8f38b1c654abb6042073e19d8c5c4fdd20",
+      "executable": false
+    },
+    {
+      "path": "tools/test-source-graph-artifact.sh",
+      "sha256": "1da730e57e083b234403bc6785690a556368004218f341e322392665250e5edf",
+      "executable": false
+    },
+    {
+      "path": "tools/test-source-receiver-frames.sh",
+      "sha256": "0ef80f92c874a7889fac267c6bec65ffd50b02f2e1287544976692b65c46c4d5",
+      "executable": false
+    },
+    {
+      "path": "tools/test-text-outcome.sh",
+      "sha256": "8803541364b84c2bf4c5545680153caedf90e9e96b21a6f4569df2026ce3730d",
+      "executable": true
+    },
+    {
+      "path": "tools/test-tinyvm-pure-provider-parity.sh",
+      "sha256": "e135ce908bbae7f1b8ee6284eb51eed1f0cf188faa77de25d7e3a32bc179f8f1",
+      "executable": true
+    },
+    {
+      "path": "tools/test-unreachable-invalid-branch.py",
+      "sha256": "3be869fe059f74398b2f9cd0326c7103ca404fba8c64102fb2f630c44f549c72",
+      "executable": false
+    }
+  ]
+}

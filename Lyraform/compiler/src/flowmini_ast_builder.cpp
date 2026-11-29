@@ -463,8 +463,10 @@ namespace flowmini::ast {
                     // The standalone `record` form uses `name : type`; the
                     // older `type` record form spells this `field name : type`.
                 } else {
-                    ++i;
-                    continue;
+                    // An unrepresented clause must not disappear from an
+                    // executable record. Cross-field invariants are outside
+                    // this bounded promotion, as are other unknown clauses.
+                    throw flow::DiagnosticError{"ast", "unsupported clause in ordinary record declaration"};
                 }
 
                 if (i < tokens.size() && tokens[i].kind == flowmini::TokenKind::Identifier) {
@@ -901,6 +903,7 @@ namespace flowmini::ast {
                     is_main_token(token) ||
                     is_import_token(token) ||
                     is_type_token(token) ||
+                    is_record_token(token) ||
                     is_abi_token(token) ||
                     is_identifier_text(token, "consumer") ||
                     token.kind == flowmini::TokenKind::KeywordMain ||
@@ -1058,6 +1061,7 @@ namespace flowmini::ast {
                 case flowmini::TokenKind::Star:
                 case flowmini::TokenKind::Slash:
                 case flowmini::TokenKind::Percent:
+                case flowmini::TokenKind::KeywordDiv:
                 case flowmini::TokenKind::Less:
                 case flowmini::TokenKind::Greater:
                 case flowmini::TokenKind::LessEqual:
@@ -1090,6 +1094,7 @@ namespace flowmini::ast {
                 case flowmini::TokenKind::Star:
                 case flowmini::TokenKind::Slash:
                 case flowmini::TokenKind::Percent:
+                case flowmini::TokenKind::KeywordDiv:
                     return {30, BinaryOperatorAssociativity::Left};
 
                 default:

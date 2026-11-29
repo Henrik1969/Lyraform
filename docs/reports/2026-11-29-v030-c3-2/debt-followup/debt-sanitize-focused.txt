@@ -1,0 +1,16 @@
+Internal ctest changing into directory: <sanitize-build>
+Test project <sanitize-build>
+    Start  33: text_runtime_boundary
+1/5 Test  #33: text_runtime_boundary ............................   Passed    1.82 sec
+    Start  35: text_recovery_boundary
+2/5 Test  #35: text_recovery_boundary ...........................   Passed    0.97 sec
+    Start  55: tinyvm_runtime_text_parity
+3/5 Test  #55: tinyvm_runtime_text_parity .......................   Passed    0.78 sec
+    Start 147: flowparallel_matrix_benchmark_allocation_fault
+4/5 Test #147: flowparallel_matrix_benchmark_allocation_fault ...   Passed    0.02 sec
+    Start 154: flowparallel_cuda_execute_allocation_fault
+5/5 Test #154: flowparallel_cuda_execute_allocation_fault .......   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   3.60 sec

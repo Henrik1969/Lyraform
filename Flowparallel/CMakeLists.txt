@@ -44,6 +44,18 @@ target_include_directories(flowparallel_cuda_allocation_fault PRIVATE ${CMAKE_CU
 target_compile_options(flowparallel_cuda_allocation_fault PRIVATE -Wall -Wextra -Wpedantic)
 target_link_libraries(flowparallel_cuda_allocation_fault PRIVATE flowcontracts ${CMAKE_DL_LIBS})
 
+# Allocation-fault tests exercise handle acquisition/unwinding without loading
+# host CUDA drivers. Keep the libraries private to these two test processes.
+foreach(library IN ITEMS cudart cublas)
+    add_library(flowparallel_fault_${library} SHARED tests/allocation_fault_library.cpp)
+    target_compile_definitions(flowparallel_fault_${library} PRIVATE
+        FLOWPARALLEL_FAULT_LIBRARY_NAME="${library}")
+    target_compile_options(flowparallel_fault_${library} PRIVATE -Wall -Wextra -Wpedantic)
+    set_target_properties(flowparallel_fault_${library} PROPERTIES
+        OUTPUT_NAME ${library} SOVERSION 12
+        LIBRARY_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/allocation-fault-libraries")
+endforeach()
+
 add_executable(flowparallel_cuda_execute src/cuda_execute.cpp)
 target_include_directories(flowparallel_cuda_execute PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_compile_options(flowparallel_cuda_execute PRIVATE -Wall -Wextra -Wpedantic)
@@ -53,6 +65,7 @@ target_compile_definitions(flowparallel_cuda_execute_allocation_fault PRIVATE FL
 target_include_directories(flowparallel_cuda_execute_allocation_fault PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_compile_options(flowparallel_cuda_execute_allocation_fault PRIVATE -Wall -Wextra -Wpedantic)
 target_link_libraries(flowparallel_cuda_execute_allocation_fault PRIVATE ${CMAKE_DL_LIBS})
+add_dependencies(flowparallel_cuda_execute_allocation_fault flowparallel_fault_cudart flowparallel_fault_cublas)
 
 add_executable(flowparallel_matrix_benchmark src/matrix_benchmark.cpp)
 target_include_directories(flowparallel_matrix_benchmark PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
@@ -63,6 +76,7 @@ target_compile_definitions(flowparallel_matrix_benchmark_allocation_fault PRIVAT
 target_include_directories(flowparallel_matrix_benchmark_allocation_fault PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_compile_options(flowparallel_matrix_benchmark_allocation_fault PRIVATE -Wall -Wextra -Wpedantic)
 target_link_libraries(flowparallel_matrix_benchmark_allocation_fault PRIVATE ${CMAKE_DL_LIBS})
+add_dependencies(flowparallel_matrix_benchmark_allocation_fault flowparallel_fault_cudart flowparallel_fault_cublas)
 
 add_executable(flowparallel_runtime_planner src/runtime_planner.cpp)
 target_include_directories(flowparallel_runtime_planner PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
@@ -113,6 +127,7 @@ add_test(NAME flowparallel_matrix_benchmark_diagnostics
 add_test(NAME flowparallel_matrix_benchmark_allocation_fault
     COMMAND ${CMAKE_COMMAND} -E env
         FLOWPARALLEL_MATRIX_BENCHMARK_ALLOCATION_FAULT_BIN=$<TARGET_FILE:flowparallel_matrix_benchmark_allocation_fault>
+        FLOWPARALLEL_FAULT_LIBRARY_DIR=$<TARGET_FILE_DIR:flowparallel_fault_cudart>
         ${CMAKE_CURRENT_SOURCE_DIR}/tests/run-matrix-benchmark-allocation-fault.sh)
 add_test(NAME flowparallel_exception_containment
     COMMAND ${CMAKE_COMMAND} -E env
@@ -174,6 +189,7 @@ add_test(NAME flowparallel_dynamic_library_cleanup
 add_test(NAME flowparallel_cuda_execute_allocation_fault
     COMMAND ${CMAKE_COMMAND} -E env
         FLOWPARALLEL_CUDA_EXECUTE_ALLOCATION_FAULT_BIN=$<TARGET_FILE:flowparallel_cuda_execute_allocation_fault>
+        FLOWPARALLEL_FAULT_LIBRARY_DIR=$<TARGET_FILE_DIR:flowparallel_fault_cudart>
         ${CMAKE_CURRENT_SOURCE_DIR}/tests/run-cuda-execute-allocation-fault.sh)
 add_test(NAME flowparallel_cpu_provider
     COMMAND ${CMAKE_COMMAND} -E env

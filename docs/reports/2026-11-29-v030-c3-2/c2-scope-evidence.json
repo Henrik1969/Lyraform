@@ -1,0 +1,414 @@
+{
+  "kind": "REVIEWED_INPUT_EXCERPT_NOT_A_SECOND_CURRENT_LEDGER",
+  "source_ledger_sha256": "9d90c87f8bf8d15ba1deff3ced1956652e7ada47623aade9ce2db62a1de67bd9",
+  "source_location": "protected experiment working tree; original paths/references below belong to that snapshot",
+  "decisions": [
+    {
+      "decision_id": "ADR-0052",
+      "title": "ADR 0052: Ordinary aggregates are independent values",
+      "date": "2026-09-19",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0052-independent-aggregate-values.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0052-independent-aggregate-values.md",
+        "line": 7,
+        "sha256": "826628195d81d2cf24d5e4ab0edbebbbb10592679952d2b407331e128d1304d0",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "main and experiment; identical",
+      "current_classification": "CANONICAL",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted record on canonical main, unchanged on experiment; direction and executable support remain separate.",
+      "boundary": "Independent aggregate values; member placement means reconstruction and separately authorized root rebinding. This law does not admit executable member stores.",
+      "implementation_status": "Finite ordinary-record implementation exists on experiment; C1 refuses unsupported member/index placement before ready.",
+      "verification_evidence": [],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Accepted status in document Status section.",
+      "source_commit": "6ba9db303db453af952327069814c3a607b26d03"
+    },
+    {
+      "decision_id": "ADR-0068",
+      "title": "ADR 0068: Complete ordinary record construction",
+      "date": "2026-10-17",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0068-complete-ordinary-record-construction.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0068-complete-ordinary-record-construction.md",
+        "line": 16,
+        "sha256": "303f78c915ff48c9b734d18200a7dc84b36d371298584779f91587db7cdc0703",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted declaration/provenance in branch-local ADR, checked independently of code and tests; C0 retained this accepted scope, C2 does not merge it.",
+      "boundary": "Complete exactly-once named fields; pure initializers; declared field identity; finite scalar/nested independent values. No member writes, recursive/resource/reference fields, implicit defaults or public ABI layout.",
+      "implementation_status": "Experiment contains construction/projection/copy/return; accepted C1 repairs callable identity and initialization.",
+      "verification_evidence": [
+        {
+          "path": "tools/test-ordinary-call-record-admission.py",
+          "line": 1,
+          "sha256": "82cd2d3b67f3b18c023a9c6d7745cd07b14d01df74d106a6cf904d0b4e0922fc",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        },
+        {
+          "path": "tools/test-record-initialization-admission.py",
+          "line": 1,
+          "sha256": "24db156c1eae73c44499bbf8a8e9b6d20d0094a67dfa125ed33fcf1ff92ff294",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Accepted status in document Status section.",
+      "source_commit": "33e12bbaef6438187be7bf46713cb37b15490699"
+    },
+    {
+      "decision_id": "ADR-0071",
+      "title": "0071 \u2014 Explicit integer width in concrete source types",
+      "date": "2026-11-01",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0071-explicit-integer-width.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0071-explicit-integer-width.md",
+        "line": 8,
+        "sha256": "0bb399fc59f1272c5a839c1b86c7334906c735e9ae00c54b7144e80eac8c116a",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted declaration/provenance in branch-local ADR, checked independently of code and tests; C0 retained this accepted scope, C2 does not merge it.",
+      "boundary": "Concrete integer types require explicit widths; bare int refused, raw AST spelling retained, ABI identity distinct. Family intN is not generic syntax.",
+      "implementation_status": "Explicit-width refusal/migration implemented on experiment; not every named primitive family executes.",
+      "verification_evidence": [
+        {
+          "path": "tools/test-explicit-integer-width.py",
+          "line": 1,
+          "sha256": "3d092429dfceab6b21288d1444243bf46a044423f1753adb777a5cb0a0b9cd51",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        }
+      ],
+      "supersedes": [
+        "ADR-0070-ALIAS"
+      ],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Status:** accepted owner decision; migration in progress",
+      "source_commit": "33e12bbaef6438187be7bf46713cb37b15490699"
+    },
+    {
+      "decision_id": "ADR-0072",
+      "title": "0072 \u2014 Explicit, value-preserving integer conversion",
+      "date": "2026-11-01",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0072-explicit-value-preserving-integer-conversion.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0072-explicit-value-preserving-integer-conversion.md",
+        "line": 1,
+        "sha256": "a7435769f83280f4141e9e46d451a03550f1871c027483c5975c439d290953fb",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted declaration/provenance in branch-local ADR, checked independently of code and tests; C0 retained this accepted scope, C2 does not merge it.",
+      "boundary": "Explicit intent and representability; typed initializers, constant-safe signed narrowing/widening and proven nonnegative conversions to selected 64-bit ABI size/unsigned carriers. Unknown narrowing/sign changes refuse without admitted route.",
+      "implementation_status": "Shared integer admission, LLVM/TinyVM bounded conversion tests; no universal numeric policy or dynamic narrowing route.",
+      "verification_evidence": [
+        {
+          "path": "tools/test-integer-conversions.py",
+          "line": 1,
+          "sha256": "ecca1cb2be0a6ee24a9ee31b725d6e042ba6fe04e16c93ab829a571448949291",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Status:** accepted owner decision; bounded implementation under G2",
+      "source_commit": "33e12bbaef6438187be7bf46713cb37b15490699"
+    },
+    {
+      "decision_id": "ADR-0074",
+      "title": "0074 \u2014 True division and integer quotient are distinct operations",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0074-true-division-and-integer-quotient.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0074-true-division-and-integer-quotient.md",
+        "line": 1,
+        "sha256": "f2eb375c7224517f4d8cf33139f8e6891b58c2591e56f01932754dd61e56764c",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted declaration/provenance in branch-local ADR, checked independently of code and tests; C0 retained this accepted scope, C2 does not merge it.",
+      "boundary": "True / gives float64; integer div truncates toward zero; remainder sign follows dividend. Explicit artifact promotion for int/float +,-,*,/; mixed integer widths still require explicit conversion.",
+      "implementation_status": "Bounded int32/int64/ABI carrier arithmetic and binary64 parity; dynamic integer routing only within 0076 native-graph bound.",
+      "verification_evidence": [
+        {
+          "path": "tools/test-arithmetic-division-canon.py",
+          "line": 1,
+          "sha256": "6147cbb316b2f8d201a2ae53e4635cbca0f07f3cef9968f3aa0b67e8a55c56e5",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        },
+        {
+          "path": "tools/test-numeric-promotion-canon.py",
+          "line": 1,
+          "sha256": "55b051f9381162576a9b8d7005322ab239ccf0293b0e899ed69b39bdfafc7927",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Status:** accepted arithmetic canon; integer quotient, numeric-promotion, and bounded floating exceptional/precision slices implemented",
+      "source_commit": "e9524fc38fbabb7dd6bd8bb7008246d1fb7a4514"
+    },
+    {
+      "decision_id": "ADR-0075",
+      "title": "0075 \u2014 Floating exceptional values and precision are a bounded binary64 contract",
+      "date": "2026-11-04",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/architecture/decisions/0075-floating-exceptional-and-precision-canon.md",
+      "source_reference": {
+        "path": "docs/architecture/decisions/0075-floating-exceptional-and-precision-canon.md",
+        "line": 7,
+        "sha256": "3a24cc3cbe344593f5e771b15241ac17b172933215d1d31fc64073f541c25160",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Accepted declaration/provenance in branch-local ADR, checked independently of code and tests; C0 retained this accepted scope, C2 does not merge it.",
+      "boundary": "float64 binary64 nearest/ties-even; finite literals, signed zero, NaN/infinities and ordered IEEE comparisons. No NaN payload identity, decimal/rational or wider-float contract.",
+      "implementation_status": "LLVM/TinyVM arithmetic and FNEG path; no selectable rounding or provider math generalization.",
+      "verification_evidence": [
+        {
+          "path": "tools/test-floating-exceptional-precision.py",
+          "line": 1,
+          "sha256": "eae7e0af4680b3f2ad4c0e81d30564142d7f7e6211b1a4a23b499815fe5cb330",
+          "kind": "INSPECTED_REFERENCE_NOT_EXECUTED"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-04-floating-exceptional-precision-slice.md",
+          "line": 1,
+          "sha256": "3b99d4d2c518a7f3b2fd9cec648cc13208daaaa7f263e7eb12959ebc302d26fd",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Resolve only the deferred/revisit questions in the source record through a separate mission; do not broaden its accepted boundary.",
+      "recorded_status": "Status:** accepted bounded floating arithmetic canon",
+      "source_commit": "e9524fc38fbabb7dd6bd8bb7008246d1fb7a4514"
+    },
+    {
+      "decision_id": "REFINEMENT-CONSTRUCTION",
+      "title": "Refinement construction vertical slice \u2014 2026-11-02",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/checkpoints/2026-11-02-refinement-construction-slice.md",
+      "source_reference": {
+        "path": "docs/checkpoints/2026-11-02-refinement-construction-slice.md",
+        "line": 1,
+        "sha256": "6261d6b7bece51a3a4515890d75e64ae2f328c2d4edfa3546d925e9e66a092b1",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Existing binding type policy, bounded slice record and accepted C1; no broader generalization.",
+      "boundary": "Existing named refined identity/base/invariant obligations; statically provable finite scalar/record construction only. Member-update evidence is inspection/refusal, not executable placement; C1 is current boundary. No generic implication or runtime-dependent validation.",
+      "implementation_status": "Implemented bounded experiment; historical slice evidence plus accepted C1 continuity/refusal corrections.",
+      "verification_evidence": [
+        {
+          "path": "docs/checkpoints/2026-11-02-refinement-construction-slice.md",
+          "line": 1,
+          "sha256": "6261d6b7bece51a3a4515890d75e64ae2f328c2d4edfa3546d925e9e66a092b1",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Review only through a separately authorized mission; do not infer broader support from this record.",
+      "source_commit": "30711b608a3adc968f71a4a0686c1d1af05d7eda"
+    },
+    {
+      "decision_id": "REFINEMENT-ASSIGNMENT",
+      "title": "Refinement assignment vertical slice \u2014 2026-11-02",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/checkpoints/2026-11-02-refinement-assignment-slice.md",
+      "source_reference": {
+        "path": "docs/checkpoints/2026-11-02-refinement-assignment-slice.md",
+        "line": 1,
+        "sha256": "6c792da39d7c287f222c4ef752a939e06b4873e57b13dc5d99aca5603a48ec96",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Existing binding type policy, bounded slice record and accepted C1; no broader generalization.",
+      "boundary": "Existing named refined identity/base/invariant obligations; statically provable finite scalar/record assignment only. Member-update evidence is inspection/refusal, not executable placement; C1 is current boundary. No generic implication or runtime-dependent validation.",
+      "implementation_status": "Implemented bounded experiment; historical slice evidence plus accepted C1 continuity/refusal corrections.",
+      "verification_evidence": [
+        {
+          "path": "docs/checkpoints/2026-11-02-refinement-assignment-slice.md",
+          "line": 1,
+          "sha256": "6c792da39d7c287f222c4ef752a939e06b4873e57b13dc5d99aca5603a48ec96",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Review only through a separately authorized mission; do not infer broader support from this record.",
+      "source_commit": "90ae68cb5387849247a9aa8b884e5d5d65925498"
+    },
+    {
+      "decision_id": "REFINEMENT-FUNCTION-BOUNDARIES",
+      "title": "Refinement function-boundary vertical slice \u2014 2026-11-02",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/checkpoints/2026-11-02-refinement-function-boundaries-slice.md",
+      "source_reference": {
+        "path": "docs/checkpoints/2026-11-02-refinement-function-boundaries-slice.md",
+        "line": 1,
+        "sha256": "1c6979a6267d0689dd388c560555d7c51333af84cca8aeb0945f4a1ab5888b15",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Existing binding type policy, bounded slice record and accepted C1; no broader generalization.",
+      "boundary": "Existing named refined identity/base/invariant obligations; statically provable finite scalar/record function-boundaries only. Member-update evidence is inspection/refusal, not executable placement; C1 is current boundary. No generic implication or runtime-dependent validation.",
+      "implementation_status": "Implemented bounded experiment; historical slice evidence plus accepted C1 continuity/refusal corrections.",
+      "verification_evidence": [
+        {
+          "path": "docs/checkpoints/2026-11-02-refinement-function-boundaries-slice.md",
+          "line": 1,
+          "sha256": "1c6979a6267d0689dd388c560555d7c51333af84cca8aeb0945f4a1ab5888b15",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Review only through a separately authorized mission; do not infer broader support from this record.",
+      "source_commit": "98001c2973c4b2bce1c05064ab2d101e5afb12cb"
+    },
+    {
+      "decision_id": "REFINEMENT-AGGREGATE-FIELDS",
+      "title": "Refinement aggregate-field vertical slice \u2014 2026-11-02",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/checkpoints/2026-11-02-refinement-aggregate-fields-slice.md",
+      "source_reference": {
+        "path": "docs/checkpoints/2026-11-02-refinement-aggregate-fields-slice.md",
+        "line": 1,
+        "sha256": "962f195baa4aadd9e68845da129bd97aaf6e09665ff8969dbe860ed33dd1535b",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Existing binding type policy, bounded slice record and accepted C1; no broader generalization.",
+      "boundary": "Existing named refined identity/base/invariant obligations; statically provable finite scalar/record aggregate-fields only. Member-update evidence is inspection/refusal, not executable placement; C1 is current boundary. No generic implication or runtime-dependent validation.",
+      "implementation_status": "Implemented bounded experiment; historical slice evidence plus accepted C1 continuity/refusal corrections.",
+      "verification_evidence": [
+        {
+          "path": "docs/checkpoints/2026-11-02-refinement-aggregate-fields-slice.md",
+          "line": 1,
+          "sha256": "962f195baa4aadd9e68845da129bd97aaf6e09665ff8969dbe860ed33dd1535b",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Review only through a separately authorized mission; do not infer broader support from this record.",
+      "source_commit": "1126c2d4a32b754517e76feae2ec7940d97392ee"
+    },
+    {
+      "decision_id": "REFINEMENT-NESTED-AGGREGATES",
+      "title": "Nested refined-aggregate vertical slice \u2014 2026-11-02",
+      "date": "2026-11-02",
+      "date_basis": "document date (may be checkpoint date)",
+      "source_path": "docs/checkpoints/2026-11-02-refinement-nested-aggregates-slice.md",
+      "source_reference": {
+        "path": "docs/checkpoints/2026-11-02-refinement-nested-aggregates-slice.md",
+        "line": 1,
+        "sha256": "d2cb94bb86c72ab185a8a0bae0d11a46ac87f637954df3a6937481b3bc4c0093",
+        "kind": "INSPECTED_SOURCE"
+      },
+      "current_location": "experiment only; committed",
+      "current_classification": "CANONICAL_BOUNDED",
+      "secondary_status": null,
+      "acceptance_basis": "Existing binding type policy, bounded slice record and accepted C1; no broader generalization.",
+      "boundary": "Existing named refined identity/base/invariant obligations; statically provable finite scalar/record nested-aggregates only. Member-update evidence is inspection/refusal, not executable placement; C1 is current boundary. No generic implication or runtime-dependent validation.",
+      "implementation_status": "Implemented bounded experiment; historical slice evidence plus accepted C1 continuity/refusal corrections.",
+      "verification_evidence": [
+        {
+          "path": "docs/checkpoints/2026-11-02-refinement-nested-aggregates-slice.md",
+          "line": 1,
+          "sha256": "d2cb94bb86c72ab185a8a0bae0d11a46ac87f637954df3a6937481b3bc4c0093",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        },
+        {
+          "path": "docs/checkpoints/2026-11-29-v030-c1-correctness.md",
+          "line": 1,
+          "sha256": "625b8327f003e304706e505ac1eb2770810502968a61218e2a09e0de1ad776a8",
+          "kind": "HISTORICAL_IMPLEMENTATION_EVIDENCE"
+        }
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "v030_effect": "Preserve existing accepted meaning within the stated boundary; C3 promotion remains gated.",
+      "post_v030_follow_up": "Review only through a separately authorized mission; do not infer broader support from this record.",
+      "source_commit": "f29971ab02d1457029f2fb9a7cd04b037c0d95c4"
+    }
+  ]
+}

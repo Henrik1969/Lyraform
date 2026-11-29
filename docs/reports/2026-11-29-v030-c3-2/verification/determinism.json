@@ -1,0 +1,10 @@
+{
+  "runs": 16,
+  "concurrent_workers": 4,
+  "frontend_distinct_hashes": 1,
+  "analysis_distinct_hashes": 1,
+  "source": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_box.flow",
+  "source_sha256": "fce901473d2f728fd7bb73b617289c7241161392d08fb7cb5549578b3490071b",
+  "frontend_sha256": "9f963072b7ea3bb3de04bc02cb5e084f3f801fbdf69b4d3888f3ea2621d6da0b",
+  "analysis_sha256": "64a90940abcb1a08ff2da00a0199237c976080698285110d66d6f778f0a6a2f8"
+}

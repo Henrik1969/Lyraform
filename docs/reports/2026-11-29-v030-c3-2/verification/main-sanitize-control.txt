@@ -1,0 +1,86 @@
+Internal ctest changing into directory: <main-sanitize-build>
+Test project <main-sanitize-build>
+    Start  33: text_runtime_boundary
+1/5 Test  #33: text_runtime_boundary ............................***Failed    0.40 sec
+
+=================================================================
+==2759418==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 18 byte(s) in 1 object(s) allocated from:
+    #0 0x650fa22c41a3 in malloc (<temporary>/tmp.gtwdHKbYdY/text+0xc61a3) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #1 0x71ccb2c1caed in flow_text_concat_outcome <canonical-control>/Flowtools/reference/text/text_runtime.c:24:20
+    #2 0x650fa2302770 in flow.function.37 (<temporary>/tmp.gtwdHKbYdY/text+0x104770) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #3 0x650fa230280f in main (<temporary>/tmp.gtwdHKbYdY/text+0x10480f) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #4 0x71ccb282a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #5 0x650fa2229354 in _start (<temporary>/tmp.gtwdHKbYdY/text+0x2b354) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+
+Direct leak of 18 byte(s) in 1 object(s) allocated from:
+    #0 0x650fa22c41a3 in malloc (<temporary>/tmp.gtwdHKbYdY/text+0xc61a3) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #1 0x71ccb2c1caed in flow_text_concat_outcome <canonical-control>/Flowtools/reference/text/text_runtime.c:24:20
+    #2 0x650fa2302770 in flow.function.37 (<temporary>/tmp.gtwdHKbYdY/text+0x104770) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #3 0x650fa23027f4 in main (<temporary>/tmp.gtwdHKbYdY/text+0x1047f4) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+    #4 0x71ccb282a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #5 0x650fa2229354 in _start (<temporary>/tmp.gtwdHKbYdY/text+0x2b354) (BuildId: 655e50d7b99992cb8d98fcce8634cfb01fe64847)
+
+SUMMARY: AddressSanitizer: 36 byte(s) leaked in 2 allocation(s).
+
+    Start  35: text_recovery_boundary
+2/5 Test  #35: text_recovery_boundary ...........................***Failed    0.44 sec
+
+=================================================================
+==2759450==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 9 byte(s) in 1 object(s) allocated from:
+    #0 0x5737db9951b3 in malloc (<temporary>/tmp.vgpdUxUHuf/success.llvm+0xc71b3) (BuildId: 1946746e58c39c6523481789fdae835eb44d4304)
+    #1 0x78fa12504aed in flow_text_concat_outcome <canonical-control>/Flowtools/reference/text/text_runtime.c:24:20
+    #2 0x5737db9d37cc in flow.function.41 (<temporary>/tmp.vgpdUxUHuf/success.llvm+0x1057cc) (BuildId: 1946746e58c39c6523481789fdae835eb44d4304)
+    #3 0x5737db9d386a in main (<temporary>/tmp.vgpdUxUHuf/success.llvm+0x10586a) (BuildId: 1946746e58c39c6523481789fdae835eb44d4304)
+    #4 0x78fa1202a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #5 0x5737db8fa364 in _start (<temporary>/tmp.vgpdUxUHuf/success.llvm+0x2c364) (BuildId: 1946746e58c39c6523481789fdae835eb44d4304)
+
+SUMMARY: AddressSanitizer: 9 byte(s) leaked in 1 allocation(s).
+
+    Start  55: tinyvm_runtime_text_parity
+3/5 Test  #55: tinyvm_runtime_text_parity .......................***Failed    0.43 sec
+
+=================================================================
+==2759480==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 18 byte(s) in 1 object(s) allocated from:
+    #0 0x6239a7caa1a3 in malloc (<temporary>/tmp.ft52ryf6B1/text.llvm+0xc61a3) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #1 0x7933e719caed in flow_text_concat_outcome <canonical-control>/Flowtools/reference/text/text_runtime.c:24:20
+    #2 0x6239a7ce8770 in flow.function.37 (<temporary>/tmp.ft52ryf6B1/text.llvm+0x104770) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #3 0x6239a7ce880f in main (<temporary>/tmp.ft52ryf6B1/text.llvm+0x10480f) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #4 0x7933e6e2a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #5 0x6239a7c0f354 in _start (<temporary>/tmp.ft52ryf6B1/text.llvm+0x2b354) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+
+Direct leak of 18 byte(s) in 1 object(s) allocated from:
+    #0 0x6239a7caa1a3 in malloc (<temporary>/tmp.ft52ryf6B1/text.llvm+0xc61a3) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #1 0x7933e719caed in flow_text_concat_outcome <canonical-control>/Flowtools/reference/text/text_runtime.c:24:20
+    #2 0x6239a7ce8770 in flow.function.37 (<temporary>/tmp.ft52ryf6B1/text.llvm+0x104770) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #3 0x6239a7ce87f4 in main (<temporary>/tmp.ft52ryf6B1/text.llvm+0x1047f4) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+    #4 0x7933e6e2a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #5 0x6239a7c0f354 in _start (<temporary>/tmp.ft52ryf6B1/text.llvm+0x2b354) (BuildId: 63243669b9528a5cf5face0014a3ffa7962c320e)
+
+SUMMARY: AddressSanitizer: 36 byte(s) leaked in 2 allocation(s).
+
+    Start 131: flowparallel_matrix_benchmark_allocation_fault
+4/5 Test #131: flowparallel_matrix_benchmark_allocation_fault ...***Failed    0.12 sec
+jq: parse error: Invalid numeric literal at line 4, column 0
+
+    Start 138: flowparallel_cuda_execute_allocation_fault
+5/5 Test #138: flowparallel_cuda_execute_allocation_fault .......***Failed    0.11 sec
+jq: parse error: Invalid numeric literal at line 4, column 0
+
+
+0% tests passed, 5 tests failed out of 5
+
+Total Test time (real) =   1.49 sec
+
+The following tests FAILED:
+	 33 - text_runtime_boundary (Failed)
+	 35 - text_recovery_boundary (Failed)
+	 55 - tinyvm_runtime_text_parity (Failed)
+	131 - flowparallel_matrix_benchmark_allocation_fault (Failed)
+	138 - flowparallel_cuda_execute_allocation_fault (Failed)
+Errors while running CTest
