@@ -14,6 +14,13 @@ test "$(awk 'NR>1 {n++} END {print n}' "$out/pairs.tsv")" -eq 23
 # not assert a new language policy or authorize execution as canonical scalar.
 while read -r base variant category; do
     case "$category" in
+        STRUCTURAL_REFUSAL)
+            # C3.2 must not erase an unrepresented record-body clause.
+            # Keep the historical witness unchanged and check its earlier refusal.
+            test ! -s "$out/$variant.frontend.json"
+            test ! -e "$out/$variant.analysis.json"
+            grep -q 'unsupported clause in ordinary record declaration' "$out/$variant.frontend.err"
+            ;;
         CANONICAL_INVALID)
             jq -e '.parse_validity.state == "canonical_valid" or
                 (.parse_validity.state == "outside_scope" and .parse_validity.coverage == "complete")' "$out/$base.frontend.json" > /dev/null
@@ -45,7 +52,7 @@ index index_missing UNDECIDED
 index index_field REQUIRES_DISTINCT_PROJECTION
 index index_again REQUIRES_DISTINCT_PROJECTION
 type_bare type_field EXPECTED_NORMALIZATION
-type_bare type_tail UNDECIDED
+type_bare type_tail STRUCTURAL_REFUSAL
 if_ok if_tail UNDECIDED
 while_ok while_tail UNDECIDED
 function parameter_gap UNDECIDED
@@ -56,4 +63,4 @@ import_ok import_tail UNDECIDED
 target target_extra REQUIRES_DISTINCT_PROJECTION
 abi abi_unknown UNDECIDED
 PAIRS
-printf 'PASS: 23 preserved collisions; 7 rejected suffix/loss witnesses. Evidence: %s\n' "$out"
+printf 'PASS: 23 preserved collisions; 7 rejected suffix/loss witnesses; 1 structural record-clause refusal. Evidence: %s\n' "$out"
