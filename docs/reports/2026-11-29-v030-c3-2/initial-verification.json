@@ -1,0 +1,154 @@
+{
+  "status": "INCOMPLETE_SANITIZER_GATE",
+  "date": "2026-11-29",
+  "base_commit": "b50534c380879a5a70a77ed5c1dd442bfc4142bd",
+  "branch": "integration/v030-c3-numeric-record-refinement",
+  "candidate_state": "uncommitted working-tree extraction; no published candidate SHA",
+  "toolchains": {
+    "gcc": "13.3.0",
+    "clang": "18.1.3",
+    "cmake": "3.28.3",
+    "ninja": "1.11.1",
+    "valgrind": "3.22.0"
+  },
+  "results": {
+    "igor_doctor": "PASS",
+    "igor_check": "PASS; 203 registered tests",
+    "igor_build": "PASS",
+    "gcc_ctest": {
+      "passed": 203,
+      "total": 203,
+      "seconds": 74.69
+    },
+    "clang_ctest": {
+      "passed": 203,
+      "total": 203,
+      "seconds": 68.36
+    },
+    "focused": {
+      "passed": 16,
+      "total": 16,
+      "seconds": 10.9
+    },
+    "asan_ubsan_with_leaks": {
+      "passed": 198,
+      "total": 203,
+      "seconds": 204.2,
+      "failures": [
+        "text_runtime_boundary",
+        "text_recovery_boundary",
+        "tinyvm_runtime_text_parity",
+        "flowparallel_matrix_benchmark_allocation_fault",
+        "flowparallel_cuda_execute_allocation_fault"
+      ]
+    },
+    "unchanged_main_sanitizer_control": {
+      "passed": 0,
+      "failed": 5,
+      "seconds": 1.49,
+      "scope": "the same five failing tests only; fresh independent sanitizer build of b50534c"
+    },
+    "valgrind": {
+      "clean": 24,
+      "total": 24,
+      "scope": "two bounded record/refinement paths, twelve stages/applications each"
+    },
+    "ast_goldens": 28,
+    "symbol_goldens": 14,
+    "frontend_goldens": 8,
+    "determinism": {
+      "identical_runs": 16,
+      "workers": 4
+    },
+    "protected_experiment_files": {
+      "checked": 32,
+      "mismatches": 0
+    },
+    "fresh_candidate_checkout": "NOT RUN: candidate not committed because required sanitizer gate failed",
+    "git_diff_check": "PASS"
+  },
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_leaks=1:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+    "compile_flags": "-fsanitize=address,undefined -fno-omit-frame-pointer -g",
+    "execution": "outside tracing sandbox; sandbox attempt excluded from acceptance evidence"
+  },
+  "logs": [
+    {
+      "file": "verification/doctor.txt",
+      "original_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d",
+      "normalized_sha256": "70afede288f62ff47dbaee9d1b427d2287f3c67d4ff0c268f427c8a2ec92ba0d"
+    },
+    {
+      "file": "verification/check-acceptance.txt",
+      "original_sha256": "48f65920f63d941fb69ed409f433970a1162b05192a360f95f34684e0191140f",
+      "normalized_sha256": "b972ddba2a5b396b4d61cc96a6056192d687511b0f8911ff694447f7c1cecef4"
+    },
+    {
+      "file": "verification/gcc-acceptance-tests.txt",
+      "original_sha256": "aefc154fe8ee1a9a2d91ff483841c80f11c01c23c1c3aa1fa15ac67a83586da2",
+      "normalized_sha256": "f9530794bd0d454a5e8cc8f2387f4ae18c6180bc02e89676beef26430d460a1e"
+    },
+    {
+      "file": "verification/clang-acceptance-tests.txt",
+      "original_sha256": "a5ccfabcfd8254bf79e14b67d56352ac936bee4fdb259fbd261a3b504a278c72",
+      "normalized_sha256": "371e9af904528adec3e3185ccaff785a9259133eccf257b6f34d833cb9a3ba4c"
+    },
+    {
+      "file": "verification/focused-acceptance.txt",
+      "original_sha256": "401ab69229d48a63005eaed260c563fd290f9b9e714d21db6b11352802116266",
+      "normalized_sha256": "aa2efd289cb07055cedb7661275737ab1b1afaaf4844dc75264a642aef74272a"
+    },
+    {
+      "file": "verification/sanitize-unsandboxed-tests.txt",
+      "original_sha256": "d3880d3cf3c1c30f6b40464440b543f3439aa486decc13627936d07651aa2edf",
+      "normalized_sha256": "d0bd730b3e27903a611c7e72be148f144d9f8d56f49be09e9f6d0916fea2aecd"
+    },
+    {
+      "file": "verification/main-sanitize-control.txt",
+      "original_sha256": "fddaf341cc4b3d6f763b1d051404e9e033f1440e8b6496f19addfb0f20f7d4e7",
+      "normalized_sha256": "a24e4bef51d7956313f9dad8b8004d3e68d77a8a66b3ae788a12b1baa7e2aaac"
+    },
+    {
+      "file": "verification/matrix-fault-sanitizer.txt",
+      "original_sha256": "11bf759bce6e614b34526c77c432bb12ae1810bdcc521214c507681f2980bac4",
+      "normalized_sha256": "ac8559d8beab3d4ffe94f505766dbd94ecb090a25e4b7c3b80fe166d630c7fc5"
+    },
+    {
+      "file": "verification/cuda-fault-sanitizer.txt",
+      "original_sha256": "4558519c991ad363668e544a11607822f247aac8f686e8e69df0be64e3894901",
+      "normalized_sha256": "ea0d1bec415b4bc6a06cdf31b60ece59941aeb330b4305d5bff83ab94f2edee9"
+    },
+    {
+      "file": "verification/ast-golden-acceptance.txt",
+      "original_sha256": "eef371a3e01601179b6f6c49fbea991f7f565c6a963d2094ecfb8fe41913dd53",
+      "normalized_sha256": "eef371a3e01601179b6f6c49fbea991f7f565c6a963d2094ecfb8fe41913dd53"
+    },
+    {
+      "file": "verification/symbols-golden-acceptance.txt",
+      "original_sha256": "3d52bf41556545146e5df1f41c33f2adb0876d95867bffc61094b5b367880d44",
+      "normalized_sha256": "3d52bf41556545146e5df1f41c33f2adb0876d95867bffc61094b5b367880d44"
+    },
+    {
+      "file": "verification/frontend-golden-acceptance.txt",
+      "original_sha256": "7549c29fdb2b6f66c8f115c34941def4c968389fe326beda2f98185dc57dfead",
+      "normalized_sha256": "7549c29fdb2b6f66c8f115c34941def4c968389fe326beda2f98185dc57dfead"
+    },
+    {
+      "file": "verification/valgrind-acceptance.txt",
+      "original_sha256": "0dea6c4a424a2c556d6ed77446dc175f3a04d8fc748a39c320c7f963fb444e9d",
+      "normalized_sha256": "0dea6c4a424a2c556d6ed77446dc175f3a04d8fc748a39c320c7f963fb444e9d"
+    },
+    {
+      "file": "verification/determinism.json",
+      "original_sha256": "4de2fa4dc98145af76f414db85cf1203e7bb6d20d097d0ee273613b1fcf4f5ef",
+      "normalized_sha256": "4de2fa4dc98145af76f414db85cf1203e7bb6d20d097d0ee273613b1fcf4f5ef"
+    },
+    {
+      "file": "verification/protected-candidate-check.json",
+      "original_sha256": "76adbde7fb636186e9d77f51a331c480ff97aa7423563d09c00fe079fae044d0",
+      "normalized_sha256": "76adbde7fb636186e9d77f51a331c480ff97aa7423563d09c00fe079fae044d0"
+    }
+  ],
+  "log_normalization": "local checkout/build/temp prefixes replaced; trailing whitespace removed; original raw SHA-256 retained"
+}

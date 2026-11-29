@@ -1,0 +1,1507 @@
+[
+  {
+    "path": "Flowanalyst/CMakeLists.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/src/main.cpp",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "Flowanalyst/src/record_analysis.hpp",
+    "category": "ordinary record",
+    "reason": "Finite nominal catalog, construction, projection and independent-value operands"
+  },
+  {
+    "path": "Flowanalyst/src/record_operands.hpp",
+    "category": "ordinary record",
+    "reason": "Finite nominal catalog, construction, projection and independent-value operands"
+  },
+  {
+    "path": "Flowanalyst/src/record_types.hpp",
+    "category": "ordinary record",
+    "reason": "Finite nominal catalog, construction, projection and independent-value operands"
+  },
+  {
+    "path": "Flowanalyst/src/target_analysis.hpp",
+    "category": "refinement",
+    "reason": "Preserve refined base-type identity at target inspection without permitting member mutation"
+  },
+  {
+    "path": "Flowanalyst/tests/guard-composition.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/guard-static.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-field-resolution-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-guard-static-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-parse-collision-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-parse-validity-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-admission-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-catalog-tests.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-flow-tests.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-operands-tests.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-projection-tests.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-record-shape-tests.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-scalar-authority-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-target-parse-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/run-target-preservation-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowanalyst/tests/target-preservation.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/artifacts.hpp",
+    "category": "required shared support",
+    "reason": "Invoke ordinary-record checks in existing canonical artifact consumers"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/callable_compatibility.hpp",
+    "category": "required shared support",
+    "reason": "C1 callable/read availability or predicate reference integrity required by promoted value paths"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/explicit_integer_width.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/floating_semantics.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/guard_facts.hpp",
+    "category": "required shared support",
+    "reason": "C1 callable/read availability or predicate reference integrity required by promoted value paths"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/integer_admission.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/ordinary_record_operands.hpp",
+    "category": "ordinary record",
+    "reason": "Finite nominal catalog, construction, projection and independent-value operands"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/ordinary_record_types.hpp",
+    "category": "ordinary record",
+    "reason": "Finite nominal catalog, construction, projection and independent-value operands"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/parse_validity.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/scalar_analysis.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/scalar_facts.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/scalar_semantics.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/source_graph.hpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/target_facts.hpp",
+    "category": "refinement",
+    "reason": "Preserve refined base-type identity at target inspection without permitting member mutation"
+  },
+  {
+    "path": "Flowcontracts/include/flowcontracts/validate.hpp",
+    "category": "required shared support",
+    "reason": "Invoke ordinary-record checks in existing canonical artifact consumers"
+  },
+  {
+    "path": "Flowlower/src/structured_plan.hpp",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "Flowparallel/CMakeLists.txt",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: isolate allocation-fault tests from host CUDA libraries; assert both handle acquisitions and closes"
+  },
+  {
+    "path": "Flowparallel/tests/allocation_fault_library.cpp",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: isolate allocation-fault tests from host CUDA libraries; assert both handle acquisitions and closes"
+  },
+  {
+    "path": "Flowparallel/tests/run-cuda-execute-allocation-fault.sh",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: isolate allocation-fault tests from host CUDA libraries; assert both handle acquisitions and closes"
+  },
+  {
+    "path": "Flowparallel/tests/run-matrix-benchmark-allocation-fault.sh",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: isolate allocation-fault tests from host CUDA libraries; assert both handle acquisitions and closes"
+  },
+  {
+    "path": "Lyraform/compiler/examples/apps/flow_less/flow_less.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/apps/flowcat/flowcat.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/ast_spacing_edgecases.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/call_expression_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/canonical_type_spelling_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/control_flow_unary_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/else_if_chain_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/else_if_final_else_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/expression_kind_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/expression_pool_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/expression_presence_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/fn_sign_galery.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/function_signature_gallery.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/index_field_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/literal_expression_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/nested_body_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/nested_conditionals_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/operator_expression_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/ordinary_else_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/parallel_independence_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/placement_statement_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/precedence_expression_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/recursive_expression_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/statement_assignment_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/statement_condition_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/statement_else_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/statement_initializer_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/statement_return_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/structured_value_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/type_reference_probe.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/ast/unit_symbol_projection_gallery.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/bootstrap/shared_scalar_classifier.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/abi_file_uninitialized_write.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_abi_type_missing_contract.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_array_initializer.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_array_rank.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_break_outside_loop.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_compare_to_int.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_continue_outside_loop.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_fn_recursion.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_fn_wrong_arg_count.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_if_empty.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_if_int.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_if_shadowing.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_if_unbraced.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_import_cycle.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_import_duplicate_fn.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_import_main.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_list_unknown.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_list_wrong_type.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_record_field_type.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_record_missing_field.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_record_no_such_field.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_record_unknown_field.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_shadowing.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_type_unknown_base.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_uninitialized.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_uninitialized_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_unreachable_after_break.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/bad_unterminated_block_comment.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/fail/canonical_operation_gap_print_int.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/integration/matrix_workload.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/integration/multi_target_service.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/integration/numeric_workbench.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/abi_strlen_main.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/array_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/bool_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/bool_loop_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/bubblesort_compound.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/bubblesort_indexed_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/capable.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/capable_imported.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/collatz_compound.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/collatz_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/comment_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/compound_expression_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/countdown_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/cube_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/cube_demo2.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/else_if_chain_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/factorial_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fibonacci_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/first_even_break.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fn_bool_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fn_canonical_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fn_collatz_next.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fn_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/fn_iterative_factorial.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/gcd_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/if_without_else_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/import_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/import_repeat.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/internal_nested_record_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/internal_record_demo.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/list_index_read_write.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/matrix_multiply_2x2.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/nested_break_continue.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/odd_values_continue.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/power2_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/sum_1_to_n_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/sum_list_indexed_structured.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/pass/tinyvm_provider_labs.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/support/countdown_sugar.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/support/sum_list_sugar.flow",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/examples/text/text_recovery.flow",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: dispose existing owned Text results after last use and authorize the existing cleanup capability"
+  },
+  {
+    "path": "Lyraform/compiler/examples/text/text_runtime.flow",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: dispose existing owned Text results after last use and authorize the existing cleanup capability"
+  },
+  {
+    "path": "Lyraform/compiler/include/flowmini_lexer.h",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Lyraform/compiler/include/flowmini_parse_validity.h",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Lyraform/compiler/include/flowmini_scalar_source.h",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Lyraform/compiler/src/flowmini_ast_builder.cpp",
+    "category": "numeric/ordinary record",
+    "reason": "Existing record/div structural recognition plus refusal of unrepresented record clauses"
+  },
+  {
+    "path": "Lyraform/compiler/src/flowmini_lexer.cpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Lyraform/compiler/src/flowmini_parser.cpp",
+    "category": "numeric",
+    "reason": "Explicit source widths, binary64, integer range/conversion or numeric identity preservation"
+  },
+  {
+    "path": "Lyraform/compiler/std/collatz.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/cycle_a.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/cycle_b.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/main_bad.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/math.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/numbers.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/std/other_math.flow",
+    "category": "numeric",
+    "reason": "Reviewed explicit source-width/ABI-carrier fixture migration; no new ABI contract"
+  },
+  {
+    "path": "Lyraform/compiler/tests/README.md",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/call_expression_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/canonical_type_spelling_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/control_flow_unary_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/else_if_chain_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/else_if_final_else_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/expression_kind_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/expression_pool_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/expression_presence_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/index_field_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/literal_expression_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/nested_body_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/nested_conditionals_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/operator_expression_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/ordinary_else_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/placement_statement_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/precedence_expression_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/recursive_expression_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/statement_assignment_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/statement_condition_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/statement_else_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/statement_initializer_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/statement_return_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/structured_value_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/ast/type_reference_probe.ast.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/control_flow_unary_probe.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/import_demo.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/placement_statement_probe.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/statement_assignment_probe.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/statement_else_probe.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/frontend/type_reference_probe.lowering.json",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/canonical_type_spelling_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/function_signature_gallery.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/import_demo.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/placement_statement_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/recursive_expression_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/statement_else_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/statement_initializer_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/structured_value_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/type_reference_probe.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tests/expected/symbols/unit_symbol_projection_gallery.symbols.txt",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tools/generate-flowmini-ast-report.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "Lyraform/compiler/tools/run-scalar-source-path-tests.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/README-c3-2-selection.md",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_box.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_direct.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_missing_field.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_mutate.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_refined_box.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_uninitialized.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_composed.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_identity.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_literal.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_local.flow",
+    "category": "checkpoint",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-29-v030-c3-2-numeric-refinement-record-integration.md",
+    "category": "checkpoint",
+    "reason": "Selected bounded mission and incomplete C3.2 gate with exact scope and verification"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/README.md",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/authority-inputs.json",
+    "category": "test/evidence",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/c2-scope-evidence.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/candidate-payload.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/README.md",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/cuda-load-control.cpp",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/cuda-load-control.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-check.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-clang-build.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-clang-full.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-doctor.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-gcc-build.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-gcc-full.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-sanitize-build.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-sanitize-focused.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/debt-sanitize-full.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/final-documentation-checks.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/fresh-build.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/fresh-check.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/fresh-doctor.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/fresh-full.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/text_recovery_boundary-valgrind.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/debt-followup/text_runtime_boundary-valgrind.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/direct-member-condition-parity.json",
+    "category": "test/evidence",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/direct-member-condition.flow",
+    "category": "test/evidence",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/initial-candidate-payload.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/initial-verification.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/promoted-files.json",
+    "category": "test/evidence",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/replay-inputs.json",
+    "category": "test/evidence",
+    "reason": "Slice-specific scope, reviewed provenance, replay input or verification evidence"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/ast-golden-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/check-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/clang-acceptance-tests.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/cuda-fault-sanitizer.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/determinism.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/doctor.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/focused-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/frontend-golden-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/gcc-acceptance-tests.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/main-sanitize-control.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/matrix-fault-sanitizer.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/protected-candidate-check.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/sanitize-unsandboxed-tests.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/symbols-golden-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/valgrind-acceptance.txt",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/reports/2026-11-29-v030-c3-2/verification/valgrind-summary.json",
+    "category": "test/evidence",
+    "reason": "C3.2 verification result, provenance, reproduction or gate report"
+  },
+  {
+    "path": "docs/tasks/lyraform-v030-c3-2-values-integration.md",
+    "category": "checkpoint",
+    "reason": "Selected bounded mission and incomplete C3.2 gate with exact scope and verification"
+  },
+  {
+    "path": "subprojects/TinyVM/include/tinyvm/artifact_v2.h",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "subprojects/TinyVM/include/tinyvm/isa_v1.h",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "subprojects/TinyVM/src/artifact_v2.c",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "subprojects/TinyVM/src/isa_v1.c",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "subprojects/TinyVM/tests/backend-lowering-boundary.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "subprojects/TinyVM/tests/isa_v1_conformance.c",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "subprojects/TinyVM/tools/lower.cpp",
+    "category": "numeric/refinement/ordinary record",
+    "reason": "Existing source fact production or numeric/record execution; C1 admission preserves the promoted boundary"
+  },
+  {
+    "path": "tools/run-flowcore-pass-corpus.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-arithmetic-division-canon.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-callable-lowering-boundary.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-consolidation-c1.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-consolidation-c3-2-memory.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-consolidation-c3-2-replay.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-explicit-integer-width.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-floating-exceptional-precision.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-flow-less-ncurses.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-flow-less.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-flowcore-graph-routing.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-graph-lowering-refusal.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-integer-conversions.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-native-source-graph.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-numeric-promotion-canon.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-ordinary-call-record-admission.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-provider-call-identity.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-record-initialization-admission.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-refinement-aggregate-fields.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-refinement-assignment.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-refinement-construction.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-refinement-function-boundaries.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-refinement-nested-aggregates.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-source-graph-artifact.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-source-receiver-frames.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-text-outcome.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-text-recovery.sh",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: dispose existing owned Text results after last use and authorize the existing cleanup capability"
+  },
+  {
+    "path": "tools/test-text-runtime.sh",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: dispose existing owned Text results after last use and authorize the existing cleanup capability"
+  },
+  {
+    "path": "tools/test-tinyvm-pure-provider-parity.sh",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  },
+  {
+    "path": "tools/test-tinyvm-runtime-text-parity.sh",
+    "category": "test/evidence",
+    "reason": "Authorized debt repair: dispose existing owned Text results after last use and authorize the existing cleanup capability"
+  },
+  {
+    "path": "tools/test-unreachable-invalid-branch.py",
+    "category": "test/evidence",
+    "reason": "Bounded value/admission regressions or reviewed explicit-width/ABI fixture migration; existing golden structure regenerated from candidate frontend"
+  }
+]

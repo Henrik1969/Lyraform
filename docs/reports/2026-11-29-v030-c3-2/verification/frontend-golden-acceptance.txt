@@ -1,0 +1,10 @@
+== frontend bundle: type_reference_probe ==
+== frontend bundle: placement_statement_probe ==
+== frontend bundle: statement_assignment_probe ==
+== frontend bundle: statement_else_probe ==
+== frontend bundle: control_flow_unary_probe ==
+== frontend bundle: abi_contract_probe ==
+== frontend bundle: target_projection_probe ==
+== frontend bundle: import_demo ==
+Frontend bundle attacks: PASS (1 isolated positive, 18 malformed negatives)
+Frontend bundle tests: PASS (8 golden, 1 isolated, 19 negative)

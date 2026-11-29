@@ -1,0 +1,12 @@
+Igor: checking Lyraform toolchain readiness...
+  cmake      /usr/bin/cmake
+  ctest      /usr/bin/ctest
+  git        /usr/bin/git
+  jq         /usr/bin/jq
+  clang      /usr/bin/clang
+  ninja      /usr/bin/ninja
+  CMakeLists.txt present
+  Lyraform/compiler present
+  README.md  present
+  REFERENCES.md present
+Igor: doctor PASS

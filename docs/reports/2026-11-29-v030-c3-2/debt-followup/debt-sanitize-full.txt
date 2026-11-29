@@ -1,0 +1,416 @@
+Igor: building...
+ninja: no work to do.
+Igor: running the canonical test suite...
+Internal ctest changing into directory: <sanitize-build>
+Test project <sanitize-build>
+        Start   1: lyraform_current_documentation
+  1/203 Test   #1: lyraform_current_documentation ...................   Passed    0.06 sec
+        Start   2: lyraform_agent_workspace_hygiene
+  2/203 Test   #2: lyraform_agent_workspace_hygiene .................   Passed    0.01 sec
+        Start   3: lyraform_canonical_authority_freeze
+  3/203 Test   #3: lyraform_canonical_authority_freeze ..............   Passed    0.05 sec
+        Start   4: lyraform_canonical_source_form_audit
+  4/203 Test   #4: lyraform_canonical_source_form_audit .............   Passed    0.13 sec
+        Start   5: lyraform_canonical_source_operation_coverage
+  5/203 Test   #5: lyraform_canonical_source_operation_coverage .....   Passed    0.29 sec
+        Start   6: lyraform_legacy_deprecation
+  6/203 Test   #6: lyraform_legacy_deprecation ......................   Passed    0.02 sec
+        Start 105: flowanalyst_pipeline
+  7/203 Test #105: flowanalyst_pipeline .............................   Passed    3.05 sec
+        Start   7: flowcore_integration_corpus
+  8/203 Test   #7: flowcore_integration_corpus ......................   Passed    0.43 sec
+        Start   8: flowcore_pipeline_matrix
+  9/203 Test   #8: flowcore_pipeline_matrix .........................   Passed    0.86 sec
+        Start   9: flowcore_pass_corpus
+ 10/203 Test   #9: flowcore_pass_corpus .............................   Passed   18.38 sec
+        Start 131: flowbind_provider
+ 11/203 Test #131: flowbind_provider ................................   Passed    4.87 sec
+        Start  10: flowcore_stdlib_boundary
+ 12/203 Test  #10: flowcore_stdlib_boundary .........................   Passed    1.58 sec
+        Start  11: native_binding_inventory
+ 13/203 Test  #11: native_binding_inventory .........................   Passed    0.19 sec
+        Start  12: native_file_producer_inventory
+ 14/203 Test  #12: native_file_producer_inventory ...................   Passed    0.05 sec
+        Start  13: scheduling_admission_inventory
+ 15/203 Test  #13: scheduling_admission_inventory ...................   Passed    0.03 sec
+        Start  14: stage0_seed_capture
+ 16/203 Test  #14: stage0_seed_capture ..............................   Passed    0.09 sec
+        Start  15: callable_lowering_boundary
+ 17/203 Test  #15: callable_lowering_boundary .......................   Passed    1.41 sec
+        Start  16: bootstrap_gap_inventory
+ 18/203 Test  #16: bootstrap_gap_inventory ..........................   Passed    0.07 sec
+        Start  17: native_binding_selection
+ 19/203 Test  #17: native_binding_selection .........................   Passed    0.29 sec
+        Start  18: native_binding_generation
+ 20/203 Test  #18: native_binding_generation ........................   Passed    1.99 sec
+        Start  19: native_ncurses_binding
+ 21/203 Test  #19: native_ncurses_binding ...........................   Passed    0.03 sec
+        Start 187: flowlower_pipeline
+ 22/203 Test #187: flowlower_pipeline ...............................   Passed   12.52 sec
+        Start  20: ncurses_flow_pipeline
+ 23/203 Test  #20: ncurses_flow_pipeline ............................   Passed    0.44 sec
+        Start  21: sel_tui_pipeline
+ 24/203 Test  #21: sel_tui_pipeline .................................   Passed    3.27 sec
+        Start  22: flowcore_graph_routing
+ 25/203 Test  #22: flowcore_graph_routing ...........................   Passed    0.13 sec
+        Start  23: flow_less_pager
+ 26/203 Test  #23: flow_less_pager ..................................   Passed    0.44 sec
+        Start  24: graph_lowering_refusal
+ 27/203 Test  #24: graph_lowering_refusal ...........................   Passed    0.60 sec
+        Start  25: source_receiver_frames
+ 28/203 Test  #25: source_receiver_frames ...........................   Passed    0.26 sec
+        Start  26: source_graph_artifact
+ 29/203 Test  #26: source_graph_artifact ............................   Passed    1.34 sec
+        Start  27: provider_call_identity
+ 30/203 Test  #27: provider_call_identity ...........................   Passed    0.56 sec
+        Start  28: parallel_candidate_identity
+ 31/203 Test  #28: parallel_candidate_identity ......................   Passed    0.32 sec
+        Start  29: canonical_authority_preservation
+ 32/203 Test  #29: canonical_authority_preservation .................   Passed    1.10 sec
+        Start  30: flow_less_ncurses_pager
+ 33/203 Test  #30: flow_less_ncurses_pager ..........................   Passed    0.46 sec
+        Start  31: profile_free_generic_lowering
+ 34/203 Test  #31: profile_free_generic_lowering ....................   Passed    2.29 sec
+        Start  32: text_value_boundary
+ 35/203 Test  #32: text_value_boundary ..............................   Passed    0.33 sec
+        Start  33: text_runtime_boundary
+ 36/203 Test  #33: text_runtime_boundary ............................   Passed    1.82 sec
+        Start  34: text_runtime_tagged_api
+ 37/203 Test  #34: text_runtime_tagged_api ..........................   Passed    0.10 sec
+        Start  55: tinyvm_runtime_text_parity
+ 38/203 Test  #55: tinyvm_runtime_text_parity .......................   Passed    0.76 sec
+        Start  56: tinyvm_memory_parity
+ 39/203 Test  #56: tinyvm_memory_parity .............................   Passed    0.42 sec
+        Start  35: text_recovery_boundary
+ 40/203 Test  #35: text_recovery_boundary ...........................   Passed    0.97 sec
+        Start  36: text_outcome_boundary
+ 41/203 Test  #36: text_outcome_boundary ............................   Passed   19.19 sec
+        Start  37: math_library_boundary
+ 42/203 Test  #37: math_library_boundary ............................   Passed    0.30 sec
+        Start  38: strnlen_library_boundary
+ 43/203 Test  #38: strnlen_library_boundary .........................   Passed    0.34 sec
+        Start  39: ctype_library_boundary
+ 44/203 Test  #39: ctype_library_boundary ...........................   Passed    0.43 sec
+        Start  40: file_resource_boundary
+ 45/203 Test  #40: file_resource_boundary ...........................   Passed    0.41 sec
+        Start  41: file_io_boundary
+ 46/203 Test  #41: file_io_boundary .................................   Passed    1.18 sec
+        Start  42: namespace_ambiguity
+ 47/203 Test  #42: namespace_ambiguity ..............................   Passed    0.22 sec
+        Start  94: tinyvm_backend_lowering_boundary
+ 48/203 Test  #94: tinyvm_backend_lowering_boundary .................   Passed    0.30 sec
+        Start 182: flowlower_backend_artifact
+ 49/203 Test #182: flowlower_backend_artifact .......................   Passed    0.14 sec
+        Start  43: tinyvm_scalar_backend_parity
+ 50/203 Test  #43: tinyvm_scalar_backend_parity .....................   Passed    1.30 sec
+        Start  44: tinyvm_graph_parity
+ 51/203 Test  #44: tinyvm_graph_parity ..............................   Passed    1.27 sec
+        Start  45: tinyvm_parallel_parity
+ 52/203 Test  #45: tinyvm_parallel_parity ...........................   Passed    0.76 sec
+        Start  46: tinyvm_aggregate_parity
+ 53/203 Test  #46: tinyvm_aggregate_parity ..........................   Passed    0.76 sec
+        Start  47: tinyvm_wide_aggregate_parity
+ 54/203 Test  #47: tinyvm_wide_aggregate_parity .....................   Passed    0.57 sec
+        Start  48: tinyvm_stream_parity
+ 55/203 Test  #48: tinyvm_stream_parity .............................   Passed    1.62 sec
+        Start  49: tinyvm_aggregate_stream_parity
+ 56/203 Test  #49: tinyvm_aggregate_stream_parity ...................   Passed    0.59 sec
+        Start  50: tinyvm_aggregate_stream_pipeline_parity
+ 57/203 Test  #50: tinyvm_aggregate_stream_pipeline_parity ..........   Passed    0.65 sec
+        Start  51: tinyvm_persistent_parity
+ 58/203 Test  #51: tinyvm_persistent_parity .........................   Passed    0.98 sec
+        Start  52: tinyvm_persistent_aggregate_parity
+ 59/203 Test  #52: tinyvm_persistent_aggregate_parity ...............   Passed    0.61 sec
+        Start  53: tinyvm_governed_provider_parity
+ 60/203 Test  #53: tinyvm_governed_provider_parity ..................   Passed    6.65 sec
+        Start  54: tinyvm_text_boundary_parity
+ 61/203 Test  #54: tinyvm_text_boundary_parity ......................   Passed    0.35 sec
+        Start  57: tinyvm_install_shape
+ 62/203 Test  #57: tinyvm_install_shape .............................   Passed    0.16 sec
+        Start  58: native_source_graph
+ 63/203 Test  #58: native_source_graph ..............................   Passed   14.33 sec
+        Start  59: native_aggregate_graph
+ 64/203 Test  #59: native_aggregate_graph ...........................   Passed    0.45 sec
+        Start  60: native_parallel_graph
+ 65/203 Test  #60: native_parallel_graph ............................   Passed    2.29 sec
+        Start  61: native_aggregate_parallel_graph
+ 66/203 Test  #61: native_aggregate_parallel_graph ..................   Passed    0.35 sec
+        Start  62: flowmini_support_boundary
+ 67/203 Test  #62: flowmini_support_boundary ........................   Passed    0.32 sec
+        Start  63: structured_cli_diagnostics
+ 68/203 Test  #63: structured_cli_diagnostics .......................   Passed    0.03 sec
+        Start  64: flowcontracts_json
+ 69/203 Test  #64: flowcontracts_json ...............................   Passed    0.52 sec
+        Start  65: flowcontracts_ownership_transfer
+ 70/203 Test  #65: flowcontracts_ownership_transfer .................   Passed    0.01 sec
+        Start  66: flowcontracts_failure_consumer
+ 71/203 Test  #66: flowcontracts_failure_consumer ...................   Passed    0.01 sec
+        Start  67: flowcontracts_failure_response_transition
+ 72/203 Test  #67: flowcontracts_failure_response_transition ........   Passed    0.01 sec
+        Start  68: flowcontracts_failure_flow_execution
+ 73/203 Test  #68: flowcontracts_failure_flow_execution .............   Passed    0.02 sec
+        Start  69: flowcontracts_failure_flow_closed_set
+ 74/203 Test  #69: flowcontracts_failure_flow_closed_set ............   Passed    0.01 sec
+        Start  70: flowcontracts_failure_flow_chain
+ 75/203 Test  #70: flowcontracts_failure_flow_chain .................   Passed    0.01 sec
+        Start  71: flowcontracts_failure_response_attempt
+ 76/203 Test  #71: flowcontracts_failure_response_attempt ...........   Passed    0.02 sec
+        Start  72: flowcontracts_fault_containment
+ 77/203 Test  #72: flowcontracts_fault_containment ..................   Passed    0.01 sec
+        Start  73: flowcontracts_failure_response_fault
+ 78/203 Test  #73: flowcontracts_failure_response_fault .............   Passed    0.02 sec
+        Start  74: flowcontracts_effect_scheduling
+ 79/203 Test  #74: flowcontracts_effect_scheduling ..................   Passed    0.01 sec
+        Start  75: flowvalidate_artifacts
+ 80/203 Test  #75: flowvalidate_artifacts ...........................   Passed    0.51 sec
+        Start  76: flowvalidate_allocation_fault
+ 81/203 Test  #76: flowvalidate_allocation_fault ....................   Passed    0.02 sec
+        Start  77: flowcontracts_identity_preservation
+ 82/203 Test  #77: flowcontracts_identity_preservation ..............   Passed    0.79 sec
+        Start  78: flowcontracts_disposition_route_projection
+ 83/203 Test  #78: flowcontracts_disposition_route_projection .......   Passed    0.51 sec
+        Start  79: flowcontracts_disposition_route_cli
+ 84/203 Test  #79: flowcontracts_disposition_route_cli ..............   Passed    0.71 sec
+        Start  80: tinyvm_recovered_demo
+ 85/203 Test  #80: tinyvm_recovered_demo ............................   Passed    0.01 sec
+        Start  81: tinyvm_dispatch_smoke
+ 86/203 Test  #81: tinyvm_dispatch_smoke ............................   Passed    0.01 sec
+        Start  82: tinyvm_isa_conformance
+ 87/203 Test  #82: tinyvm_isa_conformance ...........................   Passed    0.01 sec
+        Start  83: tinyvm_artifact_boundary
+ 88/203 Test  #83: tinyvm_artifact_boundary .........................   Passed    0.10 sec
+        Start  84: tinyvm_artifact_v2_roundtrip
+ 89/203 Test  #84: tinyvm_artifact_v2_roundtrip .....................   Passed    0.04 sec
+        Start  85: tinyvm_artifact_v2_boundary
+ 90/203 Test  #85: tinyvm_artifact_v2_boundary ......................   Passed    0.09 sec
+        Start  86: tinyvm_artifact_v2_hostile
+ 91/203 Test  #86: tinyvm_artifact_v2_hostile .......................   Passed    0.17 sec
+        Start  87: tinyvm_artifact_v2_allocation_fault
+ 92/203 Test  #87: tinyvm_artifact_v2_allocation_fault ..............   Passed    0.05 sec
+        Start  88: tinyvm_artifact_v2_publication_fault
+ 93/203 Test  #88: tinyvm_artifact_v2_publication_fault .............   Passed    0.06 sec
+        Start  89: tinyvm_artifact_v1_publication_fault
+ 94/203 Test  #89: tinyvm_artifact_v1_publication_fault .............   Passed    0.06 sec
+        Start  90: tinyvm_artifact_v1_allocation_fault
+ 95/203 Test  #90: tinyvm_artifact_v1_allocation_fault ..............   Passed    0.01 sec
+        Start  91: tinyvm_runtime_provider_allocation_fault
+ 96/203 Test  #91: tinyvm_runtime_provider_allocation_fault .........   Passed    0.01 sec
+        Start  92: tinyvm_isa_v1_conformance
+ 97/203 Test  #92: tinyvm_isa_v1_conformance ........................   Passed    0.01 sec
+        Start  93: tinyvm_isa_v1_file_boundary
+ 98/203 Test  #93: tinyvm_isa_v1_file_boundary ......................   Passed    0.04 sec
+        Start  95: tinyvm_backend_lowering_allocation_fault
+ 99/203 Test  #95: tinyvm_backend_lowering_allocation_fault .........   Passed    0.01 sec
+        Start  96: tinyvm_backend_lowering_publication_uncertain
+100/203 Test  #96: tinyvm_backend_lowering_publication_uncertain ....   Passed    0.12 sec
+        Start  97: flowmini_utf8_source_boundary
+101/203 Test  #97: flowmini_utf8_source_boundary ....................   Passed    0.12 sec
+        Start  98: flowmini_allocation_fault
+102/203 Test  #98: flowmini_allocation_fault ........................   Passed    0.02 sec
+        Start  99: flowmini_publication_fault
+103/203 Test  #99: flowmini_publication_fault .......................   Passed    0.19 sec
+        Start 100: lyraform_disposition_syntax
+104/203 Test #100: lyraform_disposition_syntax ......................   Passed    0.18 sec
+        Start 101: TokenTree_smoke_tests
+105/203 Test #101: TokenTree_smoke_tests ............................   Passed    0.01 sec
+        Start 102: symboltable_tests
+106/203 Test #102: symboltable_tests ................................   Passed    0.01 sec
+        Start 103: lyraform_scalar_semantics
+107/203 Test #103: lyraform_scalar_semantics ........................   Passed    0.00 sec
+        Start 104: lyraform_scalar_authority
+108/203 Test #104: lyraform_scalar_authority ........................   Passed    5.08 sec
+        Start 106: lyraform_scalar_source_path
+109/203 Test #106: lyraform_scalar_source_path ......................   Passed    7.65 sec
+        Start 107: flowanalyst_allocation_fault
+110/203 Test #107: flowanalyst_allocation_fault .....................   Passed    0.02 sec
+        Start 108: lyraform_scalar_parse_validity
+111/203 Test #108: lyraform_scalar_parse_validity ...................   Passed    2.01 sec
+        Start 109: lyraform_scalar_parse_collisions
+112/203 Test #109: lyraform_scalar_parse_collisions .................   Passed    2.50 sec
+        Start 110: lyraform_target_parse_completeness
+113/203 Test #110: lyraform_target_parse_completeness ...............   Passed    2.18 sec
+        Start 111: lyraform_target_preservation
+114/203 Test #111: lyraform_target_preservation .....................   Passed    0.98 sec
+        Start 112: lyraform_field_path_resolution
+115/203 Test #112: lyraform_field_path_resolution ...................   Passed    1.54 sec
+        Start 113: lyraform_guard_static_lifecycle
+116/203 Test #113: lyraform_guard_static_lifecycle ..................   Passed    2.88 sec
+        Start 114: lyraform_source_disposition_gate2
+117/203 Test #114: lyraform_source_disposition_gate2 ................   Passed    1.51 sec
+        Start 115: lyraform_consolidation_c1
+118/203 Test #115: lyraform_consolidation_c1 ........................   Passed    2.22 sec
+        Start 116: lyraform_ordinary_call_record_admission
+119/203 Test #116: lyraform_ordinary_call_record_admission ..........   Passed    2.92 sec
+        Start 117: lyraform_record_initialization_admission
+120/203 Test #117: lyraform_record_initialization_admission .........   Passed    3.14 sec
+        Start 118: lyraform_explicit_integer_width
+121/203 Test #118: lyraform_explicit_integer_width ..................   Passed    0.63 sec
+        Start 119: lyraform_integer_conversions
+122/203 Test #119: lyraform_integer_conversions .....................   Passed    5.03 sec
+        Start 120: lyraform_arithmetic_division_canon
+123/203 Test #120: lyraform_arithmetic_division_canon ...............   Passed    2.07 sec
+        Start 121: lyraform_numeric_promotion_canon
+124/203 Test #121: lyraform_numeric_promotion_canon .................   Passed    1.79 sec
+        Start 122: lyraform_floating_exceptional_precision
+125/203 Test #122: lyraform_floating_exceptional_precision ..........   Passed    2.02 sec
+        Start 123: lyraform_unreachable_invalid_branch
+126/203 Test #123: lyraform_unreachable_invalid_branch ..............   Passed    0.36 sec
+        Start 124: lyraform_refinement_construction
+127/203 Test #124: lyraform_refinement_construction .................   Passed    0.32 sec
+        Start 125: lyraform_refinement_assignment
+128/203 Test #125: lyraform_refinement_assignment ...................   Passed    0.33 sec
+        Start 126: lyraform_refinement_function_boundaries
+129/203 Test #126: lyraform_refinement_function_boundaries ..........   Passed    1.78 sec
+        Start 127: lyraform_refinement_aggregate_fields
+130/203 Test #127: lyraform_refinement_aggregate_fields .............   Passed    0.45 sec
+        Start 128: lyraform_refinement_nested_aggregates
+131/203 Test #128: lyraform_refinement_nested_aggregates ............   Passed    0.39 sec
+        Start 129: lyraform_record_execution_admission
+132/203 Test #129: lyraform_record_execution_admission ..............   Passed    5.93 sec
+        Start 130: lyraform_consolidation_c3_2_replay
+133/203 Test #130: lyraform_consolidation_c3_2_replay ...............   Passed    1.80 sec
+        Start 132: flowbind_fuzz
+134/203 Test #132: flowbind_fuzz ....................................   Passed    1.17 sec
+        Start 133: flowbind_allocation_fault
+135/203 Test #133: flowbind_allocation_fault ........................   Passed    0.02 sec
+        Start 134: flowoptimize_pipeline
+136/203 Test #134: flowoptimize_pipeline ............................   Passed    0.33 sec
+        Start 135: flowoptimize_allocation_fault
+137/203 Test #135: flowoptimize_allocation_fault ....................   Passed    0.01 sec
+        Start 136: frankencore_conformance
+138/203 Test #136: frankencore_conformance ..........................   Passed    0.17 sec
+        Start 137: frankencore_clock_monotonic
+139/203 Test #137: frankencore_clock_monotonic ......................   Passed    0.01 sec
+        Start 138: frankencore_clock_realtime
+140/203 Test #138: frankencore_clock_realtime .......................   Passed    0.00 sec
+        Start 139: frankencore_clock_contract
+141/203 Test #139: frankencore_clock_contract .......................   Passed    0.04 sec
+        Start 140: frankencore_clock_rejects_unknown_clock
+142/203 Test #140: frankencore_clock_rejects_unknown_clock ..........   Passed    0.01 sec
+        Start 141: flowtext_runtime_allocation_failure
+143/203 Test #141: flowtext_runtime_allocation_failure ..............   Passed    0.01 sec
+        Start 142: frankencore_runtime_probe
+144/203 Test #142: frankencore_runtime_probe ........................   Passed    0.04 sec
+        Start 143: frankencore_runtime_probe_fault
+145/203 Test #143: frankencore_runtime_probe_fault ..................   Passed    0.01 sec
+        Start 144: frankencore_runtime_probe_close_fault
+146/203 Test #144: frankencore_runtime_probe_close_fault ............   Passed    0.02 sec
+        Start 145: frankencore_runtime_memory
+147/203 Test #145: frankencore_runtime_memory .......................   Passed    0.01 sec
+        Start 146: flowparallel_matrix_benchmark_diagnostics
+148/203 Test #146: flowparallel_matrix_benchmark_diagnostics ........   Passed    0.03 sec
+        Start 147: flowparallel_matrix_benchmark_allocation_fault
+149/203 Test #147: flowparallel_matrix_benchmark_allocation_fault ...   Passed    0.02 sec
+        Start 148: flowparallel_exception_containment
+150/203 Test #148: flowparallel_exception_containment ...............   Passed    0.27 sec
+        Start 149: flowparallel_allocation_fault
+151/203 Test #149: flowparallel_allocation_fault ....................   Passed    0.01 sec
+        Start 150: flowparallel_pipeline
+152/203 Test #150: flowparallel_pipeline ............................   Passed    0.30 sec
+        Start 151: flowparallel_smoketest
+153/203 Test #151: flowparallel_smoketest ...........................   Passed    0.08 sec
+        Start 152: flowparallel_cuda_resource_cleanup
+154/203 Test #152: flowparallel_cuda_resource_cleanup ...............   Passed    0.01 sec
+        Start 153: flowparallel_dynamic_library_cleanup
+155/203 Test #153: flowparallel_dynamic_library_cleanup .............   Passed    0.01 sec
+        Start 154: flowparallel_cuda_execute_allocation_fault
+156/203 Test #154: flowparallel_cuda_execute_allocation_fault .......   Passed    0.02 sec
+        Start 155: flowparallel_cpu_provider
+157/203 Test #155: flowparallel_cpu_provider ........................   Passed    0.27 sec
+        Start 156: flowparallel_cpu_allocation_fault
+158/203 Test #156: flowparallel_cpu_allocation_fault ................   Passed    0.02 sec
+        Start 157: flowparallel_cpu_execution
+159/203 Test #157: flowparallel_cpu_execution .......................   Passed    0.07 sec
+        Start 158: flowparallel_cpu_execution_allocation_fault
+160/203 Test #158: flowparallel_cpu_execution_allocation_fault ......   Passed    0.01 sec
+        Start 159: flowparallel_cuda_provider
+161/203 Test #159: flowparallel_cuda_provider .......................   Passed    0.29 sec
+        Start 160: flowparallel_cuda_allocation_fault
+162/203 Test #160: flowparallel_cuda_allocation_fault ...............   Passed    0.01 sec
+        Start 161: flowparallel_runtime_planner
+163/203 Test #161: flowparallel_runtime_planner .....................   Passed    0.20 sec
+        Start 162: flowparallel_runtime_planner_allocation_fault
+164/203 Test #162: flowparallel_runtime_planner_allocation_fault ....   Passed    0.01 sec
+        Start 163: flowparallel_graph_reference
+165/203 Test #163: flowparallel_graph_reference .....................   Passed    0.09 sec
+        Start 164: flowparallel_graph_reference_allocation_fault
+166/203 Test #164: flowparallel_graph_reference_allocation_fault ....   Passed    0.01 sec
+        Start 165: flowparallel_graph_planner
+167/203 Test #165: flowparallel_graph_planner .......................   Passed    0.09 sec
+        Start 166: flowparallel_graph_cuda_allocation_fault
+168/203 Test #166: flowparallel_graph_cuda_allocation_fault .........   Passed    0.02 sec
+        Start 167: flowparallel_graph_planner_allocation_fault
+169/203 Test #167: flowparallel_graph_planner_allocation_fault ......   Passed    0.02 sec
+        Start 168: frankencore_revision_contract
+170/203 Test #168: frankencore_revision_contract ....................   Passed    0.06 sec
+        Start 169: frankencore_revision_rejects_non_monotonic
+171/203 Test #169: frankencore_revision_rejects_non_monotonic .......   Passed    0.01 sec
+        Start 170: frankencore_provenance_api
+172/203 Test #170: frankencore_provenance_api .......................   Passed    0.01 sec
+        Start 171: frankencore_error_state_history
+173/203 Test #171: frankencore_error_state_history ..................   Passed    0.30 sec
+        Start 172: frankencore_reference_structured_diagnostics
+174/203 Test #172: frankencore_reference_structured_diagnostics .....   Passed    0.02 sec
+        Start 173: frankencore_packages_probe
+175/203 Test #173: frankencore_packages_probe .......................   Passed    0.59 sec
+        Start 174: frankencore_packages_allocation_fault
+176/203 Test #174: frankencore_packages_allocation_fault ............   Passed    0.01 sec
+        Start 175: frankencore_contracts_probe
+177/203 Test #175: frankencore_contracts_probe ......................   Passed    0.03 sec
+        Start 176: frankencore_language_probe
+178/203 Test #176: frankencore_language_probe .......................   Passed    0.01 sec
+        Start 177: frankencore_language_allocation_fault
+179/203 Test #177: frankencore_language_allocation_fault ............   Passed    0.01 sec
+        Start 178: frankencore_requirements_probe
+180/203 Test #178: frankencore_requirements_probe ...................   Passed    0.01 sec
+        Start 179: frankencore_requirements_allocation_fault
+181/203 Test #179: frankencore_requirements_allocation_fault ........   Passed    0.01 sec
+        Start 180: franken_ls_compatibility
+182/203 Test #180: franken_ls_compatibility .........................   Passed    0.02 sec
+        Start 181: flowcat_flowcore_pipeline
+183/203 Test #181: flowcat_flowcore_pipeline ........................   Passed    0.56 sec
+        Start 183: flowprepare_allocation_fault
+184/203 Test #183: flowprepare_allocation_fault .....................   Passed    0.02 sec
+        Start 184: flowtarget_policy_boundary
+185/203 Test #184: flowtarget_policy_boundary .......................   Passed    0.12 sec
+        Start 185: flowtarget_allocation_fault
+186/203 Test #185: flowtarget_allocation_fault ......................   Passed    0.02 sec
+        Start 186: flowtarget_cross_compile
+187/203 Test #186: flowtarget_cross_compile .........................   Passed    0.33 sec
+        Start 188: flowlower_allocation_fault
+188/203 Test #188: flowlower_allocation_fault .......................   Passed    0.02 sec
+        Start 189: flowlower_publication_fault
+189/203 Test #189: flowlower_publication_fault ......................   Passed    0.15 sec
+        Start 190: flowcore_pipeline_matrix
+190/203 Test #190: flowcore_pipeline_matrix .........................   Passed    0.88 sec
+        Start 191: flowcore_pass_corpus
+191/203 Test #191: flowcore_pass_corpus .............................   Passed   18.25 sec
+        Start 192: flowgraph_runtime_bounds
+192/203 Test #192: flowgraph_runtime_bounds .........................   Passed    0.04 sec
+        Start 193: flowgraph_runtime_launch_fault
+193/203 Test #193: flowgraph_runtime_launch_fault ...................   Passed    0.01 sec
+        Start 194: flowkernel_readonly
+194/203 Test #194: flowkernel_readonly ..............................   Passed    0.01 sec
+        Start 195: flowkernel_tempfs
+195/203 Test #195: flowkernel_tempfs ................................   Passed    0.01 sec
+        Start 196: flowkernel_ipc
+196/203 Test #196: flowkernel_ipc ...................................   Passed    0.01 sec
+        Start 197: flowkernel_socket_ipc
+197/203 Test #197: flowkernel_socket_ipc ............................   Passed    0.01 sec
+        Start 198: flowkernel_loopback
+198/203 Test #198: flowkernel_loopback ..............................   Passed    0.01 sec
+        Start 199: flowkernel_namespaces
+199/203 Test #199: flowkernel_namespaces ............................   Passed    0.01 sec
+        Start 200: flowkernel_all
+200/203 Test #200: flowkernel_all ...................................   Passed    0.01 sec
+        Start 201: flowkernel_all_contract
+201/203 Test #201: flowkernel_all_contract ..........................   Passed    0.01 sec
+        Start 202: flowkernel_require_complete
+202/203 Test #202: flowkernel_require_complete ......................   Passed    0.02 sec
+        Start 203: flowkernel_structured_diagnostics
+203/203 Test #203: flowkernel_structured_diagnostics ................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 203
+
+Total Test time (real) = 205.89 sec
+Igor: tests complete

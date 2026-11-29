@@ -1,0 +1,120 @@
+{"status":"failed","code":"FLOWPARALLEL_MATRIX_BENCHMARK_RESOURCE_EXHAUSTED","stage":"runtime","message":"allocation failed","disposition":"no_artifact"}
+
+=================================================================
+==2759171==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 78832 byte(s) in 758 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b029ad306b5  (<unknown module>)
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b028c85d885  (<unknown module>)
+    #2 0x7b028c7e3182  (<unknown module>)
+    #3 0x7b02c1105823 in call_init elf/dl-init.c:120:14
+    #4 0x7b02c1105823 in _dl_init elf/dl-init.c:121:5
+    #5 0x7b02c11015b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #6 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:829:5
+    #7 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:792:1
+    #8 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #9 0x7b02c110d153 in _dl_open elf/dl-open.c:905:17
+    #10 0x7b02c0a98263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #11 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #12 0x7b02c1101668 in _dl_catch_error elf/dl-catch.c:256:19
+    #13 0x7b02c0a97d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #14 0x7b02c0a9831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #15 0x7b02c0a9831e in dlopen dlfcn/dlopen.c:81:12
+    #16 0x5b2fb58facf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x93cf3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #17 0x7b02984b191c  (<unknown module>)
+    #18 0x7b02c1105823 in call_init elf/dl-init.c:120:14
+    #19 0x7b02c1105823 in _dl_init elf/dl-init.c:121:5
+    #20 0x7b02c11015b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #21 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:829:5
+    #22 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:792:1
+    #23 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #24 0x7b02c110d153 in _dl_open elf/dl-open.c:905:17
+    #25 0x7b02c0a98263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #26 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #27 0x7b02c1101668 in _dl_catch_error elf/dl-catch.c:256:19
+    #28 0x7b02c0a97d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #29 0x7b02c0a9831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #30 0x7b02c0a9831e in dlopen dlfcn/dlopen.c:81:12
+    #31 0x5b2fb58facf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x93cf3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #32 0x5b2fb597a8f1 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #33 0x5b2fb597a898 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #34 0x5b2fb597a7f2 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #35 0x5b2fb597a437 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b02b686153f  (<unknown module>)
+    #2 0x7b02c1105823 in call_init elf/dl-init.c:120:14
+    #3 0x7b02c1105823 in _dl_init elf/dl-init.c:121:5
+    #4 0x7b02c11015b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #5 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:829:5
+    #6 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:792:1
+    #7 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #8 0x7b02c110d153 in _dl_open elf/dl-open.c:905:17
+    #9 0x7b02c0a98263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #10 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #11 0x7b02c1101668 in _dl_catch_error elf/dl-catch.c:256:19
+    #12 0x7b02c0a97d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #13 0x7b02c0a9831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #14 0x7b02c0a9831e in dlopen dlfcn/dlopen.c:81:12
+    #15 0x5b2fb58facf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x93cf3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #16 0x5b2fb597a8f1 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #17 0x5b2fb597a898 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #18 0x5b2fb597a7f2 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #19 0x5b2fb597a437 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+    #20 0x5b2fb5979a0f in std::enable_if<is_constructible_v<flowparallel::DynamicLibrary, char const (&) [16]>, flowparallel::DynamicLibrary&>::type std::optional<flowparallel::DynamicLibrary>::emplace<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:916:10
+    #21 0x5b2fb59770d5 in (anonymous namespace)::run((anonymous namespace)::Options const&) <candidate>/Flowparallel/src/matrix_benchmark.cpp:138:14
+    #22 0x5b2fb5976280 in main <candidate>/Flowparallel/src/matrix_benchmark.cpp:161:16
+    #23 0x7b02c0a2a1c9 in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #24 0x7b02c0a2a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #25 0x5b2fb589a484 in _start (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x33484) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+
+Direct leak of 72704 byte(s) in 1 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b0295f3fcaf  (<unknown module>)
+    #2 0x7b02c1105823 in call_init elf/dl-init.c:120:14
+    #3 0x7b02c1105823 in _dl_init elf/dl-init.c:121:5
+    #4 0x7b02c11015b1 in _dl_catch_exception elf/dl-catch.c:211:7
+    #5 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:829:5
+    #6 0x7b02c110cd6b in dl_open_worker elf/dl-open.c:792:1
+    #7 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #8 0x7b02c110d153 in _dl_open elf/dl-open.c:905:17
+    #9 0x7b02c0a98263 in dlopen_doit dlfcn/dlopen.c:56:15
+    #10 0x7b02c110151b in _dl_catch_exception elf/dl-catch.c:237:8
+    #11 0x7b02c1101668 in _dl_catch_error elf/dl-catch.c:256:19
+    #12 0x7b02c0a97d42 in _dlerror_run dlfcn/dlerror.c:138:17
+    #13 0x7b02c0a9831e in dlopen_implementation dlfcn/dlopen.c:71:10
+    #14 0x7b02c0a9831e in dlopen dlfcn/dlopen.c:81:12
+    #15 0x5b2fb58facf3 in dlopen (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x93cf3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #16 0x5b2fb597a8f1 in flowparallel::DynamicLibrary::DynamicLibrary(char const*) <candidate>/Flowparallel/include/flowparallel/dynamic_library.hpp:16:19
+    #17 0x5b2fb597a898 in void std::_Construct<flowparallel::DynamicLibrary, char const (&) [16]>(flowparallel::DynamicLibrary*, char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/bits/stl_construct.h:119:25
+    #18 0x5b2fb597a7f2 in void std::_Optional_payload_base<flowparallel::DynamicLibrary>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:274:4
+    #19 0x5b2fb597a437 in void std::_Optional_base_impl<flowparallel::DynamicLibrary, std::_Optional_base<flowparallel::DynamicLibrary, false, false>>::_M_construct<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:455:40
+    #20 0x5b2fb5979a0f in std::enable_if<is_constructible_v<flowparallel::DynamicLibrary, char const (&) [16]>, flowparallel::DynamicLibrary&>::type std::optional<flowparallel::DynamicLibrary>::emplace<char const (&) [16]>(char const (&) [16]) /usr/bin/../lib/gcc/x86_64-linux-gnu/14/../../../../include/c++/14/optional:916:10
+    #21 0x5b2fb59770d5 in (anonymous namespace)::run((anonymous namespace)::Options const&) <candidate>/Flowparallel/src/matrix_benchmark.cpp:138:14
+    #22 0x5b2fb5976280 in main <candidate>/Flowparallel/src/matrix_benchmark.cpp:161:16
+    #23 0x7b02c0a2a1c9 in __libc_start_call_main csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+    #24 0x7b02c0a2a28a in __libc_start_main csu/../csu/libc-start.c:360:3
+    #25 0x5b2fb589a484 in _start (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0x33484) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+
+Direct leak of 20176 byte(s) in 194 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b02b7425c45  (<unknown module>)
+
+Indirect leak of 1643664 byte(s) in 18678 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b029ad31289  (<unknown module>)
+
+Indirect leak of 396440 byte(s) in 4505 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b02b7426819  (<unknown module>)
+
+Indirect leak of 112680 byte(s) in 1565 object(s) allocated from:
+    #0 0x5b2fb59352d3 in malloc (<sanitize-build>/flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault+0xce2d3) (BuildId: 6da67295371e5c5af14b63bd9cf46a4798b09636)
+    #1 0x7b029ad3103a  (<unknown module>)
+
+SUMMARY: AddressSanitizer: 2469904 byte(s) leaked in 25703 allocation(s).

@@ -1,0 +1,18 @@
+Internal ctest changing into directory: <gcc-build>
+Test project <gcc-build>
+    Start 1: lyraform_current_documentation
+1/6 Test #1: lyraform_current_documentation .................   Passed    0.06 sec
+    Start 2: lyraform_agent_workspace_hygiene
+2/6 Test #2: lyraform_agent_workspace_hygiene ...............   Passed    0.01 sec
+    Start 3: lyraform_canonical_authority_freeze
+3/6 Test #3: lyraform_canonical_authority_freeze ............   Passed    0.05 sec
+    Start 4: lyraform_canonical_source_form_audit
+4/6 Test #4: lyraform_canonical_source_form_audit ...........   Passed    0.13 sec
+    Start 5: lyraform_canonical_source_operation_coverage
+5/6 Test #5: lyraform_canonical_source_operation_coverage ...   Passed    0.11 sec
+    Start 6: lyraform_legacy_deprecation
+6/6 Test #6: lyraform_legacy_deprecation ....................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   0.39 sec

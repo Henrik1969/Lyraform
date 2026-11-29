@@ -1,0 +1,11 @@
+[0/1] Re-running CMake...
+-- ConfigResolve adapter disabled; set FRANKENCORE_CONFIGRESOLVE_ROOT to enable it
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: <sanitize-build>
+[1/6] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_fault_cudart.dir/tests/allocation_fault_library.cpp.o
+[2/6] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_fault_cublas.dir/tests/allocation_fault_library.cpp.o
+[3/6] Linking CXX shared library flowtools/flowparallel/allocation-fault-libraries/libcublas.so.12
+[4/6] Linking CXX shared library flowtools/flowparallel/allocation-fault-libraries/libcudart.so.12
+[5/6] Creating library symlink flowtools/flowparallel/allocation-fault-libraries/libcublas.so
+[6/6] Creating library symlink flowtools/flowparallel/allocation-fault-libraries/libcudart.so

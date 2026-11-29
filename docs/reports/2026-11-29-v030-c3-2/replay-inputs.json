@@ -1,0 +1,52 @@
+[
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_box.flow",
+    "sha256": "fce901473d2f728fd7bb73b617289c7241161392d08fb7cb5549578b3490071b",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_box.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_direct.flow",
+    "sha256": "267f9324a5679d6eda27f6b1ae62d5e6a7fface41e7508dff42a2c052af07174",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_direct.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_missing_field.flow",
+    "sha256": "c0c542ba5f0ac3fae531221ef6fe8a03fb3766e6d0b5ea2996fa9dfe34239271",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_missing_field.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_mutate.flow",
+    "sha256": "c1e9eb02c9b6851bde6cd4d3aeeb9273f0a24d48e494b0bb6324727f4a30d0e3",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_mutate.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_refined_box.flow",
+    "sha256": "5a62e35b939c828796cda5e3b3b6bca86048f54bcdda46b9a12837bb8b12485a",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_refined_box.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_uninitialized.flow",
+    "sha256": "ec324b0378174eed92e5cb315ac333ff720d92c1f740c817ace4c884a4cc314a",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/B_uninitialized.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_composed.flow",
+    "sha256": "3287e771a5f0e27fb9d1bf4580977c8b3057cc5a4573ad7bf82bc01b0b9e6fd8",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_composed.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_identity.flow",
+    "sha256": "58c0384d91456440eb7d8f3e9aa4fd78a3f579c36ab2b77906e8389ce697827c",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_identity.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_literal.flow",
+    "sha256": "7527951022efaf084d5f7003c59ebb49b5855f356f4acf6fa4acb91b9dab6280",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_literal.flow"
+  },
+  {
+    "path": "docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_local.flow",
+    "sha256": "9e565097b72a4458fa5ecd5a46dc61749e642e22cee5e6ec594b31d47ade60c5",
+    "historical_source": "be190a94daa18678da58d19e66537dfae10bdf04:docs/checkpoints/2026-11-12-kiss-baseline/sources/slice2/C_local.flow"
+  }
+]

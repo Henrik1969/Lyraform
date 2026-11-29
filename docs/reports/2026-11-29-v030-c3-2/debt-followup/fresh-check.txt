@@ -1,0 +1,1730 @@
+Igor: configuring Lyraform...
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13") found components: Crypto
+-- ConfigResolve adapter disabled; set FRANKENCORE_CONFIGRESOLVE_ROOT to enable it
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-build>
+Igor: checking registered tests...
+Internal ctest changing into directory: <fresh-build>
+Test project <fresh-build>
+  Test   #1: lyraform_current_documentation
+  Test   #2: lyraform_agent_workspace_hygiene
+  Test   #3: lyraform_canonical_authority_freeze
+  Test   #4: lyraform_canonical_source_form_audit
+  Test   #5: lyraform_canonical_source_operation_coverage
+  Test   #6: lyraform_legacy_deprecation
+  Test   #7: flowcore_integration_corpus
+  Test   #8: flowcore_pipeline_matrix
+  Test   #9: flowcore_pass_corpus
+  Test  #10: flowcore_stdlib_boundary
+  Test  #11: native_binding_inventory
+  Test  #12: native_file_producer_inventory
+  Test  #13: scheduling_admission_inventory
+  Test  #14: stage0_seed_capture
+  Test  #15: callable_lowering_boundary
+  Test  #16: bootstrap_gap_inventory
+  Test  #17: native_binding_selection
+  Test  #18: native_binding_generation
+  Test  #19: native_ncurses_binding
+  Test  #20: ncurses_flow_pipeline
+  Test  #21: sel_tui_pipeline
+  Test  #22: flowcore_graph_routing
+  Test  #23: flow_less_pager
+  Test  #24: graph_lowering_refusal
+  Test  #25: source_receiver_frames
+  Test  #26: source_graph_artifact
+  Test  #27: provider_call_identity
+  Test  #28: parallel_candidate_identity
+  Test  #29: canonical_authority_preservation
+  Test  #30: flow_less_ncurses_pager
+  Test  #31: profile_free_generic_lowering
+  Test  #32: text_value_boundary
+  Test  #33: text_runtime_boundary
+  Test  #34: text_runtime_tagged_api
+  Test  #35: text_recovery_boundary
+  Test  #36: text_outcome_boundary
+  Test  #37: math_library_boundary
+  Test  #38: strnlen_library_boundary
+  Test  #39: ctype_library_boundary
+  Test  #40: file_resource_boundary
+  Test  #41: file_io_boundary
+  Test  #42: namespace_ambiguity
+  Test  #43: tinyvm_scalar_backend_parity
+  Test  #44: tinyvm_graph_parity
+  Test  #45: tinyvm_parallel_parity
+  Test  #46: tinyvm_aggregate_parity
+  Test  #47: tinyvm_wide_aggregate_parity
+  Test  #48: tinyvm_stream_parity
+  Test  #49: tinyvm_aggregate_stream_parity
+  Test  #50: tinyvm_aggregate_stream_pipeline_parity
+  Test  #51: tinyvm_persistent_parity
+  Test  #52: tinyvm_persistent_aggregate_parity
+  Test  #53: tinyvm_governed_provider_parity
+  Test  #54: tinyvm_text_boundary_parity
+  Test  #55: tinyvm_runtime_text_parity
+  Test  #56: tinyvm_memory_parity
+  Test  #57: tinyvm_install_shape
+  Test  #58: native_source_graph
+  Test  #59: native_aggregate_graph
+  Test  #60: native_parallel_graph
+  Test  #61: native_aggregate_parallel_graph
+  Test  #62: flowmini_support_boundary
+  Test  #63: structured_cli_diagnostics
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_tests
+<fresh-build>/flowcontracts/flowcontracts_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_tests
+  Test  #64: flowcontracts_json
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_ownership_transfer_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_ownership_transfer_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_ownership_transfer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_ownership_transfer_tests
+  Test  #65: flowcontracts_ownership_transfer
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_consumer_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_consumer_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_consumer_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_consumer_tests
+  Test  #66: flowcontracts_failure_consumer
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_response_transition_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_transition_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_transition_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_transition_tests
+  Test  #67: flowcontracts_failure_response_transition
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_flow_execution_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_execution_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_execution_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_execution_tests
+  Test  #68: flowcontracts_failure_flow_execution
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_flow_closed_set_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_closed_set_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_closed_set_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_closed_set_tests
+  Test  #69: flowcontracts_failure_flow_closed_set
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_flow_chain_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_chain_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_chain_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_flow_chain_tests
+  Test  #70: flowcontracts_failure_flow_chain
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_response_attempt_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_attempt_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_attempt_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_attempt_tests
+  Test  #71: flowcontracts_failure_response_attempt
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_fault_containment_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_fault_containment_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_fault_containment_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_fault_containment_tests
+  Test  #72: flowcontracts_fault_containment
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_failure_response_fault_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_fault_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_fault_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_failure_response_fault_tests
+  Test  #73: flowcontracts_failure_response_fault
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_effect_scheduling_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_effect_scheduling_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_effect_scheduling_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_effect_scheduling_tests
+  Test  #74: flowcontracts_effect_scheduling
+  Test  #75: flowvalidate_artifacts
+  Test  #76: flowvalidate_allocation_fault
+  Test  #77: flowcontracts_identity_preservation
+Could not find executable <fresh-build>/flowcontracts/flowcontracts_disposition_route_projection_tests
+Looked in the following places:
+<fresh-build>/flowcontracts/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Release/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Debug/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/MinSizeRel/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/RelWithDebInfo/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Deployment/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_disposition_route_projection_tests
+<fresh-build>/flowcontracts/Development/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Release/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Debug/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/MinSizeRel/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/RelWithDebInfo/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Deployment/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_disposition_route_projection_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowcontracts/Development/flowcontracts_disposition_route_projection_tests
+  Test  #78: flowcontracts_disposition_route_projection
+  Test  #79: flowcontracts_disposition_route_cli
+Could not find executable <fresh-build>/tinyvm/tinyvm_recovered_demo
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_recovered_demo
+<fresh-build>/tinyvm/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Release/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Release/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Debug/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Debug/tinyvm_recovered_demo
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_recovered_demo
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_recovered_demo
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_recovered_demo
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Deployment/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Deployment/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Development/tinyvm_recovered_demo
+<fresh-build>/tinyvm/Development/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_recovered_demo
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_recovered_demo
+  Test  #80: tinyvm_recovered_demo
+Could not find executable <fresh-build>/tinyvm/tinyvm_dispatch_benchmark
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Release/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Release/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Debug/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Debug/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Deployment/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Deployment/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Development/tinyvm_dispatch_benchmark
+<fresh-build>/tinyvm/Development/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_dispatch_benchmark
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_dispatch_benchmark
+  Test  #81: tinyvm_dispatch_smoke
+Could not find executable <fresh-build>/tinyvm/tinyvm_isa_conformance
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_isa_conformance
+<fresh-build>/tinyvm/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Release/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Release/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Debug/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Debug/tinyvm_isa_conformance
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_isa_conformance
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_isa_conformance
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_isa_conformance
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Deployment/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Deployment/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Development/tinyvm_isa_conformance
+<fresh-build>/tinyvm/Development/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_isa_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_isa_conformance
+  Test  #82: tinyvm_isa_conformance
+  Test  #83: tinyvm_artifact_boundary
+Could not find executable <fresh-build>/tinyvm/flowtinyv2-roundtrip
+Looked in the following places:
+<fresh-build>/tinyvm/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Release/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Release/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Debug/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Debug/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/MinSizeRel/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/MinSizeRel/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/RelWithDebInfo/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/RelWithDebInfo/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Deployment/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Deployment/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Development/flowtinyv2-roundtrip
+<fresh-build>/tinyvm/Development/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/flowtinyv2-roundtrip
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/flowtinyv2-roundtrip
+  Test  #84: tinyvm_artifact_v2_roundtrip
+  Test  #85: tinyvm_artifact_v2_boundary
+  Test  #86: tinyvm_artifact_v2_hostile
+  Test  #87: tinyvm_artifact_v2_allocation_fault
+Could not find executable <fresh-build>/tinyvm/tinyvm_artifact_v2_publication_fault
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Release/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Release/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Debug/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Debug/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Deployment/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Deployment/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Development/tinyvm_artifact_v2_publication_fault
+<fresh-build>/tinyvm/Development/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_artifact_v2_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_artifact_v2_publication_fault
+  Test  #88: tinyvm_artifact_v2_publication_fault
+Could not find executable <fresh-build>/tinyvm/tinyvm_artifact_v1_publication_fault
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Release/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Release/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Debug/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Debug/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Deployment/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Deployment/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Development/tinyvm_artifact_v1_publication_fault
+<fresh-build>/tinyvm/Development/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_artifact_v1_publication_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_artifact_v1_publication_fault
+  Test  #89: tinyvm_artifact_v1_publication_fault
+Could not find executable <fresh-build>/tinyvm/flowtinyv1_allocation_fault
+Looked in the following places:
+<fresh-build>/tinyvm/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Release/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Release/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Debug/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Debug/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/MinSizeRel/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/MinSizeRel/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/RelWithDebInfo/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/RelWithDebInfo/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Deployment/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Deployment/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Development/flowtinyv1_allocation_fault
+<fresh-build>/tinyvm/Development/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/flowtinyv1_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/flowtinyv1_allocation_fault
+  Test  #90: tinyvm_artifact_v1_allocation_fault
+  Test  #91: tinyvm_runtime_provider_allocation_fault
+Could not find executable <fresh-build>/tinyvm/tinyvm_isa_v1_conformance
+Looked in the following places:
+<fresh-build>/tinyvm/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Release/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Release/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Debug/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Debug/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/MinSizeRel/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/RelWithDebInfo/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Deployment/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Deployment/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Development/tinyvm_isa_v1_conformance
+<fresh-build>/tinyvm/Development/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Release/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Debug/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/MinSizeRel/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/RelWithDebInfo/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Deployment/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_isa_v1_conformance
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/tinyvm/Development/tinyvm_isa_v1_conformance
+  Test  #92: tinyvm_isa_v1_conformance
+  Test  #93: tinyvm_isa_v1_file_boundary
+  Test  #94: tinyvm_backend_lowering_boundary
+  Test  #95: tinyvm_backend_lowering_allocation_fault
+  Test  #96: tinyvm_backend_lowering_publication_uncertain
+  Test  #97: flowmini_utf8_source_boundary
+  Test  #98: flowmini_allocation_fault
+  Test  #99: flowmini_publication_fault
+  Test #100: lyraform_disposition_syntax
+Could not find executable <fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+Looked in the following places:
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Release/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Release/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Debug/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Debug/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/MinSizeRel/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/MinSizeRel/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/RelWithDebInfo/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/RelWithDebInfo/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Deployment/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Deployment/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Development/TokenTree_smoke_tests
+<fresh-build>/flowmini/subprojects/TokenTree/tokentree_v1/Development/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Release/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Release/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Debug/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Debug/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/MinSizeRel/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/MinSizeRel/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/RelWithDebInfo/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/RelWithDebInfo/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Deployment/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Deployment/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Development/TokenTree_smoke_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/TokenTree/tokentree_v1/Development/TokenTree_smoke_tests
+  Test #101: TokenTree_smoke_tests
+Could not find executable <fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+Looked in the following places:
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Release/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Release/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Debug/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Debug/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/MinSizeRel/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/MinSizeRel/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/RelWithDebInfo/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/RelWithDebInfo/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Deployment/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Deployment/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Development/symboltable_tests
+<fresh-build>/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Development/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Release/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Release/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Debug/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Debug/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/MinSizeRel/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/MinSizeRel/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/RelWithDebInfo/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/RelWithDebInfo/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Deployment/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Deployment/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Development/symboltable_tests
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowmini/subprojects/SymbolTable/SymbolTable_v1_1/Development/symboltable_tests
+  Test #102: symboltable_tests
+Could not find executable <fresh-build>/flowanalyst/lyraform_scalar_semantics_test
+Looked in the following places:
+<fresh-build>/flowanalyst/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Release/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Release/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Debug/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Debug/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/MinSizeRel/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/MinSizeRel/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/RelWithDebInfo/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/RelWithDebInfo/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Deployment/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Deployment/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Development/lyraform_scalar_semantics_test
+<fresh-build>/flowanalyst/Development/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Release/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Release/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Debug/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Debug/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/MinSizeRel/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/MinSizeRel/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/RelWithDebInfo/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/RelWithDebInfo/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Deployment/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Deployment/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Development/lyraform_scalar_semantics_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowanalyst/Development/lyraform_scalar_semantics_test
+  Test #103: lyraform_scalar_semantics
+  Test #104: lyraform_scalar_authority
+  Test #105: flowanalyst_pipeline
+  Test #106: lyraform_scalar_source_path
+  Test #107: flowanalyst_allocation_fault
+  Test #108: lyraform_scalar_parse_validity
+  Test #109: lyraform_scalar_parse_collisions
+  Test #110: lyraform_target_parse_completeness
+  Test #111: lyraform_target_preservation
+  Test #112: lyraform_field_path_resolution
+  Test #113: lyraform_guard_static_lifecycle
+  Test #114: lyraform_source_disposition_gate2
+  Test #115: lyraform_consolidation_c1
+  Test #116: lyraform_ordinary_call_record_admission
+  Test #117: lyraform_record_initialization_admission
+  Test #118: lyraform_explicit_integer_width
+  Test #119: lyraform_integer_conversions
+  Test #120: lyraform_arithmetic_division_canon
+  Test #121: lyraform_numeric_promotion_canon
+  Test #122: lyraform_floating_exceptional_precision
+  Test #123: lyraform_unreachable_invalid_branch
+  Test #124: lyraform_refinement_construction
+  Test #125: lyraform_refinement_assignment
+  Test #126: lyraform_refinement_function_boundaries
+  Test #127: lyraform_refinement_aggregate_fields
+  Test #128: lyraform_refinement_nested_aggregates
+  Test #129: lyraform_record_execution_admission
+  Test #130: lyraform_consolidation_c3_2_replay
+  Test #131: flowbind_provider
+  Test #132: flowbind_fuzz
+  Test #133: flowbind_allocation_fault
+  Test #134: flowoptimize_pipeline
+  Test #135: flowoptimize_allocation_fault
+  Test #136: frankencore_conformance
+Could not find executable <fresh-build>/flowtools/reference/clock/frankencore_clock
+Looked in the following places:
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+  Test #137: frankencore_clock_monotonic
+Could not find executable <fresh-build>/flowtools/reference/clock/frankencore_clock
+Looked in the following places:
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+  Test #138: frankencore_clock_realtime
+  Test #139: frankencore_clock_contract
+Could not find executable <fresh-build>/flowtools/reference/clock/frankencore_clock
+Looked in the following places:
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Release/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Debug/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/MinSizeRel/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Deployment/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+<fresh-build>/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Release/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Debug/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/MinSizeRel/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/RelWithDebInfo/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Deployment/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/clock/Development/frankencore_clock
+  Test #140: frankencore_clock_rejects_unknown_clock
+Could not find executable <fresh-build>/flowtools/reference/text/flowtext_runtime_allocation_failure_test
+Looked in the following places:
+<fresh-build>/flowtools/reference/text/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Release/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Release/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Debug/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Debug/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/MinSizeRel/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/MinSizeRel/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/RelWithDebInfo/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/RelWithDebInfo/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Deployment/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Deployment/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Development/flowtext_runtime_allocation_failure_test
+<fresh-build>/flowtools/reference/text/Development/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Release/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Release/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Debug/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Debug/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/MinSizeRel/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/MinSizeRel/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/RelWithDebInfo/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/RelWithDebInfo/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Deployment/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Deployment/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Development/flowtext_runtime_allocation_failure_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/text/Development/flowtext_runtime_allocation_failure_test
+  Test #141: flowtext_runtime_allocation_failure
+  Test #142: frankencore_runtime_probe
+  Test #143: frankencore_runtime_probe_fault
+  Test #144: frankencore_runtime_probe_close_fault
+Could not find executable <fresh-build>/flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+Looked in the following places:
+<fresh-build>/flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Release/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Release/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Debug/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Debug/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/MinSizeRel/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/MinSizeRel/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/RelWithDebInfo/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/RelWithDebInfo/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Deployment/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Deployment/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Development/frankencore_runtime_memory_test
+<fresh-build>/flowtools/frankencore-core-runtime/Development/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Release/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Release/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Debug/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Debug/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/MinSizeRel/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/MinSizeRel/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/RelWithDebInfo/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/RelWithDebInfo/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Deployment/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Deployment/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Development/frankencore_runtime_memory_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/frankencore-core-runtime/Development/frankencore_runtime_memory_test
+  Test #145: frankencore_runtime_memory
+  Test #146: flowparallel_matrix_benchmark_diagnostics
+  Test #147: flowparallel_matrix_benchmark_allocation_fault
+  Test #148: flowparallel_exception_containment
+  Test #149: flowparallel_allocation_fault
+  Test #150: flowparallel_pipeline
+  Test #151: flowparallel_smoketest
+Could not find executable <fresh-build>/flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+Looked in the following places:
+<fresh-build>/flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_cuda_resource_cleanup_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_cuda_resource_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_cuda_resource_cleanup_test
+  Test #152: flowparallel_cuda_resource_cleanup
+Could not find executable <fresh-build>/flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+Looked in the following places:
+<fresh-build>/flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_dynamic_library_cleanup_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_dynamic_library_cleanup_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_dynamic_library_cleanup_test
+  Test #153: flowparallel_dynamic_library_cleanup
+  Test #154: flowparallel_cuda_execute_allocation_fault
+  Test #155: flowparallel_cpu_provider
+  Test #156: flowparallel_cpu_allocation_fault
+  Test #157: flowparallel_cpu_execution
+Could not find executable <fresh-build>/flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+Looked in the following places:
+<fresh-build>/flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Release/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Debug/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/MinSizeRel/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/RelWithDebInfo/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Deployment/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_cpu_execution_allocation_fault_test
+<fresh-build>/flowtools/flowparallel/Development/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Release/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Debug/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/MinSizeRel/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/RelWithDebInfo/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Deployment/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_cpu_execution_allocation_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/flowparallel/Development/flowparallel_cpu_execution_allocation_fault_test
+  Test #158: flowparallel_cpu_execution_allocation_fault
+  Test #159: flowparallel_cuda_provider
+  Test #160: flowparallel_cuda_allocation_fault
+  Test #161: flowparallel_runtime_planner
+  Test #162: flowparallel_runtime_planner_allocation_fault
+  Test #163: flowparallel_graph_reference
+  Test #164: flowparallel_graph_reference_allocation_fault
+  Test #165: flowparallel_graph_planner
+  Test #166: flowparallel_graph_cuda_allocation_fault
+  Test #167: flowparallel_graph_planner_allocation_fault
+  Test #168: frankencore_revision_contract
+Could not find executable <fresh-build>/flowtools/reference/revision/frankencore_revision_probe
+Looked in the following places:
+<fresh-build>/flowtools/reference/revision/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Release/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Release/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Development/frankencore_revision_probe
+<fresh-build>/flowtools/reference/revision/Development/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_revision_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_revision_probe
+  Test #169: frankencore_revision_rejects_non_monotonic
+Could not find executable <fresh-build>/flowtools/reference/revision/frankencore_provenance_api_test
+Looked in the following places:
+<fresh-build>/flowtools/reference/revision/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Release/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Release/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Development/frankencore_provenance_api_test
+<fresh-build>/flowtools/reference/revision/Development/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_provenance_api_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_provenance_api_test
+  Test #170: frankencore_provenance_api
+Could not find executable <fresh-build>/flowtools/reference/revision/frankencore_error_state_history_test
+Looked in the following places:
+<fresh-build>/flowtools/reference/revision/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Release/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Release/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Debug/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/MinSizeRel/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/RelWithDebInfo/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Deployment/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Development/frankencore_error_state_history_test
+<fresh-build>/flowtools/reference/revision/Development/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Release/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Debug/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/MinSizeRel/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/RelWithDebInfo/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Deployment/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_error_state_history_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/revision/Development/frankencore_error_state_history_test
+  Test #171: frankencore_error_state_history
+  Test #172: frankencore_reference_structured_diagnostics
+Could not find executable <fresh-build>/flowtools/reference/packages/frankencore_packages_probe
+Looked in the following places:
+<fresh-build>/flowtools/reference/packages/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Release/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Release/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Debug/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Debug/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/MinSizeRel/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/MinSizeRel/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Deployment/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Deployment/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Development/frankencore_packages_probe
+<fresh-build>/flowtools/reference/packages/Development/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Release/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Release/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Debug/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Debug/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/MinSizeRel/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/MinSizeRel/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Deployment/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Deployment/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Development/frankencore_packages_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Development/frankencore_packages_probe
+  Test #173: frankencore_packages_probe
+Could not find executable <fresh-build>/flowtools/reference/packages/frankencore_packages_allocation_fault
+Looked in the following places:
+<fresh-build>/flowtools/reference/packages/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Release/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Release/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Debug/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Debug/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/MinSizeRel/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/MinSizeRel/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Deployment/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Deployment/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Development/frankencore_packages_allocation_fault
+<fresh-build>/flowtools/reference/packages/Development/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Release/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Release/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Debug/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Debug/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/MinSizeRel/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/MinSizeRel/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/RelWithDebInfo/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Deployment/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Deployment/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Development/frankencore_packages_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/packages/Development/frankencore_packages_allocation_fault
+  Test #174: frankencore_packages_allocation_fault
+Could not find executable <fresh-build>/flowtools/reference/contracts/frankencore_contracts_probe
+Looked in the following places:
+<fresh-build>/flowtools/reference/contracts/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Release/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Release/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Debug/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Debug/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/MinSizeRel/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/MinSizeRel/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/RelWithDebInfo/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/RelWithDebInfo/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Deployment/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Deployment/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Development/frankencore_contracts_probe
+<fresh-build>/flowtools/reference/contracts/Development/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Release/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Release/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Debug/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Debug/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/MinSizeRel/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/MinSizeRel/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/RelWithDebInfo/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/RelWithDebInfo/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Deployment/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Deployment/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Development/frankencore_contracts_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/contracts/Development/frankencore_contracts_probe
+  Test #175: frankencore_contracts_probe
+Could not find executable <fresh-build>/flowtools/reference/language/frankencore_language_probe
+Looked in the following places:
+<fresh-build>/flowtools/reference/language/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Release/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Release/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Debug/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Debug/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/MinSizeRel/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/MinSizeRel/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/RelWithDebInfo/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/RelWithDebInfo/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Deployment/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Deployment/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Development/frankencore_language_probe
+<fresh-build>/flowtools/reference/language/Development/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Release/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Release/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Debug/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Debug/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/MinSizeRel/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/MinSizeRel/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/RelWithDebInfo/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/RelWithDebInfo/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Deployment/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Deployment/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Development/frankencore_language_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Development/frankencore_language_probe
+  Test #176: frankencore_language_probe
+Could not find executable <fresh-build>/flowtools/reference/language/frankencore_language_allocation_fault
+Looked in the following places:
+<fresh-build>/flowtools/reference/language/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Release/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Release/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Debug/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Debug/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/MinSizeRel/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/MinSizeRel/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/RelWithDebInfo/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/RelWithDebInfo/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Deployment/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Deployment/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Development/frankencore_language_allocation_fault
+<fresh-build>/flowtools/reference/language/Development/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Release/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Release/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Debug/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Debug/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/MinSizeRel/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/MinSizeRel/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/RelWithDebInfo/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/RelWithDebInfo/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Deployment/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Deployment/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Development/frankencore_language_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/language/Development/frankencore_language_allocation_fault
+  Test #177: frankencore_language_allocation_fault
+Could not find executable <fresh-build>/flowtools/reference/requirements/frankencore_requirements_probe
+Looked in the following places:
+<fresh-build>/flowtools/reference/requirements/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Release/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Release/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Debug/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Debug/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Deployment/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Deployment/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Development/frankencore_requirements_probe
+<fresh-build>/flowtools/reference/requirements/Development/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Release/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Release/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Debug/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Debug/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Deployment/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Deployment/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Development/frankencore_requirements_probe
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Development/frankencore_requirements_probe
+  Test #178: frankencore_requirements_probe
+Could not find executable <fresh-build>/flowtools/reference/requirements/frankencore_requirements_allocation_fault
+Looked in the following places:
+<fresh-build>/flowtools/reference/requirements/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Release/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Release/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Debug/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Debug/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Deployment/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Deployment/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Development/frankencore_requirements_allocation_fault
+<fresh-build>/flowtools/reference/requirements/Development/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Release/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Release/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Debug/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Debug/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/MinSizeRel/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/RelWithDebInfo/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Deployment/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Deployment/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Development/frankencore_requirements_allocation_fault
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowtools/reference/requirements/Development/frankencore_requirements_allocation_fault
+  Test #179: frankencore_requirements_allocation_fault
+  Test #180: franken_ls_compatibility
+  Test #181: flowcat_flowcore_pipeline
+  Test #182: flowlower_backend_artifact
+  Test #183: flowprepare_allocation_fault
+  Test #184: flowtarget_policy_boundary
+  Test #185: flowtarget_allocation_fault
+  Test #186: flowtarget_cross_compile
+  Test #187: flowlower_pipeline
+  Test #188: flowlower_allocation_fault
+  Test #189: flowlower_publication_fault
+  Test #190: flowcore_pipeline_matrix
+  Test #191: flowcore_pass_corpus
+Could not find executable <fresh-build>/flowlower/flowgraph_runtime_bounds_test
+Looked in the following places:
+<fresh-build>/flowlower/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Release/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Release/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Debug/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Debug/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/MinSizeRel/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/MinSizeRel/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/RelWithDebInfo/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/RelWithDebInfo/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Deployment/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Deployment/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Development/flowgraph_runtime_bounds_test
+<fresh-build>/flowlower/Development/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Release/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Release/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Debug/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Debug/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/MinSizeRel/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/MinSizeRel/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/RelWithDebInfo/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/RelWithDebInfo/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Deployment/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Deployment/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Development/flowgraph_runtime_bounds_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Development/flowgraph_runtime_bounds_test
+  Test #192: flowgraph_runtime_bounds
+Could not find executable <fresh-build>/flowlower/flowgraph_runtime_launch_fault_test
+Looked in the following places:
+<fresh-build>/flowlower/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Release/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Release/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Debug/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Debug/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/MinSizeRel/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/MinSizeRel/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/RelWithDebInfo/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/RelWithDebInfo/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Deployment/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Deployment/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Development/flowgraph_runtime_launch_fault_test
+<fresh-build>/flowlower/Development/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Release/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Release/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Debug/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Debug/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/MinSizeRel/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/MinSizeRel/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/RelWithDebInfo/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/RelWithDebInfo/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Deployment/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Deployment/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Development/flowgraph_runtime_launch_fault_test
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowlower/Development/flowgraph_runtime_launch_fault_test
+  Test #193: flowgraph_runtime_launch_fault
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #194: flowkernel_readonly
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #195: flowkernel_tempfs
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #196: flowkernel_ipc
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #197: flowkernel_socket_ipc
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #198: flowkernel_loopback
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #199: flowkernel_namespaces
+Could not find executable <fresh-build>/flowkernel/flowkernel
+Looked in the following places:
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Release/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/Debug/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/MinSizeRel/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/RelWithDebInfo/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Deployment/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+<fresh-build>/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Release/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Debug/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/MinSizeRel/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/RelWithDebInfo/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Deployment/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+home/henrik/.tmp/lyraform-v030-c3-2-fresh-build/flowkernel/Development/flowkernel
+  Test #200: flowkernel_all
+  Test #201: flowkernel_all_contract
+  Test #202: flowkernel_require_complete
+  Test #203: flowkernel_structured_diagnostics
+
+Total Tests: 203
+Igor: check complete

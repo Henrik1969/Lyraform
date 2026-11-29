@@ -1,0 +1,338 @@
+Igor: building...
+[1/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_tests.dir/tests/json_tests.cpp.o
+[2/330] Linking CXX executable flowcontracts/flowcontracts_tests
+[3/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_ownership_transfer_tests.dir/tests/ownership_transfer_tests.cpp.o
+[4/330] Linking CXX executable flowcontracts/flowcontracts_ownership_transfer_tests
+[5/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_consumer_tests.dir/tests/failure_consumer_tests.cpp.o
+[6/330] Building CXX object flowcontracts/CMakeFiles/flowvalidate_allocation_fault.dir/src/flowvalidate.cpp.o
+[7/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_response_transition_tests.dir/tests/failure_response_transition_tests.cpp.o
+[8/330] Linking CXX executable flowcontracts/flowvalidate_allocation_fault
+[9/330] Linking CXX executable flowcontracts/flowcontracts_failure_consumer_tests
+[10/330] Linking CXX executable flowcontracts/flowcontracts_failure_response_transition_tests
+[11/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_flow_execution_tests.dir/tests/failure_flow_execution_tests.cpp.o
+[12/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_flow_closed_set_tests.dir/tests/failure_flow_closed_set_tests.cpp.o
+[13/330] Linking CXX executable flowcontracts/flowcontracts_failure_flow_execution_tests
+[14/330] Linking CXX executable flowcontracts/flowcontracts_failure_flow_closed_set_tests
+[15/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_flow_chain_tests.dir/tests/failure_flow_chain_tests.cpp.o
+[16/330] Linking CXX executable flowcontracts/flowcontracts_failure_flow_chain_tests
+[17/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_fault_containment_tests.dir/tests/fault_containment_tests.cpp.o
+[18/330] Linking CXX executable flowcontracts/flowcontracts_fault_containment_tests
+[19/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_response_attempt_tests.dir/tests/failure_response_attempt_tests.cpp.o
+[20/330] Linking CXX executable flowcontracts/flowcontracts_failure_response_attempt_tests
+[21/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_failure_response_fault_tests.dir/tests/failure_response_fault_tests.cpp.o
+[22/330] Linking CXX executable flowcontracts/flowcontracts_failure_response_fault_tests
+[23/330] Building CXX object flowcontracts/CMakeFiles/flowvalidate.dir/src/flowvalidate.cpp.o
+[24/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/artifact.c.o
+[25/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/artifact_v2.c.o
+[26/330] Linking CXX executable flowcontracts/flowvalidate
+[27/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/instructions.c.o
+[28/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/isa_v1.c.o
+[29/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/vm.c.o
+[30/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/runtime_provider.c.o
+[31/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/vm_function.c.o
+[32/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered.dir/src/vm_switch.c.o
+[33/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_demo.dir/src/main.c.o
+[34/330] Building C object tinyvm/CMakeFiles/tinyvm_dispatch_benchmark.dir/benchmarks/dispatch_benchmark.c.o
+[35/330] Building C object tinyvm/CMakeFiles/flowtinypack-demo.dir/tools/pack_demo.c.o
+[36/330] Building C object tinyvm/CMakeFiles/flowtinyvalidate.dir/tools/validate.c.o
+[37/330] Linking C static library tinyvm/libtinyvm_recovered.a
+[38/330] Linking C executable tinyvm/tinyvm_recovered_demo
+[39/330] Building C object tinyvm/CMakeFiles/flowtinyrun.dir/tools/run.c.o
+[40/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_effect_scheduling_tests.dir/tests/effect_scheduling_tests.cpp.o
+[41/330] Linking C executable tinyvm/tinyvm_dispatch_benchmark
+[42/330] Linking C executable tinyvm/flowtinypack-demo
+[43/330] Linking C executable tinyvm/flowtinyvalidate
+[44/330] Linking CXX executable flowcontracts/flowcontracts_effect_scheduling_tests
+[45/330] Linking C executable tinyvm/flowtinyrun
+[46/330] Building C object tinyvm/CMakeFiles/flowtinyv2-roundtrip.dir/tools/v2_roundtrip.c.o
+[47/330] Building C object tinyvm/CMakeFiles/flowtinyv2-mutate.dir/tests/artifact_v2_mutate.c.o
+[48/330] Linking C executable tinyvm/flowtinyv2-roundtrip
+[49/330] Building C object tinyvm/CMakeFiles/tinyvm_isa_v1_conformance.dir/tests/isa_v1_conformance.c.o
+[50/330] Linking C executable tinyvm/flowtinyv2-mutate
+[51/330] Building C object tinyvm/CMakeFiles/flowtinyv1-pack-demo.dir/tools/v1_pack_demo.c.o
+[52/330] Linking C executable tinyvm/tinyvm_isa_v1_conformance
+[53/330] Linking C executable tinyvm/flowtinyv1-pack-demo
+[54/330] Building CXX object tinyvm/CMakeFiles/flowtinylower_allocation_fault.dir/tools/lower.cpp.o
+[55/330] Linking CXX executable tinyvm/flowtinylower_allocation_fault
+[56/330] Building C object tinyvm/CMakeFiles/flowtinylower_publication_fault.dir/tests/publication-uncertain-wrap.c.o
+[57/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/artifact.c.o
+[58/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/artifact_v2.c.o
+[59/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/instructions.c.o
+[60/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/isa_v1.c.o
+[61/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/runtime_provider.c.o
+[62/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/vm.c.o
+[63/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/vm_function.c.o
+[64/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v1_allocation_fault.dir/src/vm_switch.c.o
+[65/330] Linking C static library tinyvm/libtinyvm_recovered_artifact_v1_allocation_fault.a
+[66/330] Building C object tinyvm/CMakeFiles/flowtinyv1_allocation_fault.dir/tests/artifact-v1-allocation-fault.c.o
+[67/330] Linking C executable tinyvm/flowtinyv1_allocation_fault
+[68/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/artifact.c.o
+[69/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/artifact_v2.c.o
+[70/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/instructions.c.o
+[71/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/isa_v1.c.o
+[72/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/runtime_provider.c.o
+[73/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/vm.c.o
+[74/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/vm_function.c.o
+[75/330] Building C object tinyvm/CMakeFiles/tinyvm_recovered_artifact_v2_allocation_fault.dir/src/vm_switch.c.o
+[76/330] Linking C static library tinyvm/libtinyvm_recovered_artifact_v2_allocation_fault.a
+[77/330] Building C object tinyvm/CMakeFiles/flowtinyv2_allocation_fault.dir/tests/artifact-v2-allocation-fault.c.o
+[78/330] Linking C executable tinyvm/flowtinyv2_allocation_fault
+[79/330] Building C object tinyvm/CMakeFiles/tinyvm_runtime_provider_allocation_fault.dir/tests/runtime-provider-allocation-fault.c.o
+[80/330] Building C object tinyvm/CMakeFiles/tinyvm_runtime_provider_allocation_fault.dir/tests/runtime-provider-realloc-wrap.c.o
+[81/330] Linking C executable tinyvm/tinyvm_runtime_provider_allocation_fault
+[82/330] Building C object tinyvm/CMakeFiles/tinyvm_artifact_v2_publication_fault.dir/tests/artifact-v2-publication-fault.c.o
+[83/330] Linking C executable tinyvm/tinyvm_artifact_v2_publication_fault
+[84/330] Building C object tinyvm/CMakeFiles/tinyvm_artifact_v1_publication_fault.dir/tests/artifact-v1-publication-fault.c.o
+[85/330] Linking C executable tinyvm/tinyvm_artifact_v1_publication_fault
+[86/330] Building C object tinyvm/CMakeFiles/tinyvm_isa_conformance.dir/tests/isa_conformance.c.o
+[87/330] Linking C executable tinyvm/tinyvm_isa_conformance
+[88/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flow_common.cpp.o
+[89/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_payload.cpp.o
+[90/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_lexer.cpp.o
+[91/330] Building CXX object flowcontracts/CMakeFiles/flowcontracts_disposition_route_projection_tests.dir/tests/disposition_route_projection_tests.cpp.o
+[92/330] Linking CXX executable flowcontracts/flowcontracts_disposition_route_projection_tests
+[93/330] Building CXX object tinyvm/CMakeFiles/flowtinylower_publication_fault.dir/tools/lower.cpp.o
+[94/330] Building CXX object tinyvm/CMakeFiles/flowtinylower.dir/tools/lower.cpp.o
+[95/330] Linking CXX executable tinyvm/flowtinylower_publication_fault
+[96/330] Linking CXX executable tinyvm/flowtinylower
+[97/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_token_tree_bridge.cpp.o
+[98/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_parser.cpp.o
+[99/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_structural.cpp.o
+[100/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_symbol_projection.cpp.o
+[101/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_ast.cpp.o
+[102/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_frontend_bundle.cpp.o
+[103/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flow_common.cpp.o
+[104/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_runtime.cpp.o
+[105/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_lexer.cpp.o
+[106/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_payload.cpp.o
+[107/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/flowmini_ast_builder.cpp.o
+[108/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_structural.cpp.o
+[109/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_token_tree_bridge.cpp.o
+[110/330] Building CXX object flowmini/CMakeFiles/flowmini.dir/src/main.cpp.o
+[111/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_parser.cpp.o
+[112/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_ast.cpp.o
+[113/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_symbol_projection.cpp.o
+[114/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_frontend_bundle.cpp.o
+[115/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_runtime.cpp.o
+[116/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flow_common.cpp.o
+[117/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_lexer.cpp.o
+[118/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_payload.cpp.o
+[119/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/flowmini_ast_builder.cpp.o
+[120/330] Building CXX object flowmini/CMakeFiles/flowmini_allocation_fault.dir/src/main.cpp.o
+[121/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_token_tree_bridge.cpp.o
+[122/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_structural.cpp.o
+[123/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_parser.cpp.o
+[124/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_ast.cpp.o
+[125/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_frontend_bundle.cpp.o
+[126/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_symbol_projection.cpp.o
+[127/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/tools/publication-fault-wrap.cpp.o
+[128/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flow_common.cpp.o
+[129/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_runtime.cpp.o
+[130/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_lexer.cpp.o
+[131/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_payload.cpp.o
+[132/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/flowmini_ast_builder.cpp.o
+[133/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_structural.cpp.o
+[134/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_token_tree_bridge.cpp.o
+[135/330] Building CXX object flowmini/CMakeFiles/flowmini_publication_fault.dir/src/main.cpp.o
+[136/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_parser.cpp.o
+[137/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_ast.cpp.o
+[138/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_frontend_bundle.cpp.o
+[139/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_symbol_projection.cpp.o
+[140/330] Building C object flowmini/subprojects/testabi/CMakeFiles/flowmini_testabi.dir/testabi.c.o
+[141/330] Linking C shared library libflowmini_testabi.so
+[142/330] Building C object flowmini/subprojects/testabi/CMakeFiles/flowmini_testabi_layout.dir/layout.c.o
+[143/330] Linking C executable flowmini/subprojects/testabi/flowmini_testabi_layout
+[144/330] Building C object flowmini/subprojects/testabi/CMakeFiles/flowmini_wideabi_layout.dir/wide_layout.c.o
+[145/330] Linking C executable flowmini/subprojects/testabi/flowmini_wideabi_layout
+[146/330] Building CXX object flowmini/subprojects/TokenTree/tokentree_v1/CMakeFiles/TokenTree_objects.dir/src/tokentree.cpp.o
+[147/330] Linking CXX shared library flowmini/subprojects/TokenTree/tokentree_v1/libTokenTree.so.0.1.0
+[148/330] Creating library symlink flowmini/subprojects/TokenTree/tokentree_v1/libTokenTree.so.0 flowmini/subprojects/TokenTree/tokentree_v1/libTokenTree.so
+[149/330] Linking CXX static library flowmini/subprojects/TokenTree/tokentree_v1/libTokenTree.a
+[150/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_runtime.cpp.o
+[151/330] Building CXX object flowmini/subprojects/TokenTree/tokentree_v1/CMakeFiles/TokenTree_smoke_tests.dir/tests/test_main.cpp.o
+[152/330] Building CXX object flowmini/subprojects/TokenTree/tokentree_v1/CMakeFiles/TokenTree_smoke_tests.dir/tests/smoke_tests.cpp.o
+[153/330] Linking CXX executable flowmini/subprojects/TokenTree/tokentree_v1/TokenTree_smoke_tests
+[154/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_static.dir/src/SymbolPolicy.cpp.o
+[155/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_static.dir/src/SymbolTreeView.cpp.o
+[156/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_static.dir/src/SymbolTable.cpp.o
+[157/330] Linking CXX static library flowmini/subprojects/SymbolTable/SymbolTable_v1_1/libsymboltable.a
+[158/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/flowmini_ast_builder.cpp.o
+[159/330] Linking CXX executable flowmini/flowmini
+[160/330] Linking CXX executable flowmini/flowmini_allocation_fault
+[161/330] Linking CXX executable flowmini/flowmini_publication_fault
+[162/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_shared.dir/src/SymbolTable.cpp.o
+[163/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_shared.dir/src/SymbolPolicy.cpp.o
+[164/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_shared.dir/src/SymbolTreeView.cpp.o
+[165/330] Linking CXX shared library flowmini/subprojects/SymbolTable/SymbolTable_v1_1/libsymboltable.so
+[166/330] Building CXX object flowmini/CMakeFiles/flowmini_scalar_path_test.dir/src/main.cpp.o
+[167/330] Building CXX object flowmini/subprojects/SymbolTable/SymbolTable_v1_1/CMakeFiles/symboltable_tests.dir/tests/test_symboltable.cpp.o
+[168/330] Linking CXX executable flowmini/subprojects/SymbolTable/SymbolTable_v1_1/symboltable_tests
+[169/330] Linking CXX executable flowmini/flowmini_scalar_path_test
+[170/330] Building CXX object flowanalyst/CMakeFiles/lyraform_scalar_semantics_test.dir/tests/scalar_semantics.cpp.o
+[171/330] Linking CXX executable flowanalyst/lyraform_scalar_semantics_test
+[172/330] Building CXX object flowanalyst/CMakeFiles/flowanalyst_allocation_fault.dir/src/main.cpp.o
+[173/330] Linking CXX executable flowanalyst/flowanalyst_allocation_fault
+[174/330] Building CXX object flowbind/CMakeFiles/flowbind.dir/src/main.cpp.o
+[175/330] Building CXX object flowbind/CMakeFiles/flowbind_allocation_fault.dir/src/main.cpp.o
+[176/330] Linking CXX executable flowbind/flowbind
+[177/330] Linking CXX executable flowbind/flowbind_allocation_fault
+[178/330] Building CXX object flowtools/reference/clock/CMakeFiles/frankencore_clock.dir/main.cpp.o
+[179/330] Linking CXX executable flowtools/reference/clock/frankencore_clock
+[180/330] Building C object flowtools/reference/text/CMakeFiles/flowtext_runtime.dir/text_runtime.c.o
+[181/330] Linking C shared library flowtools/reference/text/libflowtext.so
+[182/330] Building C object flowtools/reference/text/CMakeFiles/flowtext_runtime_allocation_failure_test.dir/allocation_failure_test.c.o
+[183/330] Building C object flowtools/reference/text/CMakeFiles/flowtext_runtime_allocation_failure_test.dir/text_runtime.c.o
+[184/330] Linking C executable flowtools/reference/text/flowtext_runtime_allocation_failure_test
+[185/330] Building CXX object flowtools/frankencore-core-provenance/CMakeFiles/frankencore_core_provenance.dir/provenance.cpp.o
+[186/330] Building CXX object flowoptimize/CMakeFiles/flowoptimize_allocation_fault.dir/src/main.cpp.o
+[187/330] Linking CXX executable flowoptimize/flowoptimize_allocation_fault
+[188/330] Building CXX object flowtools/frankencore-core-provenance/CMakeFiles/frankencore_core_provenance.dir/identity.cpp.o
+[189/330] Linking CXX static library flowtools/frankencore-core-provenance/libfrankencore_core_provenance.a
+[190/330] Building CXX object flowanalyst/CMakeFiles/flowanalyst.dir/src/main.cpp.o
+[191/330] Linking CXX executable flowanalyst/flowanalyst
+[192/330] Building CXX object flowtools/frankencore-core-contracts/CMakeFiles/frankencore_core_contracts.dir/contracts.cpp.o
+[193/330] Building CXX object flowtools/frankencore-core-packages/CMakeFiles/frankencore_core_packages.dir/packages.cpp.o
+[194/330] Linking CXX static library flowtools/frankencore-core-contracts/libfrankencore_core_contracts.a
+[195/330] Linking CXX static library flowtools/frankencore-core-packages/libfrankencore_core_packages.a
+[196/330] Building CXX object flowtools/frankencore-core-language/CMakeFiles/frankencore_core_language_fault.dir/language.cpp.o
+[197/330] Building CXX object flowtools/frankencore-core-language/CMakeFiles/frankencore_core_language.dir/language.cpp.o
+[198/330] Building CXX object flowtools/frankencore-core-packages/CMakeFiles/frankencore_core_packages_fault.dir/packages.cpp.o
+[199/330] Linking CXX static library flowtools/frankencore-core-language/libfrankencore_core_language_fault.a
+[200/330] Linking CXX static library flowtools/frankencore-core-language/libfrankencore_core_language.a
+[201/330] Linking CXX static library flowtools/frankencore-core-packages/libfrankencore_core_packages_fault.a
+[202/330] Building CXX object flowtools/frankencore-core-requirements/CMakeFiles/frankencore_core_requirements.dir/requirements.cpp.o
+[203/330] Building CXX object flowtools/frankencore-core-requirements/CMakeFiles/frankencore_core_requirements_fault.dir/requirements.cpp.o
+[204/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_core_runtime.dir/runtime.cpp.o
+[205/330] Linking CXX static library flowtools/frankencore-core-requirements/libfrankencore_core_requirements_fault.a
+[206/330] Linking CXX static library flowtools/frankencore-core-requirements/libfrankencore_core_requirements.a
+[207/330] Linking CXX static library flowtools/frankencore-core-runtime/libfrankencore_core_runtime.a
+[208/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_runtime_probe.dir/probe.cpp.o
+[209/330] Linking CXX executable flowtools/frankencore-core-runtime/frankencore_runtime_probe
+[210/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_runtime_probe_fault.dir/probe.cpp.o
+[211/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_core_runtime_fault.dir/runtime.cpp.o
+[212/330] Building CXX object flowoptimize/CMakeFiles/flowoptimize.dir/src/main.cpp.o
+[213/330] Linking CXX static library flowtools/frankencore-core-runtime/libfrankencore_core_runtime_fault.a
+[214/330] Linking CXX executable flowtools/frankencore-core-runtime/frankencore_runtime_probe_fault
+[215/330] Linking CXX executable flowoptimize/flowoptimize
+[216/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_runtime_probe_close_fault.dir/probe.cpp.o
+[217/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_core_runtime_close_fault.dir/runtime.cpp.o
+[218/330] Linking CXX static library flowtools/frankencore-core-runtime/libfrankencore_core_runtime_close_fault.a
+[219/330] Linking CXX executable flowtools/frankencore-core-runtime/frankencore_runtime_probe_close_fault
+[220/330] Building CXX object flowtools/frankencore-core-runtime/CMakeFiles/frankencore_runtime_memory_test.dir/runtime-memory-test.cpp.o
+[221/330] Linking CXX executable flowtools/frankencore-core-runtime/frankencore_runtime_memory_test
+[222/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cuda_resource_cleanup_test.dir/tests/cuda_resource_cleanup.cpp.o
+[223/330] Linking CXX executable flowtools/flowparallel/flowparallel_cuda_resource_cleanup_test
+[224/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_dynamic_library_cleanup_test.dir/tests/dynamic_library_cleanup.cpp.o
+[225/330] Linking CXX executable flowtools/flowparallel/flowparallel_dynamic_library_cleanup_test
+[226/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_smoketest.dir/tests/parallel_smoketest.cpp.o
+[227/330] Linking CXX executable flowtools/flowparallel/flowparallel_smoketest
+[228/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_allocation_fault.dir/src/main.cpp.o
+[229/330] Linking CXX executable flowtools/flowparallel/flowparallel_allocation_fault
+[230/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cpu_allocation_fault.dir/src/cpu_provider.cpp.o
+[231/330] Linking CXX executable flowtools/flowparallel/flowparallel_cpu_allocation_fault
+[232/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel.dir/src/main.cpp.o
+[233/330] Linking CXX executable flowtools/flowparallel/flowparallel
+[234/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_fault_cudart.dir/tests/allocation_fault_library.cpp.o
+[235/330] Linking CXX shared library flowtools/flowparallel/allocation-fault-libraries/libcudart.so.12
+[236/330] Creating library symlink flowtools/flowparallel/allocation-fault-libraries/libcudart.so
+[237/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_fault_cublas.dir/tests/allocation_fault_library.cpp.o
+[238/330] Linking CXX shared library flowtools/flowparallel/allocation-fault-libraries/libcublas.so.12
+[239/330] Creating library symlink flowtools/flowparallel/allocation-fault-libraries/libcublas.so
+[240/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cpu.dir/src/cpu_provider.cpp.o
+[241/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cuda_execute.dir/src/cuda_execute.cpp.o
+[242/330] Linking CXX executable flowtools/flowparallel/flowparallel_cuda_execute
+[243/330] Linking CXX executable flowtools/flowparallel/flowparallel_cpu
+[244/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cuda_execute_allocation_fault.dir/src/cuda_execute.cpp.o
+[245/330] Linking CXX executable flowtools/flowparallel/flowparallel_cuda_execute_allocation_fault
+[246/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_matrix_benchmark.dir/src/matrix_benchmark.cpp.o
+[247/330] Linking CXX executable flowtools/flowparallel/flowparallel_matrix_benchmark
+[248/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cuda.dir/src/cuda_provider.cpp.o
+[249/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_matrix_benchmark_allocation_fault.dir/src/matrix_benchmark.cpp.o
+[250/330] Linking CXX executable flowtools/flowparallel/flowparallel_cuda
+[251/330] Linking CXX executable flowtools/flowparallel/flowparallel_matrix_benchmark_allocation_fault
+[252/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cuda_allocation_fault.dir/src/cuda_provider.cpp.o
+[253/330] Linking CXX executable flowtools/flowparallel/flowparallel_cuda_allocation_fault
+[254/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_runtime_planner_allocation_fault.dir/src/runtime_planner.cpp.o
+[255/330] Linking CXX executable flowtools/flowparallel/flowparallel_runtime_planner_allocation_fault
+[256/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_reference_allocation_fault.dir/src/graph_reference.cpp.o
+[257/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_reference_allocation_fault
+[258/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_reference.dir/src/graph_reference.cpp.o
+[259/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_reference
+[260/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_runtime_planner.dir/src/runtime_planner.cpp.o
+[261/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_cuda_allocation_fault.dir/src/graph_cuda.cpp.o
+<fresh-checkout>/Flowparallel/src/graph_cuda.cpp:66:13: warning: ‘std::string {anonymous}::json_escape(std::string_view)’ defined but not used [-Wunused-function]
+   66 | std::string json_escape(std::string_view value) { std::string escaped; for (const char character : value) { if (character == '\\' || character == '"') escaped.push_back('\\'); if (character == '\n') escaped += "\\n"; else if (character == '\r') escaped += "\\r"; else if (character == '\t') escaped += "\\t"; else escaped.push_back(character); } return escaped; }
+      |             ^~~~~~~~~~~
+[262/330] Linking CXX executable flowtools/flowparallel/flowparallel_runtime_planner
+[263/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_cuda_allocation_fault
+[264/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cpu_runtime.dir/src/cpu_execution.cpp.o
+[265/330] Linking CXX static library flowtools/flowparallel/libflowparallel_cpu_runtime.a
+[266/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cpu_runtime_allocation_fault.dir/src/cpu_execution.cpp.o
+[267/330] Linking CXX static library flowtools/flowparallel/libflowparallel_cpu_runtime_allocation_fault.a
+[268/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_execution_smoketest.dir/tests/execution_smoketest.cpp.o
+[269/330] Linking CXX executable flowtools/flowparallel/flowparallel_execution_smoketest
+[270/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_planner_allocation_fault.dir/src/graph_planner.cpp.o
+[271/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_cpu_execution_allocation_fault_test.dir/tests/cpu_execution_allocation_fault.cpp.o
+[272/330] Linking CXX executable flowtools/flowparallel/flowparallel_cpu_execution_allocation_fault_test
+[273/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_planner_allocation_fault
+[274/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_cuda.dir/src/graph_cuda.cpp.o
+<fresh-checkout>/Flowparallel/src/graph_cuda.cpp:66:13: warning: ‘std::string {anonymous}::json_escape(std::string_view)’ defined but not used [-Wunused-function]
+   66 | std::string json_escape(std::string_view value) { std::string escaped; for (const char character : value) { if (character == '\\' || character == '"') escaped.push_back('\\'); if (character == '\n') escaped += "\\n"; else if (character == '\r') escaped += "\\r"; else if (character == '\t') escaped += "\\t"; else escaped.push_back(character); } return escaped; }
+      |             ^~~~~~~~~~~
+[275/330] Building CXX object flowtools/reference/revision/CMakeFiles/frankencore_provenance_api_test.dir/api_test.cpp.o
+[276/330] Linking CXX executable flowtools/reference/revision/frankencore_provenance_api_test
+[277/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_cuda
+[278/330] Building CXX object flowtools/reference/revision/CMakeFiles/frankencore_revision_probe.dir/main.cpp.o
+[279/330] Linking CXX executable flowtools/reference/revision/frankencore_revision_probe
+[280/330] Building CXX object flowtools/reference/packages/CMakeFiles/frankencore_packages_allocation_fault.dir/allocation_fault.cpp.o
+[281/330] Linking CXX executable flowtools/reference/packages/frankencore_packages_allocation_fault
+[282/330] Building CXX object flowtools/reference/packages/CMakeFiles/frankencore_packages_probe.dir/main.cpp.o
+[283/330] Linking CXX executable flowtools/reference/packages/frankencore_packages_probe
+[284/330] Building CXX object flowtools/reference/revision/CMakeFiles/frankencore_error_state_history_test.dir/history_test.cpp.o
+[285/330] Linking CXX executable flowtools/reference/revision/frankencore_error_state_history_test
+[286/330] Building CXX object flowtools/reference/contracts/CMakeFiles/frankencore_contracts_probe.dir/main.cpp.o
+[287/330] Linking CXX executable flowtools/reference/contracts/frankencore_contracts_probe
+[288/330] Building CXX object flowtools/reference/language/CMakeFiles/frankencore_language_probe.dir/main.cpp.o
+[289/330] Linking CXX executable flowtools/reference/language/frankencore_language_probe
+[290/330] Building CXX object flowtools/reference/requirements/CMakeFiles/frankencore_requirements_probe.dir/main.cpp.o
+[291/330] Building CXX object flowtools/reference/language/CMakeFiles/frankencore_language_allocation_fault.dir/allocation_fault.cpp.o
+[292/330] Linking CXX executable flowtools/reference/requirements/frankencore_requirements_probe
+[293/330] Linking CXX executable flowtools/reference/language/frankencore_language_allocation_fault
+[294/330] Building CXX object flowtools/reference/requirements/CMakeFiles/frankencore_requirements_allocation_fault.dir/allocation_fault.cpp.o
+[295/330] Linking CXX executable flowtools/reference/requirements/frankencore_requirements_allocation_fault
+[296/330] Building CXX object flowtools/facades/ls/CMakeFiles/franken_ls.dir/main.cpp.o
+[297/330] Linking CXX executable flowtools/facades/ls/franken_ls
+[298/330] Building CXX object flowtools/flowparallel/CMakeFiles/flowparallel_graph_planner.dir/src/graph_planner.cpp.o
+[299/330] Linking CXX executable flowtools/flowparallel/flowparallel_graph_planner
+[300/330] Building CXX object flowlower/CMakeFiles/flowlower_publication_fault.dir/tests/publication-fault-wrap.cpp.o
+[301/330] Building CXX object flowlower/CMakeFiles/flowlower_allocation_fault.dir/src/main.cpp.o
+[302/330] Linking CXX executable flowlower/flowlower_allocation_fault
+[303/330] Building CXX object flowlower/CMakeFiles/flowprepare_allocation_fault.dir/src/prepare.cpp.o
+[304/330] Linking CXX executable flowlower/flowprepare_allocation_fault
+[305/330] Building CXX object flowlower/CMakeFiles/flowlower.dir/src/main.cpp.o
+[306/330] Linking CXX executable flowlower/flowlower
+[307/330] Building CXX object flowlower/CMakeFiles/flowlower_publication_fault.dir/src/main.cpp.o
+[308/330] Linking CXX executable flowlower/flowlower_publication_fault
+[309/330] Building CXX object flowlower/CMakeFiles/flowtarget.dir/src/target.cpp.o
+[310/330] Linking CXX executable flowlower/flowtarget
+[311/330] Building CXX object flowlower/CMakeFiles/flowprepare.dir/src/prepare.cpp.o
+[312/330] Building CXX object flowlower/CMakeFiles/flowgraph_runtime_bounds_test.dir/tests/graph_runtime_bounds.cpp.o
+[313/330] Linking CXX executable flowlower/flowprepare
+[314/330] Building CXX object flowlower/CMakeFiles/flowgraph_runtime_launch_fault_test.dir/tests/graph_runtime_launch_fault.cpp.o
+[315/330] Building CXX object flowlower/CMakeFiles/flowgraph_runtime.dir/src/graph_runtime.cpp.o
+[316/330] Linking CXX shared library flowlower/libflowgraph_runtime.so
+[317/330] Building CXX object flowkernel/CMakeFiles/flowkernel.dir/src/main.cpp.o
+[318/330] Linking CXX executable flowkernel/flowkernel
+[319/330] Building CXX object flowlower/CMakeFiles/flowgraph_runtime_bounds_test.dir/src/graph_runtime.cpp.o
+[320/330] Linking CXX executable flowlower/flowgraph_runtime_bounds_test
+[321/330] Building CXX object flowlower/CMakeFiles/flowgraph_runtime_launch_fault_test.dir/src/graph_runtime.cpp.o
+[322/330] Linking CXX executable flowlower/flowgraph_runtime_launch_fault_test
+[323/330] Building CXX object flow_less_providers/CMakeFiles/flowpager_output.dir/providers/output.cpp.o
+[324/330] Linking CXX shared library flow_less_providers/libflowpager_output.so
+[325/330] Building CXX object flow_less_providers/CMakeFiles/flowpager_input.dir/providers/input.cpp.o
+[326/330] Linking CXX shared library flow_less_providers/libflowpager_input.so
+[327/330] Building CXX object flow_less_providers/CMakeFiles/flowpager_ncurses_input.dir/providers/input.cpp.o
+[328/330] Linking CXX shared library flow_less_providers/libflowpager_ncurses_input.so
+[329/330] Building CXX object flowlower/CMakeFiles/flowtarget_allocation_fault.dir/src/target.cpp.o
+[330/330] Linking CXX executable flowlower/flowtarget_allocation_fault
+Igor: build complete

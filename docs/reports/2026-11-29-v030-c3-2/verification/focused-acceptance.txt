@@ -1,0 +1,171 @@
+Internal ctest changing into directory: <gcc-build>
+UpdateCTestConfiguration  from :<gcc-build>/DartConfiguration.tcl
+Parse Config file:<gcc-build>/DartConfiguration.tcl
+UpdateCTestConfiguration  from :<gcc-build>/DartConfiguration.tcl
+Parse Config file:<gcc-build>/DartConfiguration.tcl
+Test project <gcc-build>
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 115
+      Start 115: lyraform_consolidation_c1
+
+115: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-consolidation-c1.py" "--build" "<gcc-build>"
+115: Working Directory: <gcc-build>/flowanalyst
+115: Test timeout computed to be: 1500
+115: {"native_and_tinyvm": 4, "invalid_sources": 16, "archived_member_placement_refused": true, "hostile_artifacts": 14}
+ 1/16 Test #115: lyraform_consolidation_c1 ..................   Passed    0.62 sec
+test 116
+      Start 116: lyraform_ordinary_call_record_admission
+
+116: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-ordinary-call-record-admission.py" "--build" "<gcc-build>"
+116: Working Directory: <gcc-build>/flowanalyst
+116: Test timeout computed to be: 1500
+116: {"positive_native_and_tinyvm": 7, "type_refusals": 11, "arity_refusal": true, "type_lookup_shadow_control": true}
+ 2/16 Test #116: lyraform_ordinary_call_record_admission ....   Passed    0.99 sec
+test 117
+      Start 117: lyraform_record_initialization_admission
+
+117: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-record-initialization-admission.py" "--build" "<gcc-build>"
+117: Working Directory: <gcc-build>/flowanalyst
+117: Test timeout computed to be: 1500
+117: {"positive_native_and_tinyvm": 7, "initialization_refusals": 15, "historical_probe_refused": true}
+ 3/16 Test #117: lyraform_record_initialization_admission ...   Passed    1.07 sec
+test 118
+      Start 118: lyraform_explicit_integer_width
+
+118: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-explicit-integer-width.py" "--build" "<gcc-build>"
+118: Working Directory: <gcc-build>/flowanalyst
+118: Test timeout computed to be: 1500
+118: {"negative_sources": 6, "positive_value_name": 1, "hostile_artifacts": 29}
+ 4/16 Test #118: lyraform_explicit_integer_width ............   Passed    0.13 sec
+test 119
+      Start 119: lyraform_integer_conversions
+
+119: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-integer-conversions.py" "--build" "<gcc-build>"
+119: Working Directory: <gcc-build>/flowanalyst
+119: Test timeout computed to be: 1500
+119: {"positive_sources": 10, "negative_sources": 19, "hostile_boundaries": 41, "native_full_results": "O0/O2", "tinyvm_full_value_comparisons": true}
+ 5/16 Test #119: lyraform_integer_conversions ...............   Passed    2.19 sec
+test 120
+      Start 120: lyraform_arithmetic_division_canon
+
+120: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-arithmetic-division-canon.py" "--build" "<gcc-build>"
+120: Working Directory: <gcc-build>/flowanalyst
+120: Test timeout computed to be: 1500
+120: arithmetic division canon: PASS
+ 6/16 Test #120: lyraform_arithmetic_division_canon .........   Passed    0.89 sec
+test 121
+      Start 121: lyraform_numeric_promotion_canon
+
+121: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-numeric-promotion-canon.py" "--build" "<gcc-build>"
+121: Working Directory: <gcc-build>/flowanalyst
+121: Test timeout computed to be: 1500
+121: numeric promotion canon: PASS
+ 7/16 Test #121: lyraform_numeric_promotion_canon ...........   Passed    0.75 sec
+test 122
+      Start 122: lyraform_floating_exceptional_precision
+
+122: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-floating-exceptional-precision.py" "--build" "<gcc-build>"
+122: Working Directory: <gcc-build>/flowanalyst
+122: Test timeout computed to be: 1500
+122: floating exceptional/precision: PASS (IEEE binary64 values, signed zero, exceptional results, and ties-to-even witnesses)
+ 8/16 Test #122: lyraform_floating_exceptional_precision ....   Passed    0.91 sec
+test 123
+      Start 123: lyraform_unreachable_invalid_branch
+
+123: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-unreachable-invalid-branch.py" "--build" "<gcc-build>"
+123: Working Directory: <gcc-build>/flowanalyst
+123: Test timeout computed to be: 1500
+123: unreachable invalid branch: PASS
+ 9/16 Test #123: lyraform_unreachable_invalid_branch ........   Passed    0.10 sec
+test 124
+      Start 124: lyraform_refinement_construction
+
+124: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-refinement-construction.py" "--build" "<gcc-build>"
+124: Working Directory: <gcc-build>/flowanalyst
+124: Test timeout computed to be: 1500
+124: {"valid": "admitted", "invalid": "refused", "unknown": "refused", "llvm": "checked", "tinyvm": "checked"}
+10/16 Test #124: lyraform_refinement_construction ...........   Passed    0.14 sec
+test 125
+      Start 125: lyraform_refinement_assignment
+
+125: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-refinement-assignment.py" "--build" "<gcc-build>"
+125: Working Directory: <gcc-build>/flowanalyst
+125: Test timeout computed to be: 1500
+125: {"valid": "admitted", "invalid": "refused", "unknown": "refused", "llvm": "checked", "tinyvm": "checked"}
+11/16 Test #125: lyraform_refinement_assignment .............   Passed    0.15 sec
+test 126
+      Start 126: lyraform_refinement_function_boundaries
+
+126: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-refinement-function-boundaries.py" "--build" "<gcc-build>"
+126: Working Directory: <gcc-build>/flowanalyst
+126: Test timeout computed to be: 1500
+126: {"valid": "admitted", "bad_argument": "refused", "bad_return": "refused", "unknown_return": "refused", "llvm": "checked", "tinyvm": "checked"}
+12/16 Test #126: lyraform_refinement_function_boundaries ....   Passed    0.65 sec
+test 127
+      Start 127: lyraform_refinement_aggregate_fields
+
+127: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-refinement-aggregate-fields.py" "--build" "<gcc-build>"
+127: Working Directory: <gcc-build>/flowanalyst
+127: Test timeout computed to be: 1500
+127: {"field_construction": "admitted", "field_projection": "executed", "member_update": "refused_before_ready_plan", "invalid_field": "refused", "unknown_field": "refused", "invalid_member": "refused", "unknown_member": "refused"}
+13/16 Test #127: lyraform_refinement_aggregate_fields .......   Passed    0.14 sec
+test 128
+      Start 128: lyraform_refinement_nested_aggregates
+
+128: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-refinement-nested-aggregates.py" "--build" "<gcc-build>"
+128: Working Directory: <gcc-build>/flowanalyst
+128: Test timeout computed to be: 1500
+128: {"nested_construction": "admitted", "nested_projection": "lowered", "nested_member": "refused_before_ready_plan", "invalid_nested_field": "refused", "unknown_nested_field": "refused", "invalid_nested_member": "refused"}
+14/16 Test #128: lyraform_refinement_nested_aggregates ......   Passed    0.11 sec
+test 129
+      Start 129: lyraform_record_execution_admission
+
+129: Test command: /usr/bin/sh "<candidate>/Flowanalyst/tests/run-record-admission-tests.sh" "<gcc-build>"
+129: Working Directory: <gcc-build>/flowanalyst
+129: Test timeout computed to be: 1500
+129: {"artifact_id":"tinyvm-74bc2a34f95d8641fa46e12837e84448","backend":"tinyvm","format":"flowtiny.lowering_result","isa_version":1,"status":"emitted","version":1}
+129: {"artifact_id":"tinyvm-c2f28496a3bb492b58ba5b372cd29971","backend":"tinyvm","format":"flowtiny.lowering_result","isa_version":1,"status":"emitted","version":1}
+129: PASS: 24 source record shape checks; execution remains refused
+129: PASS: 64 source record scalar-type checks; execution remains refused
+129: PASS: 12 source record finiteness/purity checks; execution remains refused
+129: PASS: record catalog preserved across 4 stages; 48 hostile contracts rejected
+129: PASS: typed nested construction and scalar operators; 11 hostile operand changes rejected; execution blocked
+129: PASS: typed copies and nested projections; 10 hostile identity/type changes refused; no execution claim
+129: PASS: structured record availability; 7 hostile control/definition changes rejected
+129: PASS: loop-local definition cannot escape a possibly zero-iteration loop
+15/16 Test #129: lyraform_record_execution_admission ........   Passed    1.35 sec
+test 130
+      Start 130: lyraform_consolidation_c3_2_replay
+
+130: Test command: /usr/bin/python3 "<candidate>/Flowanalyst/../tools/test-consolidation-c3-2-replay.py" "--build" "<gcc-build>"
+130: Working Directory: <gcc-build>/flowanalyst
+130: Test timeout computed to be: 1500
+130: {"positive_native_and_tinyvm": 6, "semantic_refusals": 3, "unsupported_structural_refusals": 1, "historical_results_reused": false}
+16/16 Test #130: lyraform_consolidation_c3_2_replay .........   Passed    0.68 sec
+
+The following tests passed:
+	lyraform_consolidation_c1
+	lyraform_ordinary_call_record_admission
+	lyraform_record_initialization_admission
+	lyraform_explicit_integer_width
+	lyraform_integer_conversions
+	lyraform_arithmetic_division_canon
+	lyraform_numeric_promotion_canon
+	lyraform_floating_exceptional_precision
+	lyraform_unreachable_invalid_branch
+	lyraform_refinement_construction
+	lyraform_refinement_assignment
+	lyraform_refinement_function_boundaries
+	lyraform_refinement_aggregate_fields
+	lyraform_refinement_nested_aggregates
+	lyraform_record_execution_admission
+	lyraform_consolidation_c3_2_replay
+
+100% tests passed, 0 tests failed out of 16
+
+Total Test time (real) =  10.90 sec

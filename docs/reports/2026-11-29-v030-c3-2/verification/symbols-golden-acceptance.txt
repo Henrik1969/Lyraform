@@ -1,0 +1,15 @@
+== symbol projection: main_args_probe ==
+== symbol projection: canonical_type_spelling_probe ==
+== symbol projection: type_reference_probe ==
+== symbol projection: statement_else_probe ==
+== symbol projection: placement_statement_probe ==
+== symbol projection: function_signature_gallery ==
+== symbol projection: statement_initializer_probe ==
+== symbol projection: recursive_expression_probe ==
+== symbol projection: unit_symbol_projection_gallery ==
+== symbol projection: refined_contract_probe ==
+== symbol projection: abi_contract_probe ==
+== symbol projection: structured_value_probe ==
+== symbol projection: target_projection_probe ==
+== symbol projection: import_demo ==
+Symbol projection tests: PASS (14)

@@ -1,0 +1,7 @@
+program branch_member
+record Box { value : int32 }
+target Demo {
+main { a : Box({value: 7})
+if a.value == 7 { 7 -> return } else { 0 -> return }
+}
+}
